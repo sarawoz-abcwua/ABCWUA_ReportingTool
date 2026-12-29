@@ -1,0 +1,41 @@
+CREATE TABLE [queryinsights].[exec_sessions_history] (
+    [session_id]                  INT              NULL,
+    [connection_id]               UNIQUEIDENTIFIER NULL,
+    [session_start_time]          DATETIME2 (6)    NULL,
+    [session_end_time]            DATETIME2 (6)    NULL,
+    [program_name]                NVARCHAR (256)   NULL,
+    [login_name]                  NVARCHAR (256)   NULL,
+    [status]                      NVARCHAR (100)   NULL,
+    [context_info]                NVARCHAR (128)   NULL,
+    [total_query_elapsed_time_ms] BIGINT           NULL,
+    [last_request_start_time]     DATETIME2 (6)    NULL,
+    [last_request_end_time]       DATETIME2 (6)    NULL,
+    [is_user_process]             BIT              NULL,
+    [is_redirected]               BIT              NULL,
+    [prev_error]                  INT              NULL,
+    [group_id]                    BIGINT           NULL,
+    [database_id]                 INT              NULL,
+    [authenticating_database_id]  INT              NULL,
+    [open_transaction_count]      BIGINT           NULL,
+    [text_size]                   INT              NULL,
+    [language]                    NVARCHAR (256)   NULL,
+    [date_format]                 NVARCHAR (20)    NULL,
+    [date_first]                  INT              NULL,
+    [quoted_identifier]           BIT              NULL,
+    [arithabort]                  BIT              NULL,
+    [ansi_null_dflt_on]           BIT              NULL,
+    [ansi_defaults]               BIT              NULL,
+    [ansi_warnings]               BIT              NULL,
+    [ansi_padding]                BIT              NULL,
+    [ansi_nulls]                  BIT              NULL,
+    [concat_null_yields_null]     BIT              NULL,
+    [transaction_isolation_level] INT              NULL,
+    [lock_timeout]                BIGINT           NULL,
+    [deadlock_priority]           INT              NULL,
+    [original_security_id]        NVARCHAR (200)   NULL,
+    [database_name]               NVARCHAR (200)   NULL
+);
+
+
+GO
+

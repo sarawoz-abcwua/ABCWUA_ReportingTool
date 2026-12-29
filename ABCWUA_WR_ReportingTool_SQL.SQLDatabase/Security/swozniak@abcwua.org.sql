@@ -1,0 +1,6 @@
+CREATE USER [swozniak@abcwua.org]
+    WITH SID = 0x28EFCF500A644440949E9139B6D336AB, TYPE = E;
+
+
+GO
+
