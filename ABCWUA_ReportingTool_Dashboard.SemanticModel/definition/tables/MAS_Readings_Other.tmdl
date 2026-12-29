@@ -1,0 +1,98 @@
+table MAS_Readings_Other
+	lineageTag: e1d967a9-757c-4e88-b8a1-bf20c35b08e2
+
+	column UID
+		dataType: int64
+		formatString: 0
+		sourceProviderType: bigint
+		lineageTag: 7e3fc884-6228-404f-a45b-ee80d721f3fe
+		summarizeBy: none
+		sourceColumn: UID
+
+		annotation SummarizationSetBy = Automatic
+
+	column LogDate
+		dataType: dateTime
+		formatString: Long Date
+		sourceProviderType: date
+		lineageTag: 70e84893-d8c8-4d72-97e0-4375be7cefec
+		summarizeBy: none
+		sourceColumn: LogDate
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Tag
+		dataType: string
+		sourceProviderType: varchar(8000)
+		lineageTag: 08d2af95-4727-464d-a8c7-1b5efb9bda22
+		summarizeBy: none
+		sourceColumn: Tag
+
+		annotation SummarizationSetBy = Automatic
+
+	column CurrentReading
+		dataType: double
+		sourceProviderType: float
+		lineageTag: 3fdfce41-f66b-41d0-b0da-8468beaf5de4
+		summarizeBy: none
+		sourceColumn: CurrentReading
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Unit
+		dataType: string
+		sourceProviderType: varchar(8000)
+		lineageTag: c91ef9a4-bea4-466e-b989-352f67cb2213
+		summarizeBy: none
+		sourceColumn: Unit
+
+		annotation SummarizationSetBy = Automatic
+
+	column Comments
+		dataType: string
+		sourceProviderType: varchar(8000)
+		lineageTag: 6d52fbfe-cc19-4043-aa2d-a6194b7332d4
+		summarizeBy: none
+		sourceColumn: Comments
+
+		annotation SummarizationSetBy = Automatic
+
+	column ImportDate
+		dataType: dateTime
+		formatString: Long Date
+		sourceProviderType: date
+		lineageTag: 80dc81a0-90b1-478d-83c9-3e856e40542d
+		summarizeBy: none
+		sourceColumn: ImportDate
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column AlternateTitle
+		dataType: string
+		sourceProviderType: varchar(1000)
+		lineageTag: 2ffd7753-b1e6-4c7f-8051-be37cdb56bfd
+		summarizeBy: none
+		sourceColumn: AlternateTitle
+
+		annotation SummarizationSetBy = Automatic
+
+	partition MAS_Readings_Other = m
+		mode: directQuery
+		queryGroup: Queries
+		source =
+				let
+				    Source = Sql.Database(Server, Database),
+				    ABCWUA_WR_RT_StatusAggregateScores = Source{[Schema="ABCWUA_WR_RT",Item="MAS_Readings_Other"]}[Data]
+				in
+				    ABCWUA_WR_RT_StatusAggregateScores
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

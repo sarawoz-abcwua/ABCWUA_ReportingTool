@@ -1,0 +1,3 @@
+UPDATE ABCWUA_WR_RT.Settings
+SET NWSA_SheetName = 'JULY 2024'
+Where ID=1

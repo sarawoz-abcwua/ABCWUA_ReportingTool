@@ -1,0 +1,96 @@
+table ReportInfo
+	lineageTag: fef82b74-611c-4a8b-9007-d65255489fde
+
+	column Index
+		dataType: int64
+		isNullable: false
+		formatString: 0
+		sourceProviderType: int
+		lineageTag: 32d28c54-97ed-4530-87b3-974588bcb069
+		summarizeBy: sum
+		sourceColumn: Index
+
+		annotation SummarizationSetBy = Automatic
+
+	column ReportID
+		dataType: string
+		sourceProviderType: varchar(4)
+		lineageTag: a7bdfcb0-8baf-462f-9228-09b3c686fc4e
+		summarizeBy: none
+		sourceColumn: ReportID
+
+		annotation SummarizationSetBy = Automatic
+
+	column ReportName
+		dataType: string
+		sourceProviderType: varchar(250)
+		lineageTag: 56e99ba3-7b47-484c-b24c-106329b20f65
+		summarizeBy: none
+		sourceColumn: ReportName
+
+		annotation SummarizationSetBy = Automatic
+
+	column ReportFrequency
+		dataType: string
+		sourceProviderType: varchar(50)
+		lineageTag: 107976cd-b3af-4990-899c-2c8852e41244
+		summarizeBy: none
+		sourceColumn: ReportFrequency
+		sortByColumn: Frequency_Order
+
+		changedProperty = SortByColumn
+
+		annotation SummarizationSetBy = Automatic
+
+	column FolderPath
+		dataType: string
+		sourceProviderType: varchar(8000)
+		lineageTag: 83552963-017c-4f32-ba90-b8c4da860d83
+		summarizeBy: none
+		sourceColumn: FolderPath
+
+		annotation SummarizationSetBy = Automatic
+
+	column ReportID_Name = ReportInfo[ReportID] & ": " & ReportInfo[ReportName]
+		lineageTag: 45162ae5-e89f-414e-8733-7e4a700ab77d
+		summarizeBy: none
+		sortByColumn: Index
+
+		changedProperty = SortByColumn
+
+		annotation SummarizationSetBy = Automatic
+
+	column ReportNameShort
+		dataType: string
+		sourceProviderType: varchar(50)
+		lineageTag: eccf13b4-191f-48f9-a680-61394a4523c8
+		summarizeBy: none
+		sourceColumn: ReportNameShort
+
+		annotation SummarizationSetBy = Automatic
+
+	column Frequency_Order
+		dataType: string
+		isNullable: false
+		sourceProviderType: int
+		lineageTag: 87ee6a2b-fa8b-495d-9840-ac3dd4e583e1
+		summarizeBy: none
+		sourceColumn: Frequency_Order
+
+		annotation SummarizationSetBy = Automatic
+
+	partition ReportInfo = m
+		mode: directQuery
+		queryGroup: Queries
+		source =
+				let
+				    Source = Sql.Database(Server, Database),
+				    ABCWUA_WR_RT_StatusAggregateScores = Source{[Schema="ABCWUA_WR_RT",Item="ReportInfo"]}[Data],
+				    #"Added Conditional Column" = Table.AddColumn(ABCWUA_WR_RT_StatusAggregateScores, "Frequency_Order", each if [ReportFrequency] = "Monthly" then 1 else if [ReportFrequency] = "Quarterly" then 2 else 3)
+				in
+				    #"Added Conditional Column"
+
+	annotation PBI_ResultType = Table
+
+	annotation PBI_NavigationStepName = Navigation
+

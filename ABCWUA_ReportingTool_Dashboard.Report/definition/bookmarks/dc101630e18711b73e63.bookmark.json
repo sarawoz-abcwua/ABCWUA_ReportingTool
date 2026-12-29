@@ -1,0 +1,2450 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/bookmark/2.1.0/schema.json",
+  "displayName": "Storage Conditions",
+  "name": "dc101630e18711b73e63",
+  "options": {
+    "targetVisualNames": []
+  },
+  "explorationState": {
+    "version": "1.5",
+    "activeSection": "8fe075849b0af5cff405",
+    "sections": {
+      "8fe075849b0af5cff405": {
+        "visualContainers": {
+          "ee71ea2cd744a0bd4cdd": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "ef151d9249075817084a",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Time_DateKey"
+                        }
+                      },
+                      "Property": "Date"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "8698d096b96408a5175e",
+                  "type": "Advanced",
+                  "expression": {
+                    "Aggregation": {
+                      "Expression": {
+                        "Column": {
+                          "Expression": {
+                            "SourceRef": {
+                              "Entity": "Totalizers_Timeseries"
+                            }
+                          },
+                          "Property": "Volume"
+                        }
+                      },
+                      "Function": 0
+                    }
+                  },
+                  "howCreated": 1
+                },
+                {
+                  "name": "80cb030533c119db009e",
+                  "type": "Categorical",
+                  "filter": {
+                    "Version": 2,
+                    "From": [
+                      {
+                        "Name": "t",
+                        "Entity": "Totalizer_Dim",
+                        "Type": 0
+                      }
+                    ],
+                    "Where": [
+                      {
+                        "Condition": {
+                          "In": {
+                            "Expressions": [
+                              {
+                                "Column": {
+                                  "Expression": {
+                                    "SourceRef": {
+                                      "Source": "t"
+                                    }
+                                  },
+                                  "Property": "Totalizer_ID"
+                                }
+                              }
+                            ],
+                            "Values": [
+                              [
+                                {
+                                  "Literal": {
+                                    "Value": "'ASRW1ETOT'"
+                                  }
+                                }
+                              ],
+                              [
+                                {
+                                  "Literal": {
+                                    "Value": "'ASRW1ITOT'"
+                                  }
+                                }
+                              ],
+                              [
+                                {
+                                  "Literal": {
+                                    "Value": "'VDSW1ITOT'"
+                                  }
+                                }
+                              ]
+                            ]
+                          }
+                        }
+                      }
+                    ]
+                  },
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Totalizer_Dim"
+                        }
+                      },
+                      "Property": "Totalizer_ID"
+                    }
+                  },
+                  "howCreated": 1
+                },
+                {
+                  "name": "da373e826d9a71107a48",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Totalizer_Dim"
+                        }
+                      },
+                      "Property": "Descr"
+                    }
+                  },
+                  "howCreated": 1
+                },
+                {
+                  "name": "9e468c2276ece28c8a14",
+                  "type": "Advanced",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "URGWOM_Timeseries"
+                        }
+                      },
+                      "Property": "Volume"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "5df062bb55232f43f2b1",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "URGWOM_Dim"
+                        }
+                      },
+                      "Property": "Reservoir"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "05d27d9da8fd32e1a8b2",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "URGWOM_Dim"
+                        }
+                      },
+                      "Property": "ActionType"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "e099ad7e92c09ca4049f",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "URGWOM_Dim"
+                        }
+                      },
+                      "Property": "VolumeUnits"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "f1d04fdabe9414187b39",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "URGWOM_Dim"
+                        }
+                      },
+                      "Property": "VolumeChange"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "f03e0e99f14995372e64",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "URGWOM_Dim"
+                        }
+                      },
+                      "Property": "ActionSubtype"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "11938614eef1d87afec6",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "URGWOM_Dim"
+                        }
+                      },
+                      "Property": "RiverWareItems"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "tableEx",
+              "objects": {},
+              "orderBy": [
+                {
+                  "Direction": 2,
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Time_DateKey"
+                        }
+                      },
+                      "Property": "Date"
+                    }
+                  }
+                }
+              ]
+            }
+          },
+          "ed1d22aa3c8d029b7a94": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "e819274a9348d30102e7",
+                  "type": "Categorical",
+                  "filter": {
+                    "Version": 2,
+                    "From": [
+                      {
+                        "Name": "t",
+                        "Entity": "Totalizer_Dim",
+                        "Type": 0
+                      }
+                    ],
+                    "Where": [
+                      {
+                        "Condition": {
+                          "In": {
+                            "Expressions": [
+                              {
+                                "Column": {
+                                  "Expression": {
+                                    "SourceRef": {
+                                      "Source": "t"
+                                    }
+                                  },
+                                  "Property": "SubType"
+                                }
+                              }
+                            ],
+                            "Values": [
+                              [
+                                {
+                                  "Literal": {
+                                    "Value": "'ASR USR-4 Recharge'"
+                                  }
+                                }
+                              ],
+                              [
+                                {
+                                  "Literal": {
+                                    "Value": "'ASR USR-4 Recovery'"
+                                  }
+                                }
+                              ]
+                            ]
+                          }
+                        }
+                      }
+                    ]
+                  },
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Totalizer_Dim"
+                        }
+                      },
+                      "Property": "SubType"
+                    }
+                  },
+                  "howCreated": 1
+                },
+                {
+                  "name": "32fa86f2a40de1e03055",
+                  "type": "Advanced",
+                  "filter": {
+                    "Version": 2,
+                    "From": [
+                      {
+                        "Name": "t",
+                        "Entity": "Totalizer_Dim",
+                        "Type": 0
+                      }
+                    ],
+                    "Where": [
+                      {
+                        "Condition": {
+                          "Not": {
+                            "Expression": {
+                              "Comparison": {
+                                "ComparisonKind": 0,
+                                "Left": {
+                                  "Column": {
+                                    "Expression": {
+                                      "SourceRef": {
+                                        "Source": "t"
+                                      }
+                                    },
+                                    "Property": "SubType"
+                                  }
+                                },
+                                "Right": {
+                                  "Literal": {
+                                    "Value": "null"
+                                  }
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    ]
+                  },
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Totalizer_Dim"
+                        }
+                      },
+                      "Property": "SubType"
+                    }
+                  },
+                  "howCreated": 1
+                },
+                {
+                  "name": "64721b3f20d3278170b0",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Totalizer_Dim"
+                        }
+                      },
+                      "Property": "Totalizer_ID"
+                    }
+                  },
+                  "howCreated": 1
+                },
+                {
+                  "name": "5cac3971ae2542898b62",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "URGWOM_Dim"
+                        }
+                      },
+                      "Property": "Reservoir"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "8839059ff1b6367d8225",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "URGWOM_Dim"
+                        }
+                      },
+                      "Property": "ActionType"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "560dc69ef45bafd21371",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "URGWOM_Dim"
+                        }
+                      },
+                      "Property": "ActionSubtype"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "slicer",
+              "objects": {
+                "merge": {
+                  "general": [
+                    {
+                      "properties": {
+                        "filter": {
+                          "filter": {
+                            "Version": 2,
+                            "From": [
+                              {
+                                "Name": "u",
+                                "Entity": "URGWOM_Dim",
+                                "Type": 0
+                              }
+                            ],
+                            "Where": [
+                              {
+                                "Condition": {
+                                  "And": {
+                                    "Left": {
+                                      "In": {
+                                        "Expressions": [
+                                          {
+                                            "Column": {
+                                              "Expression": {
+                                                "SourceRef": {
+                                                  "Source": "u"
+                                                }
+                                              },
+                                              "Property": "Reservoir"
+                                            }
+                                          }
+                                        ],
+                                        "Values": [
+                                          [
+                                            {
+                                              "Literal": {
+                                                "Value": "'Abiquiu'"
+                                              }
+                                            }
+                                          ],
+                                          [
+                                            {
+                                              "Literal": {
+                                                "Value": "'El Vado'"
+                                              }
+                                            }
+                                          ],
+                                          [
+                                            {
+                                              "Literal": {
+                                                "Value": "'Elephant Butte'"
+                                              }
+                                            }
+                                          ],
+                                          [
+                                            {
+                                              "Literal": {
+                                                "Value": "'Heron'"
+                                              }
+                                            }
+                                          ],
+                                          [
+                                            {
+                                              "Literal": {
+                                                "Value": "'HeronTotal'"
+                                              }
+                                            }
+                                          ]
+                                        ]
+                                      }
+                                    },
+                                    "Right": {
+                                      "Not": {
+                                        "Expression": {
+                                          "In": {
+                                            "Expressions": [
+                                              {
+                                                "Column": {
+                                                  "Expression": {
+                                                    "SourceRef": {
+                                                      "Source": "u"
+                                                    }
+                                                  },
+                                                  "Property": "Reservoir"
+                                                }
+                                              },
+                                              {
+                                                "Column": {
+                                                  "Expression": {
+                                                    "SourceRef": {
+                                                      "Source": "u"
+                                                    }
+                                                  },
+                                                  "Property": "ActionType"
+                                                }
+                                              }
+                                            ],
+                                            "Values": [
+                                              [
+                                                {
+                                                  "Literal": {
+                                                    "Value": "'Abiquiu'"
+                                                  }
+                                                },
+                                                {
+                                                  "Literal": {
+                                                    "Value": "'GainLoss'"
+                                                  }
+                                                }
+                                              ],
+                                              [
+                                                {
+                                                  "Literal": {
+                                                    "Value": "'Abiquiu'"
+                                                  }
+                                                },
+                                                {
+                                                  "Literal": {
+                                                    "Value": "'Inflow'"
+                                                  }
+                                                }
+                                              ],
+                                              [
+                                                {
+                                                  "Literal": {
+                                                    "Value": "'Abiquiu'"
+                                                  }
+                                                },
+                                                {
+                                                  "Literal": {
+                                                    "Value": "'Release'"
+                                                  }
+                                                }
+                                              ],
+                                              [
+                                                {
+                                                  "Literal": {
+                                                    "Value": "'Abiquiu'"
+                                                  }
+                                                },
+                                                {
+                                                  "Literal": {
+                                                    "Value": "'Transfer'"
+                                                  }
+                                                }
+                                              ],
+                                              [
+                                                {
+                                                  "Literal": {
+                                                    "Value": "'El Vado'"
+                                                  }
+                                                },
+                                                {
+                                                  "Literal": {
+                                                    "Value": "'GainLoss'"
+                                                  }
+                                                }
+                                              ],
+                                              [
+                                                {
+                                                  "Literal": {
+                                                    "Value": "'El Vado'"
+                                                  }
+                                                },
+                                                {
+                                                  "Literal": {
+                                                    "Value": "'Inflow'"
+                                                  }
+                                                }
+                                              ],
+                                              [
+                                                {
+                                                  "Literal": {
+                                                    "Value": "'El Vado'"
+                                                  }
+                                                },
+                                                {
+                                                  "Literal": {
+                                                    "Value": "'Release'"
+                                                  }
+                                                }
+                                              ],
+                                              [
+                                                {
+                                                  "Literal": {
+                                                    "Value": "'El Vado'"
+                                                  }
+                                                },
+                                                {
+                                                  "Literal": {
+                                                    "Value": "'Transfer'"
+                                                  }
+                                                }
+                                              ],
+                                              [
+                                                {
+                                                  "Literal": {
+                                                    "Value": "'Elephant Butte'"
+                                                  }
+                                                },
+                                                {
+                                                  "Literal": {
+                                                    "Value": "'GainLoss'"
+                                                  }
+                                                }
+                                              ],
+                                              [
+                                                {
+                                                  "Literal": {
+                                                    "Value": "'Elephant Butte'"
+                                                  }
+                                                },
+                                                {
+                                                  "Literal": {
+                                                    "Value": "'Inflow'"
+                                                  }
+                                                }
+                                              ],
+                                              [
+                                                {
+                                                  "Literal": {
+                                                    "Value": "'Elephant Butte'"
+                                                  }
+                                                },
+                                                {
+                                                  "Literal": {
+                                                    "Value": "'Release'"
+                                                  }
+                                                }
+                                              ],
+                                              [
+                                                {
+                                                  "Literal": {
+                                                    "Value": "'Elephant Butte'"
+                                                  }
+                                                },
+                                                {
+                                                  "Literal": {
+                                                    "Value": "'Transfer'"
+                                                  }
+                                                }
+                                              ],
+                                              [
+                                                {
+                                                  "Literal": {
+                                                    "Value": "'Heron'"
+                                                  }
+                                                },
+                                                {
+                                                  "Literal": {
+                                                    "Value": "'Begin Year Allocation'"
+                                                  }
+                                                }
+                                              ],
+                                              [
+                                                {
+                                                  "Literal": {
+                                                    "Value": "'Heron'"
+                                                  }
+                                                },
+                                                {
+                                                  "Literal": {
+                                                    "Value": "'Release'"
+                                                  }
+                                                }
+                                              ],
+                                              [
+                                                {
+                                                  "Literal": {
+                                                    "Value": "'Heron'"
+                                                  }
+                                                },
+                                                {
+                                                  "Literal": {
+                                                    "Value": "'Slot Inflow'"
+                                                  }
+                                                }
+                                              ],
+                                              [
+                                                {
+                                                  "Literal": {
+                                                    "Value": "'Heron'"
+                                                  }
+                                                },
+                                                {
+                                                  "Literal": {
+                                                    "Value": "'Transfer'"
+                                                  }
+                                                }
+                                              ],
+                                              [
+                                                {
+                                                  "Literal": {
+                                                    "Value": "'HeronTotal'"
+                                                  }
+                                                },
+                                                {
+                                                  "Literal": {
+                                                    "Value": "'Gain'"
+                                                  }
+                                                }
+                                              ],
+                                              [
+                                                {
+                                                  "Literal": {
+                                                    "Value": "'HeronTotal'"
+                                                  }
+                                                },
+                                                {
+                                                  "Literal": {
+                                                    "Value": "'Inflow'"
+                                                  }
+                                                }
+                                              ],
+                                              [
+                                                {
+                                                  "Literal": {
+                                                    "Value": "'HeronTotal'"
+                                                  }
+                                                },
+                                                {
+                                                  "Literal": {
+                                                    "Value": "'Inflow_Hydr'"
+                                                  }
+                                                }
+                                              ],
+                                              [
+                                                {
+                                                  "Literal": {
+                                                    "Value": "'HeronTotal'"
+                                                  }
+                                                },
+                                                {
+                                                  "Literal": {
+                                                    "Value": "'Loss'"
+                                                  }
+                                                }
+                                              ],
+                                              [
+                                                {
+                                                  "Literal": {
+                                                    "Value": "'HeronTotal'"
+                                                  }
+                                                },
+                                                {
+                                                  "Literal": {
+                                                    "Value": "'Release'"
+                                                  }
+                                                }
+                                              ],
+                                              [
+                                                {
+                                                  "Literal": {
+                                                    "Value": "'HeronTotal'"
+                                                  }
+                                                },
+                                                {
+                                                  "Literal": {
+                                                    "Value": "'Seepage'"
+                                                  }
+                                                }
+                                              ]
+                                            ]
+                                          }
+                                        }
+                                      }
+                                    }
+                                  }
+                                }
+                              }
+                            ]
+                          }
+                        }
+                      }
+                    }
+                  ],
+                  "data": [
+                    {
+                      "properties": {
+                        "mode": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'Basic'"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  ]
+                }
+              },
+              "activeProjections": {
+                "Values": [
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "URGWOM_Dim"
+                        }
+                      },
+                      "Property": "Reservoir"
+                    }
+                  }
+                ]
+              },
+              "filterExpressionMetadata": {
+                "expressions": [
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "URGWOM_Dim"
+                        }
+                      },
+                      "Property": "Reservoir"
+                    }
+                  },
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "URGWOM_Dim"
+                        }
+                      },
+                      "Property": "ActionType"
+                    }
+                  }
+                ],
+                "cachedValueItems": [
+                  {
+                    "identities": [
+                      {
+                        "scopeId": {
+                          "Comparison": {
+                            "ComparisonKind": 0,
+                            "Left": {
+                              "Column": {
+                                "Expression": {
+                                  "SourceRef": {
+                                    "Entity": "URGWOM_Dim"
+                                  }
+                                },
+                                "Property": "Reservoir"
+                              }
+                            },
+                            "Right": {
+                              "Literal": {
+                                "Value": "'Abiquiu'"
+                              }
+                            }
+                          }
+                        }
+                      }
+                    ],
+                    "valueMap": {
+                      "0": "Abiquiu"
+                    }
+                  },
+                  {
+                    "identities": [
+                      {
+                        "scopeId": {
+                          "Comparison": {
+                            "ComparisonKind": 0,
+                            "Left": {
+                              "Column": {
+                                "Expression": {
+                                  "SourceRef": {
+                                    "Entity": "URGWOM_Dim"
+                                  }
+                                },
+                                "Property": "Reservoir"
+                              }
+                            },
+                            "Right": {
+                              "Literal": {
+                                "Value": "'Abiquiu'"
+                              }
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "scopeId": {
+                          "Comparison": {
+                            "ComparisonKind": 0,
+                            "Left": {
+                              "Column": {
+                                "Expression": {
+                                  "SourceRef": {
+                                    "Entity": "URGWOM_Dim"
+                                  }
+                                },
+                                "Property": "ActionType"
+                              }
+                            },
+                            "Right": {
+                              "Literal": {
+                                "Value": "'GainLoss'"
+                              }
+                            }
+                          }
+                        }
+                      }
+                    ],
+                    "valueMap": {
+                      "0": "Abiquiu",
+                      "1": "GainLoss"
+                    }
+                  },
+                  {
+                    "identities": [
+                      {
+                        "scopeId": {
+                          "Comparison": {
+                            "ComparisonKind": 0,
+                            "Left": {
+                              "Column": {
+                                "Expression": {
+                                  "SourceRef": {
+                                    "Entity": "URGWOM_Dim"
+                                  }
+                                },
+                                "Property": "Reservoir"
+                              }
+                            },
+                            "Right": {
+                              "Literal": {
+                                "Value": "'Abiquiu'"
+                              }
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "scopeId": {
+                          "Comparison": {
+                            "ComparisonKind": 0,
+                            "Left": {
+                              "Column": {
+                                "Expression": {
+                                  "SourceRef": {
+                                    "Entity": "URGWOM_Dim"
+                                  }
+                                },
+                                "Property": "ActionType"
+                              }
+                            },
+                            "Right": {
+                              "Literal": {
+                                "Value": "'Inflow'"
+                              }
+                            }
+                          }
+                        }
+                      }
+                    ],
+                    "valueMap": {
+                      "0": "Abiquiu",
+                      "1": "Inflow"
+                    }
+                  },
+                  {
+                    "identities": [
+                      {
+                        "scopeId": {
+                          "Comparison": {
+                            "ComparisonKind": 0,
+                            "Left": {
+                              "Column": {
+                                "Expression": {
+                                  "SourceRef": {
+                                    "Entity": "URGWOM_Dim"
+                                  }
+                                },
+                                "Property": "Reservoir"
+                              }
+                            },
+                            "Right": {
+                              "Literal": {
+                                "Value": "'Abiquiu'"
+                              }
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "scopeId": {
+                          "Comparison": {
+                            "ComparisonKind": 0,
+                            "Left": {
+                              "Column": {
+                                "Expression": {
+                                  "SourceRef": {
+                                    "Entity": "URGWOM_Dim"
+                                  }
+                                },
+                                "Property": "ActionType"
+                              }
+                            },
+                            "Right": {
+                              "Literal": {
+                                "Value": "'Release'"
+                              }
+                            }
+                          }
+                        }
+                      }
+                    ],
+                    "valueMap": {
+                      "0": "Abiquiu",
+                      "1": "Release"
+                    }
+                  },
+                  {
+                    "identities": [
+                      {
+                        "scopeId": {
+                          "Comparison": {
+                            "ComparisonKind": 0,
+                            "Left": {
+                              "Column": {
+                                "Expression": {
+                                  "SourceRef": {
+                                    "Entity": "URGWOM_Dim"
+                                  }
+                                },
+                                "Property": "Reservoir"
+                              }
+                            },
+                            "Right": {
+                              "Literal": {
+                                "Value": "'Abiquiu'"
+                              }
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "scopeId": {
+                          "Comparison": {
+                            "ComparisonKind": 0,
+                            "Left": {
+                              "Column": {
+                                "Expression": {
+                                  "SourceRef": {
+                                    "Entity": "URGWOM_Dim"
+                                  }
+                                },
+                                "Property": "ActionType"
+                              }
+                            },
+                            "Right": {
+                              "Literal": {
+                                "Value": "'Transfer'"
+                              }
+                            }
+                          }
+                        }
+                      }
+                    ],
+                    "valueMap": {
+                      "0": "Abiquiu",
+                      "1": "Transfer"
+                    }
+                  },
+                  {
+                    "identities": [
+                      {
+                        "scopeId": {
+                          "Comparison": {
+                            "ComparisonKind": 0,
+                            "Left": {
+                              "Column": {
+                                "Expression": {
+                                  "SourceRef": {
+                                    "Entity": "URGWOM_Dim"
+                                  }
+                                },
+                                "Property": "Reservoir"
+                              }
+                            },
+                            "Right": {
+                              "Literal": {
+                                "Value": "'El Vado'"
+                              }
+                            }
+                          }
+                        }
+                      }
+                    ],
+                    "valueMap": {
+                      "0": "El Vado"
+                    }
+                  },
+                  {
+                    "identities": [
+                      {
+                        "scopeId": {
+                          "Comparison": {
+                            "ComparisonKind": 0,
+                            "Left": {
+                              "Column": {
+                                "Expression": {
+                                  "SourceRef": {
+                                    "Entity": "URGWOM_Dim"
+                                  }
+                                },
+                                "Property": "Reservoir"
+                              }
+                            },
+                            "Right": {
+                              "Literal": {
+                                "Value": "'El Vado'"
+                              }
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "scopeId": {
+                          "Comparison": {
+                            "ComparisonKind": 0,
+                            "Left": {
+                              "Column": {
+                                "Expression": {
+                                  "SourceRef": {
+                                    "Entity": "URGWOM_Dim"
+                                  }
+                                },
+                                "Property": "ActionType"
+                              }
+                            },
+                            "Right": {
+                              "Literal": {
+                                "Value": "'GainLoss'"
+                              }
+                            }
+                          }
+                        }
+                      }
+                    ],
+                    "valueMap": {
+                      "0": "El Vado",
+                      "1": "GainLoss"
+                    }
+                  },
+                  {
+                    "identities": [
+                      {
+                        "scopeId": {
+                          "Comparison": {
+                            "ComparisonKind": 0,
+                            "Left": {
+                              "Column": {
+                                "Expression": {
+                                  "SourceRef": {
+                                    "Entity": "URGWOM_Dim"
+                                  }
+                                },
+                                "Property": "Reservoir"
+                              }
+                            },
+                            "Right": {
+                              "Literal": {
+                                "Value": "'El Vado'"
+                              }
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "scopeId": {
+                          "Comparison": {
+                            "ComparisonKind": 0,
+                            "Left": {
+                              "Column": {
+                                "Expression": {
+                                  "SourceRef": {
+                                    "Entity": "URGWOM_Dim"
+                                  }
+                                },
+                                "Property": "ActionType"
+                              }
+                            },
+                            "Right": {
+                              "Literal": {
+                                "Value": "'Inflow'"
+                              }
+                            }
+                          }
+                        }
+                      }
+                    ],
+                    "valueMap": {
+                      "0": "El Vado",
+                      "1": "Inflow"
+                    }
+                  },
+                  {
+                    "identities": [
+                      {
+                        "scopeId": {
+                          "Comparison": {
+                            "ComparisonKind": 0,
+                            "Left": {
+                              "Column": {
+                                "Expression": {
+                                  "SourceRef": {
+                                    "Entity": "URGWOM_Dim"
+                                  }
+                                },
+                                "Property": "Reservoir"
+                              }
+                            },
+                            "Right": {
+                              "Literal": {
+                                "Value": "'El Vado'"
+                              }
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "scopeId": {
+                          "Comparison": {
+                            "ComparisonKind": 0,
+                            "Left": {
+                              "Column": {
+                                "Expression": {
+                                  "SourceRef": {
+                                    "Entity": "URGWOM_Dim"
+                                  }
+                                },
+                                "Property": "ActionType"
+                              }
+                            },
+                            "Right": {
+                              "Literal": {
+                                "Value": "'Release'"
+                              }
+                            }
+                          }
+                        }
+                      }
+                    ],
+                    "valueMap": {
+                      "0": "El Vado",
+                      "1": "Release"
+                    }
+                  },
+                  {
+                    "identities": [
+                      {
+                        "scopeId": {
+                          "Comparison": {
+                            "ComparisonKind": 0,
+                            "Left": {
+                              "Column": {
+                                "Expression": {
+                                  "SourceRef": {
+                                    "Entity": "URGWOM_Dim"
+                                  }
+                                },
+                                "Property": "Reservoir"
+                              }
+                            },
+                            "Right": {
+                              "Literal": {
+                                "Value": "'El Vado'"
+                              }
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "scopeId": {
+                          "Comparison": {
+                            "ComparisonKind": 0,
+                            "Left": {
+                              "Column": {
+                                "Expression": {
+                                  "SourceRef": {
+                                    "Entity": "URGWOM_Dim"
+                                  }
+                                },
+                                "Property": "ActionType"
+                              }
+                            },
+                            "Right": {
+                              "Literal": {
+                                "Value": "'Transfer'"
+                              }
+                            }
+                          }
+                        }
+                      }
+                    ],
+                    "valueMap": {
+                      "0": "El Vado",
+                      "1": "Transfer"
+                    }
+                  },
+                  {
+                    "identities": [
+                      {
+                        "scopeId": {
+                          "Comparison": {
+                            "ComparisonKind": 0,
+                            "Left": {
+                              "Column": {
+                                "Expression": {
+                                  "SourceRef": {
+                                    "Entity": "URGWOM_Dim"
+                                  }
+                                },
+                                "Property": "Reservoir"
+                              }
+                            },
+                            "Right": {
+                              "Literal": {
+                                "Value": "'Elephant Butte'"
+                              }
+                            }
+                          }
+                        }
+                      }
+                    ],
+                    "valueMap": {
+                      "0": "Elephant Butte"
+                    }
+                  },
+                  {
+                    "identities": [
+                      {
+                        "scopeId": {
+                          "Comparison": {
+                            "ComparisonKind": 0,
+                            "Left": {
+                              "Column": {
+                                "Expression": {
+                                  "SourceRef": {
+                                    "Entity": "URGWOM_Dim"
+                                  }
+                                },
+                                "Property": "Reservoir"
+                              }
+                            },
+                            "Right": {
+                              "Literal": {
+                                "Value": "'Elephant Butte'"
+                              }
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "scopeId": {
+                          "Comparison": {
+                            "ComparisonKind": 0,
+                            "Left": {
+                              "Column": {
+                                "Expression": {
+                                  "SourceRef": {
+                                    "Entity": "URGWOM_Dim"
+                                  }
+                                },
+                                "Property": "ActionType"
+                              }
+                            },
+                            "Right": {
+                              "Literal": {
+                                "Value": "'GainLoss'"
+                              }
+                            }
+                          }
+                        }
+                      }
+                    ],
+                    "valueMap": {
+                      "0": "Elephant Butte",
+                      "1": "GainLoss"
+                    }
+                  },
+                  {
+                    "identities": [
+                      {
+                        "scopeId": {
+                          "Comparison": {
+                            "ComparisonKind": 0,
+                            "Left": {
+                              "Column": {
+                                "Expression": {
+                                  "SourceRef": {
+                                    "Entity": "URGWOM_Dim"
+                                  }
+                                },
+                                "Property": "Reservoir"
+                              }
+                            },
+                            "Right": {
+                              "Literal": {
+                                "Value": "'Elephant Butte'"
+                              }
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "scopeId": {
+                          "Comparison": {
+                            "ComparisonKind": 0,
+                            "Left": {
+                              "Column": {
+                                "Expression": {
+                                  "SourceRef": {
+                                    "Entity": "URGWOM_Dim"
+                                  }
+                                },
+                                "Property": "ActionType"
+                              }
+                            },
+                            "Right": {
+                              "Literal": {
+                                "Value": "'Inflow'"
+                              }
+                            }
+                          }
+                        }
+                      }
+                    ],
+                    "valueMap": {
+                      "0": "Elephant Butte",
+                      "1": "Inflow"
+                    }
+                  },
+                  {
+                    "identities": [
+                      {
+                        "scopeId": {
+                          "Comparison": {
+                            "ComparisonKind": 0,
+                            "Left": {
+                              "Column": {
+                                "Expression": {
+                                  "SourceRef": {
+                                    "Entity": "URGWOM_Dim"
+                                  }
+                                },
+                                "Property": "Reservoir"
+                              }
+                            },
+                            "Right": {
+                              "Literal": {
+                                "Value": "'Elephant Butte'"
+                              }
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "scopeId": {
+                          "Comparison": {
+                            "ComparisonKind": 0,
+                            "Left": {
+                              "Column": {
+                                "Expression": {
+                                  "SourceRef": {
+                                    "Entity": "URGWOM_Dim"
+                                  }
+                                },
+                                "Property": "ActionType"
+                              }
+                            },
+                            "Right": {
+                              "Literal": {
+                                "Value": "'Release'"
+                              }
+                            }
+                          }
+                        }
+                      }
+                    ],
+                    "valueMap": {
+                      "0": "Elephant Butte",
+                      "1": "Release"
+                    }
+                  },
+                  {
+                    "identities": [
+                      {
+                        "scopeId": {
+                          "Comparison": {
+                            "ComparisonKind": 0,
+                            "Left": {
+                              "Column": {
+                                "Expression": {
+                                  "SourceRef": {
+                                    "Entity": "URGWOM_Dim"
+                                  }
+                                },
+                                "Property": "Reservoir"
+                              }
+                            },
+                            "Right": {
+                              "Literal": {
+                                "Value": "'Elephant Butte'"
+                              }
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "scopeId": {
+                          "Comparison": {
+                            "ComparisonKind": 0,
+                            "Left": {
+                              "Column": {
+                                "Expression": {
+                                  "SourceRef": {
+                                    "Entity": "URGWOM_Dim"
+                                  }
+                                },
+                                "Property": "ActionType"
+                              }
+                            },
+                            "Right": {
+                              "Literal": {
+                                "Value": "'Transfer'"
+                              }
+                            }
+                          }
+                        }
+                      }
+                    ],
+                    "valueMap": {
+                      "0": "Elephant Butte",
+                      "1": "Transfer"
+                    }
+                  },
+                  {
+                    "identities": [
+                      {
+                        "scopeId": {
+                          "Comparison": {
+                            "ComparisonKind": 0,
+                            "Left": {
+                              "Column": {
+                                "Expression": {
+                                  "SourceRef": {
+                                    "Entity": "URGWOM_Dim"
+                                  }
+                                },
+                                "Property": "Reservoir"
+                              }
+                            },
+                            "Right": {
+                              "Literal": {
+                                "Value": "'Heron'"
+                              }
+                            }
+                          }
+                        }
+                      }
+                    ],
+                    "valueMap": {
+                      "0": "Heron"
+                    }
+                  },
+                  {
+                    "identities": [
+                      {
+                        "scopeId": {
+                          "Comparison": {
+                            "ComparisonKind": 0,
+                            "Left": {
+                              "Column": {
+                                "Expression": {
+                                  "SourceRef": {
+                                    "Entity": "URGWOM_Dim"
+                                  }
+                                },
+                                "Property": "Reservoir"
+                              }
+                            },
+                            "Right": {
+                              "Literal": {
+                                "Value": "'Heron'"
+                              }
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "scopeId": {
+                          "Comparison": {
+                            "ComparisonKind": 0,
+                            "Left": {
+                              "Column": {
+                                "Expression": {
+                                  "SourceRef": {
+                                    "Entity": "URGWOM_Dim"
+                                  }
+                                },
+                                "Property": "ActionType"
+                              }
+                            },
+                            "Right": {
+                              "Literal": {
+                                "Value": "'Begin Year Allocation'"
+                              }
+                            }
+                          }
+                        }
+                      }
+                    ],
+                    "valueMap": {
+                      "0": "Heron",
+                      "1": "Begin Year Allocation"
+                    }
+                  },
+                  {
+                    "identities": [
+                      {
+                        "scopeId": {
+                          "Comparison": {
+                            "ComparisonKind": 0,
+                            "Left": {
+                              "Column": {
+                                "Expression": {
+                                  "SourceRef": {
+                                    "Entity": "URGWOM_Dim"
+                                  }
+                                },
+                                "Property": "Reservoir"
+                              }
+                            },
+                            "Right": {
+                              "Literal": {
+                                "Value": "'Heron'"
+                              }
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "scopeId": {
+                          "Comparison": {
+                            "ComparisonKind": 0,
+                            "Left": {
+                              "Column": {
+                                "Expression": {
+                                  "SourceRef": {
+                                    "Entity": "URGWOM_Dim"
+                                  }
+                                },
+                                "Property": "ActionType"
+                              }
+                            },
+                            "Right": {
+                              "Literal": {
+                                "Value": "'Release'"
+                              }
+                            }
+                          }
+                        }
+                      }
+                    ],
+                    "valueMap": {
+                      "0": "Heron",
+                      "1": "Release"
+                    }
+                  },
+                  {
+                    "identities": [
+                      {
+                        "scopeId": {
+                          "Comparison": {
+                            "ComparisonKind": 0,
+                            "Left": {
+                              "Column": {
+                                "Expression": {
+                                  "SourceRef": {
+                                    "Entity": "URGWOM_Dim"
+                                  }
+                                },
+                                "Property": "Reservoir"
+                              }
+                            },
+                            "Right": {
+                              "Literal": {
+                                "Value": "'Heron'"
+                              }
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "scopeId": {
+                          "Comparison": {
+                            "ComparisonKind": 0,
+                            "Left": {
+                              "Column": {
+                                "Expression": {
+                                  "SourceRef": {
+                                    "Entity": "URGWOM_Dim"
+                                  }
+                                },
+                                "Property": "ActionType"
+                              }
+                            },
+                            "Right": {
+                              "Literal": {
+                                "Value": "'Slot Inflow'"
+                              }
+                            }
+                          }
+                        }
+                      }
+                    ],
+                    "valueMap": {
+                      "0": "Heron",
+                      "1": "Slot Inflow"
+                    }
+                  },
+                  {
+                    "identities": [
+                      {
+                        "scopeId": {
+                          "Comparison": {
+                            "ComparisonKind": 0,
+                            "Left": {
+                              "Column": {
+                                "Expression": {
+                                  "SourceRef": {
+                                    "Entity": "URGWOM_Dim"
+                                  }
+                                },
+                                "Property": "Reservoir"
+                              }
+                            },
+                            "Right": {
+                              "Literal": {
+                                "Value": "'Heron'"
+                              }
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "scopeId": {
+                          "Comparison": {
+                            "ComparisonKind": 0,
+                            "Left": {
+                              "Column": {
+                                "Expression": {
+                                  "SourceRef": {
+                                    "Entity": "URGWOM_Dim"
+                                  }
+                                },
+                                "Property": "ActionType"
+                              }
+                            },
+                            "Right": {
+                              "Literal": {
+                                "Value": "'Transfer'"
+                              }
+                            }
+                          }
+                        }
+                      }
+                    ],
+                    "valueMap": {
+                      "0": "Heron",
+                      "1": "Transfer"
+                    }
+                  },
+                  {
+                    "identities": [
+                      {
+                        "scopeId": {
+                          "Comparison": {
+                            "ComparisonKind": 0,
+                            "Left": {
+                              "Column": {
+                                "Expression": {
+                                  "SourceRef": {
+                                    "Entity": "URGWOM_Dim"
+                                  }
+                                },
+                                "Property": "Reservoir"
+                              }
+                            },
+                            "Right": {
+                              "Literal": {
+                                "Value": "'HeronTotal'"
+                              }
+                            }
+                          }
+                        }
+                      }
+                    ],
+                    "valueMap": {
+                      "0": "HeronTotal"
+                    }
+                  },
+                  {
+                    "identities": [
+                      {
+                        "scopeId": {
+                          "Comparison": {
+                            "ComparisonKind": 0,
+                            "Left": {
+                              "Column": {
+                                "Expression": {
+                                  "SourceRef": {
+                                    "Entity": "URGWOM_Dim"
+                                  }
+                                },
+                                "Property": "Reservoir"
+                              }
+                            },
+                            "Right": {
+                              "Literal": {
+                                "Value": "'HeronTotal'"
+                              }
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "scopeId": {
+                          "Comparison": {
+                            "ComparisonKind": 0,
+                            "Left": {
+                              "Column": {
+                                "Expression": {
+                                  "SourceRef": {
+                                    "Entity": "URGWOM_Dim"
+                                  }
+                                },
+                                "Property": "ActionType"
+                              }
+                            },
+                            "Right": {
+                              "Literal": {
+                                "Value": "'Gain'"
+                              }
+                            }
+                          }
+                        }
+                      }
+                    ],
+                    "valueMap": {
+                      "0": "HeronTotal",
+                      "1": "Gain"
+                    }
+                  },
+                  {
+                    "identities": [
+                      {
+                        "scopeId": {
+                          "Comparison": {
+                            "ComparisonKind": 0,
+                            "Left": {
+                              "Column": {
+                                "Expression": {
+                                  "SourceRef": {
+                                    "Entity": "URGWOM_Dim"
+                                  }
+                                },
+                                "Property": "Reservoir"
+                              }
+                            },
+                            "Right": {
+                              "Literal": {
+                                "Value": "'HeronTotal'"
+                              }
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "scopeId": {
+                          "Comparison": {
+                            "ComparisonKind": 0,
+                            "Left": {
+                              "Column": {
+                                "Expression": {
+                                  "SourceRef": {
+                                    "Entity": "URGWOM_Dim"
+                                  }
+                                },
+                                "Property": "ActionType"
+                              }
+                            },
+                            "Right": {
+                              "Literal": {
+                                "Value": "'Inflow'"
+                              }
+                            }
+                          }
+                        }
+                      }
+                    ],
+                    "valueMap": {
+                      "0": "HeronTotal",
+                      "1": "Inflow"
+                    }
+                  },
+                  {
+                    "identities": [
+                      {
+                        "scopeId": {
+                          "Comparison": {
+                            "ComparisonKind": 0,
+                            "Left": {
+                              "Column": {
+                                "Expression": {
+                                  "SourceRef": {
+                                    "Entity": "URGWOM_Dim"
+                                  }
+                                },
+                                "Property": "Reservoir"
+                              }
+                            },
+                            "Right": {
+                              "Literal": {
+                                "Value": "'HeronTotal'"
+                              }
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "scopeId": {
+                          "Comparison": {
+                            "ComparisonKind": 0,
+                            "Left": {
+                              "Column": {
+                                "Expression": {
+                                  "SourceRef": {
+                                    "Entity": "URGWOM_Dim"
+                                  }
+                                },
+                                "Property": "ActionType"
+                              }
+                            },
+                            "Right": {
+                              "Literal": {
+                                "Value": "'Inflow_Hydr'"
+                              }
+                            }
+                          }
+                        }
+                      }
+                    ],
+                    "valueMap": {
+                      "0": "HeronTotal",
+                      "1": "Inflow_Hydr"
+                    }
+                  },
+                  {
+                    "identities": [
+                      {
+                        "scopeId": {
+                          "Comparison": {
+                            "ComparisonKind": 0,
+                            "Left": {
+                              "Column": {
+                                "Expression": {
+                                  "SourceRef": {
+                                    "Entity": "URGWOM_Dim"
+                                  }
+                                },
+                                "Property": "Reservoir"
+                              }
+                            },
+                            "Right": {
+                              "Literal": {
+                                "Value": "'HeronTotal'"
+                              }
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "scopeId": {
+                          "Comparison": {
+                            "ComparisonKind": 0,
+                            "Left": {
+                              "Column": {
+                                "Expression": {
+                                  "SourceRef": {
+                                    "Entity": "URGWOM_Dim"
+                                  }
+                                },
+                                "Property": "ActionType"
+                              }
+                            },
+                            "Right": {
+                              "Literal": {
+                                "Value": "'Loss'"
+                              }
+                            }
+                          }
+                        }
+                      }
+                    ],
+                    "valueMap": {
+                      "0": "HeronTotal",
+                      "1": "Loss"
+                    }
+                  },
+                  {
+                    "identities": [
+                      {
+                        "scopeId": {
+                          "Comparison": {
+                            "ComparisonKind": 0,
+                            "Left": {
+                              "Column": {
+                                "Expression": {
+                                  "SourceRef": {
+                                    "Entity": "URGWOM_Dim"
+                                  }
+                                },
+                                "Property": "Reservoir"
+                              }
+                            },
+                            "Right": {
+                              "Literal": {
+                                "Value": "'HeronTotal'"
+                              }
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "scopeId": {
+                          "Comparison": {
+                            "ComparisonKind": 0,
+                            "Left": {
+                              "Column": {
+                                "Expression": {
+                                  "SourceRef": {
+                                    "Entity": "URGWOM_Dim"
+                                  }
+                                },
+                                "Property": "ActionType"
+                              }
+                            },
+                            "Right": {
+                              "Literal": {
+                                "Value": "'Release'"
+                              }
+                            }
+                          }
+                        }
+                      }
+                    ],
+                    "valueMap": {
+                      "0": "HeronTotal",
+                      "1": "Release"
+                    }
+                  },
+                  {
+                    "identities": [
+                      {
+                        "scopeId": {
+                          "Comparison": {
+                            "ComparisonKind": 0,
+                            "Left": {
+                              "Column": {
+                                "Expression": {
+                                  "SourceRef": {
+                                    "Entity": "URGWOM_Dim"
+                                  }
+                                },
+                                "Property": "Reservoir"
+                              }
+                            },
+                            "Right": {
+                              "Literal": {
+                                "Value": "'HeronTotal'"
+                              }
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "scopeId": {
+                          "Comparison": {
+                            "ComparisonKind": 0,
+                            "Left": {
+                              "Column": {
+                                "Expression": {
+                                  "SourceRef": {
+                                    "Entity": "URGWOM_Dim"
+                                  }
+                                },
+                                "Property": "ActionType"
+                              }
+                            },
+                            "Right": {
+                              "Literal": {
+                                "Value": "'Seepage'"
+                              }
+                            }
+                          }
+                        }
+                      }
+                    ],
+                    "valueMap": {
+                      "0": "HeronTotal",
+                      "1": "Seepage"
+                    }
+                  }
+                ]
+              },
+              "expansionStates": [
+                {
+                  "roles": [
+                    "Values"
+                  ],
+                  "levels": [
+                    {
+                      "queryRefs": [
+                        "URGWOM_Dim.Reservoir"
+                      ],
+                      "isCollapsed": true,
+                      "identityKeys": [
+                        {
+                          "Column": {
+                            "Expression": {
+                              "SourceRef": {
+                                "Entity": "URGWOM_Dim"
+                              }
+                            },
+                            "Property": "Reservoir"
+                          }
+                        }
+                      ],
+                      "isPinned": true
+                    },
+                    {
+                      "queryRefs": [
+                        "URGWOM_Dim.ActionType"
+                      ],
+                      "isCollapsed": true,
+                      "identityKeys": [
+                        {
+                          "Column": {
+                            "Expression": {
+                              "SourceRef": {
+                                "Entity": "URGWOM_Dim"
+                              }
+                            },
+                            "Property": "ActionType"
+                          }
+                        }
+                      ],
+                      "isPinned": true
+                    },
+                    {
+                      "queryRefs": [
+                        "URGWOM_Dim.ActionSubtype"
+                      ],
+                      "isCollapsed": true,
+                      "isPinned": true
+                    }
+                  ],
+                  "root": {
+                    "identityValues": null
+                  }
+                }
+              ]
+            }
+          },
+          "4df7e201aa5a94ed7560": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "7fbd80d029c224bc5bfa",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Totalizers_Timeseries"
+                        }
+                      },
+                      "Property": "LogDate"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "slicer",
+              "objects": {
+                "merge": {
+                  "general": [
+                    {
+                      "properties": {
+                        "filter": {
+                          "filter": {
+                            "Version": 2,
+                            "From": [
+                              {
+                                "Name": "t",
+                                "Entity": "Totalizers_Timeseries",
+                                "Type": 0
+                              }
+                            ],
+                            "Where": [
+                              {
+                                "Condition": {
+                                  "And": {
+                                    "Left": {
+                                      "Comparison": {
+                                        "ComparisonKind": 2,
+                                        "Left": {
+                                          "Column": {
+                                            "Expression": {
+                                              "SourceRef": {
+                                                "Source": "t"
+                                              }
+                                            },
+                                            "Property": "LogDate"
+                                          }
+                                        },
+                                        "Right": {
+                                          "Literal": {
+                                            "Value": "datetime'2024-01-01T00:00:00'"
+                                          }
+                                        }
+                                      }
+                                    },
+                                    "Right": {
+                                      "Comparison": {
+                                        "ComparisonKind": 3,
+                                        "Left": {
+                                          "Column": {
+                                            "Expression": {
+                                              "SourceRef": {
+                                                "Source": "t"
+                                              }
+                                            },
+                                            "Property": "LogDate"
+                                          }
+                                        },
+                                        "Right": {
+                                          "Literal": {
+                                            "Value": "datetime'2024-07-16T00:00:00'"
+                                          }
+                                        }
+                                      }
+                                    }
+                                  }
+                                }
+                              }
+                            ]
+                          }
+                        }
+                      }
+                    }
+                  ],
+                  "data": [
+                    {
+                      "properties": {
+                        "startDate": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "datetime'2024-01-01T00:00:00'"
+                            }
+                          }
+                        },
+                        "endDate": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "datetime'2024-07-15T00:00:00'"
+                            }
+                          }
+                        },
+                        "mode": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'Between'"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  ],
+                  "selection": [
+                    {
+                      "properties": {
+                        "strictSingleSelect": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "false"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  ],
+                  "dateRange": [
+                    {
+                      "properties": {
+                        "includeToday": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "true"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  ]
+                }
+              },
+              "orderBy": [
+                {
+                  "Direction": 2,
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Totalizers_Timeseries"
+                        }
+                      },
+                      "Property": "LogDate"
+                    }
+                  }
+                }
+              ],
+              "activeProjections": {
+                "Values": [
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Totalizers_Timeseries"
+                        }
+                      },
+                      "Property": "LogDate"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "aa5dcd6d9a68eee19b03": {
+            "singleVisual": {
+              "visualType": "actionButton",
+              "objects": {}
+            }
+          }
+        },
+        "visualContainerGroups": {
+          "07c65fa9f6834c4af92a": {
+            "children": {
+              "6270e3390678a55b2f7b": {
+                "children": {
+                  "62bb5a7a6d440dd050c3": {
+                    "children": {
+                      "60139680061dbf103c56": {
+                        "isHidden": true
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "objects": {
+      "merge": {
+        "outspacePane": [
+          {
+            "properties": {
+              "expanded": {
+                "expr": {
+                  "Literal": {
+                    "Value": "false"
+                  }
+                }
+              },
+              "visible": {
+                "expr": {
+                  "Literal": {
+                    "Value": "false"
+                  }
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

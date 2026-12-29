@@ -1,0 +1,111 @@
+table Select_MonthDD
+	lineageTag: 3098831e-820e-4359-b39f-754aa9397cae
+
+	column MMMM-YY
+		lineageTag: b547d3f0-a643-4817-933b-40a2cd92ddf6
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: Time_DateKey[MMMM-YY]
+
+		annotation SummarizationSetBy = Automatic
+
+	column Date
+		formatString: General Date
+		lineageTag: 9f6ef02f-b822-4b2a-88f9-f10233a8ce48
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: Time_DateKey[Date]
+
+		annotation SummarizationSetBy = Automatic
+
+	column IsCurrentOrPrior
+		formatString: 0
+		lineageTag: c047ef22-544a-4d22-9559-dd4a21a879af
+		summarizeBy: sum
+		isNameInferred
+		sourceColumn: Time_DateKey[IsCurrentOrPrior]
+
+		annotation SummarizationSetBy = Automatic
+
+	column MonthStartDate
+		formatString: General Date
+		lineageTag: a0f46493-8ae1-4ed8-95db-48c04b751b9d
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: Time_DateKey[MonthStartDate]
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Beginning of Quarter'
+		formatString: General Date
+		lineageTag: f8a119d7-1adc-4f13-a1a2-9aab8af9fd3e
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: Time_DateKey[Beginning of Quarter]
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Cal Yr Start Date'
+		formatString: General Date
+		lineageTag: ef133199-7211-4936-a22b-cc298ce1b322
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: Time_DateKey[Cal Yr Start Date]
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'End of Month'
+		formatString: General Date
+		lineageTag: 9325839d-0317-4c5c-8899-b191c93131e9
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: Time_DateKey[End of Month]
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Cal Yr End Date'
+		formatString: General Date
+		lineageTag: a1e1767a-7d47-41e6-b707-657fa0808a79
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: Time_DateKey[Cal Yr End Date]
+
+		annotation SummarizationSetBy = Automatic
+
+	column EndOfQuarterDate = ```
+			
+			VAR SelectedMonth =
+			    SELECTEDVALUE ( 'Select_MonthDD'[MonthStartDate] )
+			
+			RETURN
+			EOMONTH (
+			    DATE (
+			        YEAR ( SelectedMonth ),
+			        ROUNDUP ( MONTH ( SelectedMonth ) / 3, 0 ) * 3,
+			        1
+			    ),
+			    0
+			)
+			
+			```
+		formatString: General Date
+		lineageTag: b2356c49-5acd-4478-8687-2ff1b4bc3481
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	column MonthYear
+		lineageTag: d755bb84-7da8-440b-8165-2a5a819ecfa2
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: Time_DateKey[MonthYear]
+		sortByColumn: 'End of Month'
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Select_MonthDD = calculated
+		mode: import
+		source = SUMMARIZE(Time_DateKey, Time_DateKey[MMMM-YY], Time_DateKey[Date], Time_DateKey[IsCurrentOrPrior], Time_DateKey[MonthStartDate], Time_DateKey[Beginning of Quarter], Time_DateKey[Cal Yr Start Date], Time_DateKey[End of Month], Time_DateKey[Cal Yr End Date], Time_DateKey[MonthYear])
+
+	annotation PBI_Id = d70979bdd4c54f33bfefac20df8fb7e9
+

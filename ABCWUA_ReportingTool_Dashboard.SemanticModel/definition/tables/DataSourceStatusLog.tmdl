@@ -1,0 +1,116 @@
+table DataSourceStatusLog
+	lineageTag: f3455675-1211-4735-bdf3-3b7df9e3f302
+
+	column DataSourceID
+		dataType: int64
+		formatString: 0
+		sourceProviderType: int
+		lineageTag: dae2facf-90c0-4b4a-bbbf-32a9731ac5fe
+		summarizeBy: none
+		sourceColumn: DataSourceID
+
+		annotation SummarizationSetBy = Automatic
+
+	column DataSourceFilename
+		dataType: string
+		sourceProviderType: varchar(250)
+		lineageTag: a82052d8-277d-45be-8e34-cda05b21b084
+		summarizeBy: none
+		sourceColumn: DataSourceFilename
+
+		annotation SummarizationSetBy = Automatic
+
+	column DataSourceSheetname
+		dataType: string
+		sourceProviderType: varchar(250)
+		lineageTag: 1da870e1-d10e-4fec-a08b-7042a6b072e0
+		summarizeBy: none
+		sourceColumn: DataSourceSheetname
+
+		annotation SummarizationSetBy = Automatic
+
+	column LogDate
+		dataType: dateTime
+		formatString: Long Date
+		sourceProviderType: date
+		lineageTag: 660cbd9d-5ea2-44ee-8478-5e7cdbad07c5
+		summarizeBy: none
+		sourceColumn: LogDate
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column FileExists
+		dataType: int64
+		formatString: 0
+		sourceProviderType: int
+		lineageTag: 10e21444-3f10-4686-9688-760e913b242c
+		summarizeBy: sum
+		sourceColumn: FileExists
+
+		annotation SummarizationSetBy = Automatic
+
+	column ImportStatus
+		dataType: int64
+		formatString: 0
+		sourceProviderType: int
+		lineageTag: a4b73ec9-5017-40af-9ebe-c6665e5ceb25
+		summarizeBy: sum
+		sourceColumn: ImportStatus
+
+		annotation SummarizationSetBy = Automatic
+
+	column ImportTriggered
+		dataType: dateTime
+		formatString: General Date
+		sourceProviderType: datetime2
+		lineageTag: 7520e769-86fc-42f6-975c-a0490c0589ed
+		summarizeBy: none
+		sourceColumn: ImportTriggered
+
+		annotation SummarizationSetBy = Automatic
+
+	column DataflowRefreshStart
+		dataType: dateTime
+		formatString: General Date
+		sourceProviderType: datetime2
+		lineageTag: 68d1df2e-f477-469b-a32e-41992958e89c
+		summarizeBy: none
+		sourceColumn: DataflowRefreshStart
+
+		annotation SummarizationSetBy = Automatic
+
+	column DataflowRefreshEnd
+		dataType: dateTime
+		formatString: General Date
+		sourceProviderType: datetime2
+		lineageTag: b1b69d52-cc34-4b5d-ac29-588213c6a306
+		summarizeBy: none
+		sourceColumn: DataflowRefreshEnd
+
+		annotation SummarizationSetBy = Automatic
+
+	column RefreshStatus
+		dataType: string
+		sourceProviderType: varchar(100)
+		lineageTag: b8c8fef7-9159-491a-9268-d2c48f31f96e
+		summarizeBy: none
+		sourceColumn: RefreshStatus
+
+		annotation SummarizationSetBy = Automatic
+
+	partition DataSourceStatusLog = m
+		mode: directQuery
+		queryGroup: Queries
+		source =
+				let
+				    Source = Sql.Database(Server, Database),
+				    ABCWUA_WR_RT_StatusAggregateScores = Source{[Schema="ABCWUA_WR_RT",Item="DataSourceStatusLog"]}[Data]
+				in
+				    ABCWUA_WR_RT_StatusAggregateScores
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

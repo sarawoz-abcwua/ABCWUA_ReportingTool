@@ -1,0 +1,17 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
+  "name": "43b7e41b7e39bd8692cc",
+  "position": {
+    "x": 0,
+    "y": 0.69565217391300394,
+    "z": 6001,
+    "height": 719.304347826087,
+    "width": 1280,
+    "tabOrder": 3000
+  },
+  "visualGroup": {
+    "displayName": "Popup - Settings",
+    "groupMode": "ScaleMode"
+  },
+  "isHidden": true
+}

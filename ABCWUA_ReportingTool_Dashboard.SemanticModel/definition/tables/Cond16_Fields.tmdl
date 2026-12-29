@@ -1,0 +1,53 @@
+table Cond16_Fields
+	lineageTag: 5bfba06f-885d-467a-ac92-664bd18d4bda
+
+	column Cond16_Fields
+		lineageTag: 9e00eef8-2934-48ea-a11a-cab7632e0a56
+		summarizeBy: none
+		sourceColumn: [Value1]
+		sortByColumn: 'Cond16_Fields Order'
+
+		relatedColumnDetails
+			groupByColumn: 'Cond16_Fields Fields'
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Cond16_Fields Fields'
+		isHidden
+		lineageTag: bb26c007-108e-4650-816f-4f39e9b243fd
+		summarizeBy: none
+		sourceColumn: [Value2]
+		sortByColumn: 'Cond16_Fields Order'
+
+		extendedProperty ParameterMetadata =
+				{
+				  "version": 3,
+				  "kind": 2
+				}
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Cond16_Fields Order'
+		isHidden
+		formatString: 0
+		lineageTag: fe548da8-b513-4092-9c3f-e3ab5b85c60d
+		summarizeBy: sum
+		sourceColumn: [Value3]
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Cond16_Fields = calculated
+		mode: import
+		source =
+				{
+				    ("Total SJC Heron Release", NAMEOF('Cond16'[Cond16_TotalSJCHeronRelease]), 0),
+				    ("Total SJC Abiquiu Release", NAMEOF('Cond16'[Cond16_TotalSJCAbiquiuRelease]), 1),
+				    ("GW Diversion RG-960 & RG-4462", NAMEOF('Cond16'[Cond16_GWDiversion]), 2),
+				    ("DWP Diversion SP-4830", NAMEOF('Cond16'[Cond16_DWPDiversion]), 3),
+				    ("NP Diversion SP-4819", NAMEOF('Cond16'[Cond16_NPDiversion]), 4),
+				    ("Total Diversion From All Sources", NAMEOF([Cond16_TotalDiversion]), 5),
+				    ("Total Return Flow", NAMEOF([Cond16_TotalReturnFlow]),6)
+				}
+
+	annotation PBI_Id = 5fa6f77cdde94e34b720e7a1183321ff
+

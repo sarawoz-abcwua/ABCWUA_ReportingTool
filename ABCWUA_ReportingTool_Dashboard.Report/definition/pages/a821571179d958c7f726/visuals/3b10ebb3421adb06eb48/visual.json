@@ -1,0 +1,287 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
+  "name": "3b10ebb3421adb06eb48",
+  "position": {
+    "x": 539.40119760479047,
+    "y": 433.05389221556891,
+    "z": 7000,
+    "height": 287.42514970059881,
+    "width": 420.59880239520959,
+    "tabOrder": 7000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "AOP_GoldSim_Outputs"
+                    }
+                  },
+                  "Property": "Year_Model"
+                }
+              },
+              "queryRef": "AOP_GoldSim_Outputs.Year_Model",
+              "nativeQueryRef": "Year",
+              "displayName": "Year"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures_AOP"
+                    }
+                  },
+                  "Property": "AOP_GoldSimOutputs_TotalDemand"
+                }
+              },
+              "queryRef": "_Measures_AOP.AOP_GoldSimOutputs_TotalDemand",
+              "nativeQueryRef": "Total Demand",
+              "displayName": "Total Demand"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures_AOP"
+                    }
+                  },
+                  "Property": "AOP_GoldSimOutputs_GroundwaterUsed"
+                }
+              },
+              "queryRef": "_Measures_AOP.AOP_GoldSimOutputs_GroundwaterUsed",
+              "nativeQueryRef": "Groundwater",
+              "displayName": "Groundwater"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures_AOP"
+                    }
+                  },
+                  "Property": "AOP_GoldSimOutputs_SurfaceWater"
+                }
+              },
+              "queryRef": "_Measures_AOP.AOP_GoldSimOutputs_SurfaceWater",
+              "nativeQueryRef": "Surface Water",
+              "displayName": "Surface Water"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures_AOP"
+                    }
+                  },
+                  "Property": "AOP_GoldSimOutputs_Reuse"
+                }
+              },
+              "queryRef": "_Measures_AOP.AOP_GoldSimOutputs_Reuse",
+              "nativeQueryRef": "Reuse",
+              "displayName": "Reuse"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "total": [
+        {
+          "properties": {
+            "totals": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "values": [
+        {
+          "properties": {
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "9D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "columnHeaders": [
+        {
+          "properties": {
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "9D"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "ThemeDataColor": {
+                      "ColorId": 1,
+                      "Percent": 0
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "visualHeader": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "text": {
+              "expr": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures_AOP"
+                    }
+                  },
+                  "Property": "AOP_GoldSimOutputs_Title_HistoricalDemand_Demand"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "10D"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'center'"
+                }
+              }
+            },
+            "bold": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "stylePreset": [
+        {
+          "properties": {
+            "name": {
+              "expr": {
+                "Literal": {
+                  "Value": "'None'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "269e8f78d3e4b98a98a0",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_Measures_AOP"
+              }
+            },
+            "Property": "AOP_ShowYear_Historical"
+          }
+        },
+        "type": "Advanced",
+        "howCreated": "User"
+      },
+      {
+        "name": "53ce48778a7a969e876d",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_Measures_AOP"
+              }
+            },
+            "Property": "AOP_ShowYear_Historical"
+          }
+        },
+        "type": "Advanced",
+        "filter": {
+          "Version": 2,
+          "From": [
+            {
+              "Name": "_",
+              "Entity": "_Measures_AOP",
+              "Type": 0
+            }
+          ],
+          "Where": [
+            {
+              "Condition": {
+                "Comparison": {
+                  "ComparisonKind": 0,
+                  "Left": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Source": "_"
+                        }
+                      },
+                      "Property": "AOP_ShowYear_Historical"
+                    }
+                  },
+                  "Right": {
+                    "Literal": {
+                      "Value": "1L"
+                    }
+                  }
+                }
+              }
+            }
+          ]
+        },
+        "howCreated": "User"
+      }
+    ]
+  }
+}

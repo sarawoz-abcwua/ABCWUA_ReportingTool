@@ -1,0 +1,37 @@
+table DroughtMonitor_Image_URL
+	lineageTag: 41dbb2c2-5f25-4830-9eb4-bfe40d25516a
+
+	column ID
+		dataType: int64
+		formatString: 0
+		sourceProviderType: int
+		lineageTag: 1fd0790d-d7df-4dd3-86d4-eda7f41000bb
+		summarizeBy: count
+		sourceColumn: ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column ImageURL
+		dataType: string
+		sourceProviderType: varchar(max)
+		lineageTag: c3a0ec28-7ef1-4963-a520-66efbd6aeda7
+		dataCategory: ImageUrl
+		summarizeBy: none
+		sourceColumn: ImageURL
+
+		annotation SummarizationSetBy = Automatic
+
+	partition DroughtMonitor_Image_URL = m
+		mode: directQuery
+		queryGroup: Queries
+		source =
+				let
+				    Source = Sql.Database(Server, Database),
+				    ABCWUA_WR_RT_StatusAggregateScores = Source{[Schema="ABCWUA_WR_RT",Item="DroughtMonitor"]}[Data]
+				in
+				    ABCWUA_WR_RT_StatusAggregateScores
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

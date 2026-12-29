@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Warehouse",
+    "displayName": "ABCWUA_WR_ReportingTool"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "f2a6af02-4a20-8570-450e-dff562a58100"
+  }
+}

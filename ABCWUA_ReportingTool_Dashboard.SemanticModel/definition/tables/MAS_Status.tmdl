@@ -1,0 +1,130 @@
+table MAS_Status
+	lineageTag: 2eaef697-baf6-46a1-84da-4c9d3142fd08
+
+	column UID
+		dataType: int64
+		formatString: 0
+		sourceProviderType: int
+		lineageTag: d422faa3-03d5-4a86-a826-b97af98ef990
+		summarizeBy: count
+		sourceColumn: UID
+
+		annotation SummarizationSetBy = Automatic
+
+	column LogDate
+		dataType: dateTime
+		formatString: Long Date
+		sourceProviderType: date
+		lineageTag: 55ae705a-90ce-44c1-828f-127aaf85faa9
+		summarizeBy: none
+		sourceColumn: LogDate
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column TemplateLink
+		dataType: string
+		sourceProviderType: varchar(8000)
+		lineageTag: 30698178-cda9-4bd0-8d9a-a218864f3de8
+		summarizeBy: none
+		sourceColumn: TemplateLink
+
+		annotation SummarizationSetBy = Automatic
+
+	column TemplateCreated
+		dataType: int64
+		formatString: 0
+		sourceProviderType: smallint
+		lineageTag: 5bbbb8c2-a592-4874-ab21-2ccfb81a584c
+		summarizeBy: sum
+		sourceColumn: TemplateCreated
+
+		annotation SummarizationSetBy = Automatic
+
+	column TemplateSent
+		dataType: int64
+		formatString: 0
+		sourceProviderType: smallint
+		lineageTag: 62300b55-e79c-463e-ba28-04331ec6ccbf
+		summarizeBy: sum
+		sourceColumn: TemplateSent
+
+		annotation SummarizationSetBy = Automatic
+
+	column DataReceived
+		dataType: int64
+		formatString: 0
+		sourceProviderType: smallint
+		lineageTag: f3336168-b38d-45f6-a186-884d79eca7c6
+		summarizeBy: sum
+		sourceColumn: DataReceived
+
+		annotation SummarizationSetBy = Automatic
+
+	column DataImported
+		dataType: int64
+		formatString: 0
+		sourceProviderType: smallint
+		lineageTag: 81541f94-490c-4350-9afa-b9dbcc0dbf82
+		summarizeBy: sum
+		sourceColumn: DataImported
+
+		annotation SummarizationSetBy = Automatic
+
+	column TemplateGeneratedDate
+		dataType: dateTime
+		formatString: Long Date
+		sourceProviderType: date
+		lineageTag: b25cbb5b-7a11-4e22-9acc-167f839d28d1
+		summarizeBy: none
+		sourceColumn: TemplateGeneratedDate
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column DateReceivedData
+		dataType: dateTime
+		formatString: Long Date
+		sourceProviderType: date
+		lineageTag: ce004f22-1636-47d9-8bfc-66726c6f8771
+		summarizeBy: none
+		sourceColumn: DateReceivedData
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column DataReceivedLink
+		dataType: string
+		sourceProviderType: varchar(8000)
+		lineageTag: ce059c7b-a970-4fa1-b4ee-5434b474b303
+		summarizeBy: none
+		sourceColumn: DataReceivedLink
+
+		annotation SummarizationSetBy = Automatic
+
+	column ExpectedFilename
+		dataType: string
+		sourceProviderType: varchar(500)
+		lineageTag: 305590db-9e51-45de-9631-f3491ce476e3
+		summarizeBy: none
+		sourceColumn: ExpectedFilename
+
+		annotation SummarizationSetBy = Automatic
+
+	partition MAS_Status = m
+		mode: directQuery
+		queryGroup: Queries
+		source =
+				let
+				    Source = Sql.Database(Server, Database),
+				    ABCWUA_WR_RT_StatusAggregateScores = Source{[Schema="ABCWUA_WR_RT",Item="MAS_Status"]}[Data]
+				in
+				    ABCWUA_WR_RT_StatusAggregateScores
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Exception
+

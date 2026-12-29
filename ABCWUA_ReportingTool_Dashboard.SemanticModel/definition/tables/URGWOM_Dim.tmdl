@@ -1,0 +1,80 @@
+table URGWOM_Dim
+	lineageTag: 6e69f1ed-c09e-49d6-8c36-2eee95bd3a3d
+
+	column ResTransIndex
+		dataType: string
+		sourceProviderType: varchar(8000)
+		lineageTag: 09b29aa2-0584-4bc8-8f8c-1248e0315066
+		summarizeBy: none
+		sourceColumn: ResTransIndex
+
+		annotation SummarizationSetBy = Automatic
+
+	column RiverWareItems
+		dataType: string
+		sourceProviderType: varchar(8000)
+		lineageTag: 387c1785-0c6a-43c9-8d0a-922c02201558
+		summarizeBy: none
+		sourceColumn: RiverWareItems
+
+		annotation SummarizationSetBy = Automatic
+
+	column Reservoir
+		dataType: string
+		sourceProviderType: varchar(8000)
+		lineageTag: c17e8fff-674b-434a-86ac-69de66dd1afa
+		summarizeBy: none
+		sourceColumn: Reservoir
+
+		annotation SummarizationSetBy = Automatic
+
+	column VolumeChange
+		dataType: string
+		sourceProviderType: varchar(8000)
+		lineageTag: 544d5fca-d7fc-42dd-8273-2dee684cbb6b
+		summarizeBy: none
+		sourceColumn: VolumeChange
+
+		annotation SummarizationSetBy = Automatic
+
+	column VolumeUnits
+		dataType: string
+		sourceProviderType: varchar(8000)
+		lineageTag: f7ba26fb-029b-4d49-ace6-231c8d5bcfbd
+		summarizeBy: none
+		sourceColumn: VolumeUnits
+
+		annotation SummarizationSetBy = Automatic
+
+	column ActionType
+		dataType: string
+		sourceProviderType: varchar(8000)
+		lineageTag: 39a6c1de-8710-42f6-bb02-46daa597bf6e
+		summarizeBy: none
+		sourceColumn: ActionType
+
+		annotation SummarizationSetBy = Automatic
+
+	column ActionSubtype
+		dataType: string
+		sourceProviderType: varchar(8000)
+		lineageTag: 16fe59b4-3495-40ad-81e7-795341ebd75d
+		summarizeBy: none
+		sourceColumn: ActionSubtype
+
+		annotation SummarizationSetBy = Automatic
+
+	partition URGWOM_Dim = m
+		mode: directQuery
+		queryGroup: Queries
+		source =
+				let
+				    Source = Sql.Database(Server, Database),
+				    ABCWUA_WR_RT_StatusAggregateScores = Source{[Schema="ABCWUA_WR_RT",Item="URGWOM_Dim"]}[Data]
+				in
+				    ABCWUA_WR_RT_StatusAggregateScores
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,61 @@
+relationship b1aa2f1d-23e3-c5ba-92c6-292f7f6dc29a
+	fromColumn: Totalizers_Timeseries.UID
+	toColumn: Totalizer_Dim.UID
+
+relationship 0a899ded-e281-598c-43a7-183c2b847469
+	fromColumn: Totalizers_Timeseries.LogDate
+	toColumn: Time_DateKey.Date
+
+relationship 3e134a5e-4d6d-020d-e0bb-15d427a0bd97
+	fromColumn: USGS_Streamflow_Timeseries.Date
+	toColumn: Time_DateKey.Date
+
+relationship 7328a090-91cd-77ed-8e7a-c4292b5478ba
+	fromColumn: ReportStatus.LogDate
+	toColumn: Time_DateKey.Date
+
+relationship a004a255-3e1a-ada5-d028-8446db14778a
+	fromColumn: ReportStatus.ReportID
+	toColumn: ReportInfo.ReportID
+
+relationship 741bded1-bca1-ef02-2444-445561ac553b
+	crossFilteringBehavior: bothDirections
+	fromCardinality: one
+	fromColumn: StatusAggregateScores.ReportID
+	toColumn: ReportInfo.ReportID
+
+relationship ca0b962d-fac4-3d74-1937-12e375b5faa3
+	fromColumn: MAS_Readings.LogDate
+	toColumn: Time_DateKey.Date
+
+relationship 770a01aa-e8b5-df0b-fbce-e176f4e0ac7b
+	fromColumn: MAS_Readings.UID
+	toColumn: MAS_Totalizers.UID
+
+relationship 1783e1ba-e648-5012-c3a7-4d1bce012e8d
+	fromColumn: URGWOM_Timeseries.ResTransIndex
+	toColumn: URGWOM_Dim.ResTransIndex
+
+relationship c5bdcc41-e339-015a-42dc-00388243c13a
+	fromColumn: URGWOM_Timeseries.LogDate
+	toColumn: Time_DateKey.Date
+
+relationship eb02ef7a-86a1-1ba0-782a-c4b87c5efa2f
+	crossFilteringBehavior: bothDirections
+	fromColumn: MAS_Readings.LogDate
+	toColumn: MAS_Readings_Other.LogDate
+
+relationship cfcec545-06d4-6b08-b5ea-99dbbe8334ab
+	fromColumn: DataSourceStatusLog.LogDate
+	toColumn: Time_DateKey.Date
+
+relationship fbc725e7-6ce7-ee41-8462-89dbac03d1ba
+	crossFilteringBehavior: bothDirections
+	fromColumn: Dependencies.ReportID
+	toColumn: ReportInfo.ReportID
+
+relationship a6440e0e-5330-83d5-51a9-32bd17800612
+	toCardinality: many
+	fromColumn: DataSourceStatusLog.DataSourceID
+	toColumn: Dependencies.DataSourceID
+

@@ -1,0 +1,31 @@
+table AggregationTypeTable
+	lineageTag: 021461a5-6d36-4470-92cc-8e61f4193807
+
+	column AggregationType
+		lineageTag: 0554b96c-c65a-4784-b04f-2858d7b08346
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [AggregationType]
+
+		annotation SummarizationSetBy = Automatic
+
+	partition AggregationTypeTable = calculated
+		mode: import
+		source =
+				
+				DATATABLE(
+				    "AggregationType", STRING,
+				    {
+				        {"Sum"},
+				        {"Average"},
+				        {"Median"},
+				        {"Count"},
+				        {"Min"},
+				        {"Max"},
+				        {"StandardDeviation"},
+				        {"Variance"}
+				    }
+				)
+
+	annotation PBI_Id = 7101539f4d3d42f1918f758cd40a5853
+

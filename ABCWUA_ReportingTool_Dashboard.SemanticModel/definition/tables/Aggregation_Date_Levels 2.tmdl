@@ -1,0 +1,49 @@
+table 'Aggregation_Date_Levels 2'
+	lineageTag: 4990b2f5-c753-48fa-87bd-c963b013a30f
+
+	column Aggregation_Date_Levels
+		lineageTag: 9d1e191c-8965-4cff-bcb7-11630de17b7d
+		summarizeBy: none
+		sourceColumn: [Value1]
+		sortByColumn: 'Aggregation_Date_Levels Order'
+
+		relatedColumnDetails
+			groupByColumn: 'Aggregation_Date_Levels Fields'
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Aggregation_Date_Levels Fields'
+		isHidden
+		lineageTag: 00ef6c9d-6ec4-4001-bee5-348bc2c431f2
+		summarizeBy: none
+		sourceColumn: [Value2]
+		sortByColumn: 'Aggregation_Date_Levels Order'
+
+		extendedProperty ParameterMetadata =
+				{
+				  "version": 3,
+				  "kind": 2
+				}
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Aggregation_Date_Levels Order'
+		isHidden
+		formatString: 0
+		lineageTag: 76b6b9a3-e998-482c-9be4-174d9d2bfd11
+		summarizeBy: sum
+		sourceColumn: [Value3]
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Aggregation_Date_Levels 2' = calculated
+		mode: import
+		source =
+				{
+				    ("Day", NAMEOF('Time_DateKey'[Date]), 0),
+				    ("Month", NAMEOF('Time_DateKey'[Month]), 1),
+				    ("Year", NAMEOF('Time_DateKey'[Year]), 2)
+				}
+
+	annotation PBI_Id = 22e2719f085746adafc4c384ceaa64ea
+

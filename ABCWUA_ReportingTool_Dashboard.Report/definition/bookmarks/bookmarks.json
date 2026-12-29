@@ -1,0 +1,63 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/bookmarksMetadata/1.0.0/schema.json",
+  "items": [
+    {
+      "name": "d9bfcef3e0060e8178b5",
+      "displayName": "Overview - L2",
+      "children": [
+        "7be97956262dc32ab624"
+      ]
+    },
+    {
+      "name": "96365487157005070627",
+      "displayName": "Overview - Other",
+      "children": [
+        "5229053091b01a0b5038",
+        "63b90e8d0008e05e80c5"
+      ]
+    },
+    {
+      "name": "76bd04e8565a520d64b2",
+      "displayName": "Monthly - L2",
+      "children": [
+        "e0772b13e0ec1722a06c",
+        "ef4d2f494989d3405343",
+        "3a0d8796a256380e01ee",
+        "edb1863d01e04dd75cd0",
+        "f25f815f36c0006720ad",
+        "a93f387c4cb00a9de405"
+      ]
+    },
+    {
+      "name": "f14967216a9274596796",
+      "displayName": "Quarterly - L2",
+      "children": [
+        "d5abf84aed57a3adea40",
+        "c27d6695b7d141680d70",
+        "7c2150ba0cde89523009"
+      ]
+    },
+    {
+      "name": "4171c586080a4cb4728c",
+      "displayName": "Annual - L2",
+      "children": [
+        "953934c3042c19ba592e",
+        "abcb4a0500057b37a040"
+      ]
+    },
+    {
+      "name": "e7f94ab17a4307e38880",
+      "displayName": "Internal - L2",
+      "children": [
+        "44c2c07c8eb36e38b0ed",
+        "4b6f80c305da18227a06",
+        "5a244dc5a2000eb88778",
+        "36f1c69805221d133cc2",
+        "bda9f7ee1b0e53a25440",
+        "423d5d2d784c995d07e1",
+        "dc101630e18711b73e63",
+        "a0210f7703a6cda10bd9"
+      ]
+    }
+  ]
+}

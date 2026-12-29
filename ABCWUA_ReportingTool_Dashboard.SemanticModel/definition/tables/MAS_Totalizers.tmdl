@@ -1,0 +1,140 @@
+table MAS_Totalizers
+	lineageTag: 943c5bfe-4420-43b2-8f7c-215c7c037f55
+
+	column UID
+		dataType: int64
+		formatString: 0
+		sourceProviderType: int
+		lineageTag: 4277e5ee-b7e8-4f42-b78a-8f2ea89f84e8
+		summarizeBy: none
+		sourceColumn: UID
+
+		annotation SummarizationSetBy = Automatic
+
+	column TotalizerName
+		dataType: string
+		sourceProviderType: varchar(100)
+		lineageTag: 04b6ce22-be54-4e0a-8c3c-874e34b20cb1
+		summarizeBy: none
+		sourceColumn: TotalizerName
+
+		annotation SummarizationSetBy = Automatic
+
+	column MeterUnit
+		dataType: double
+		sourceProviderType: float
+		lineageTag: a617a104-ed19-476f-9424-8775d93b4bfc
+		summarizeBy: none
+		sourceColumn: MeterUnit
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column MeterUnitName
+		dataType: string
+		sourceProviderType: varchar(100)
+		lineageTag: 81c55b97-df86-46a6-8198-4bc53c540dd8
+		summarizeBy: none
+		sourceColumn: MeterUnitName
+
+		annotation SummarizationSetBy = Automatic
+
+	column MeterInstalled
+		dataType: dateTime
+		formatString: Long Date
+		sourceProviderType: date
+		lineageTag: aafdee1c-b699-4204-b164-ee379521c38d
+		summarizeBy: none
+		sourceColumn: MeterInstalled
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column ConversionFactor
+		dataType: double
+		sourceProviderType: float
+		lineageTag: ee3cd505-b034-4e94-bd13-28ffa3248d7d
+		summarizeBy: none
+		sourceColumn: ConversionFactor
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column ResponsibleUsername
+		dataType: string
+		sourceProviderType: varchar(100)
+		lineageTag: 86eef41f-357a-48ee-80db-4aff6563c9c1
+		summarizeBy: none
+		sourceColumn: ResponsibleUsername
+
+		annotation SummarizationSetBy = Automatic
+
+	column TemplateFolderPath
+		dataType: string
+		sourceProviderType: varchar(8000)
+		lineageTag: 3697f658-decb-4a6f-a572-0b81985a1dd7
+		summarizeBy: none
+		sourceColumn: TemplateFolderPath
+
+		annotation SummarizationSetBy = Automatic
+
+	column DataReceivedFolderPath
+		dataType: string
+		sourceProviderType: varchar(8000)
+		lineageTag: 0876467d-5315-4be8-9469-66cc0ff1cb83
+		summarizeBy: none
+		sourceColumn: DataReceivedFolderPath
+
+		annotation SummarizationSetBy = Automatic
+
+	column CumulativeValues
+		dataType: int64
+		formatString: 0
+		sourceProviderType: int
+		lineageTag: 8fd8de15-9a82-4507-96a7-63cc5d9e2f77
+		summarizeBy: none
+		sourceColumn: CumulativeValues
+
+		annotation SummarizationSetBy = Automatic
+
+	column SecondaryUser
+		dataType: string
+		lineageTag: 486c49f2-845b-4b7b-88e1-97cb288a8be0
+		summarizeBy: none
+		sourceColumn: SecondaryUser
+
+		annotation SummarizationSetBy = Automatic
+
+	column TemplateGeneratedFolderPath
+		dataType: string
+		lineageTag: d15e60cb-188b-4c0e-b791-d45fa4c4d28c
+		summarizeBy: none
+		sourceColumn: TemplateGeneratedFolderPath
+
+		annotation SummarizationSetBy = Automatic
+
+	column ImportMethod
+		dataType: string
+		lineageTag: 8a71d9cd-e3c6-4da5-9057-9244ecba0545
+		summarizeBy: none
+		sourceColumn: ImportMethod
+
+		annotation SummarizationSetBy = Automatic
+
+	partition MAS_Totalizers = m
+		mode: directQuery
+		queryGroup: Queries
+		source =
+				let
+				    Source = Sql.Database(Server, Database),
+				    ABCWUA_WR_RT_StatusAggregateScores = Source{[Schema="ABCWUA_WR_RT",Item="MAS_Totalizers"]}[Data]
+				in
+				    ABCWUA_WR_RT_StatusAggregateScores
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Exception
+

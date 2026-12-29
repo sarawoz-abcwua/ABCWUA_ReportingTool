@@ -1,0 +1,67 @@
+table StatusAggregateScores
+	lineageTag: 6f43510c-7e04-4250-8858-89c8eb311f3c
+
+	column ReportID
+		dataType: string
+		isNullable: false
+		sourceProviderType: char
+		lineageTag: 63892884-0042-4b6a-a0d1-8bd1e60aa35d
+		summarizeBy: none
+		sourceColumn: ReportID
+
+		annotation SummarizationSetBy = Automatic
+
+	column Ingestion_Status
+		dataType: int64
+		formatString: 0
+		sourceProviderType: int
+		lineageTag: 7db500bc-5f7a-4c37-ab18-ab7247c5746a
+		summarizeBy: sum
+		sourceColumn: Ingestion_Status
+
+		annotation SummarizationSetBy = Automatic
+
+	column ReportGeneration_Status
+		dataType: int64
+		formatString: 0
+		sourceProviderType: int
+		lineageTag: 8f23763a-aa43-466e-a3f4-573e9c829ec8
+		summarizeBy: sum
+		sourceColumn: ReportGeneration_Status
+
+		annotation SummarizationSetBy = Automatic
+
+	column QAQC_Status
+		dataType: int64
+		formatString: 0
+		sourceProviderType: int
+		lineageTag: e112100b-9ce2-4c23-b97c-745e1d381096
+		summarizeBy: sum
+		sourceColumn: QAQC_Status
+
+		annotation SummarizationSetBy = Automatic
+
+	column Overall_Status
+		dataType: int64
+		formatString: 0
+		sourceProviderType: int
+		lineageTag: b5f2c661-91f4-4214-9037-ef2d93860798
+		summarizeBy: sum
+		sourceColumn: Overall_Status
+
+		annotation SummarizationSetBy = Automatic
+
+	partition StatusAggregateScores = m
+		mode: directQuery
+		queryGroup: Queries
+		source =
+				let
+				    Source = Sql.Database(Server, Database),
+				    ABCWUA_WR_RT_StatusAggregateScores = Source{[Schema="ABCWUA_WR_RT",Item="StatusAggregateScores"]}[Data]
+				in
+				    ABCWUA_WR_RT_StatusAggregateScores
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

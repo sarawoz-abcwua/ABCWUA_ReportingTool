@@ -1,0 +1,135 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/report/3.3.0/schema.json",
+  "themeCollection": {
+    "baseTheme": {
+      "name": "CY24SU02",
+      "reportVersionAtImport": {
+        "visual": "1.8.87",
+        "report": "2.0.87",
+        "page": "1.3.87"
+      },
+      "type": "SharedResources"
+    },
+    "customTheme": {
+      "name": "Hazen4164996421689897.json",
+      "reportVersionAtImport": {
+        "visual": "1.8.87",
+        "report": "2.0.87",
+        "page": "1.3.87"
+      },
+      "type": "RegisteredResources"
+    }
+  },
+  "objects": {
+    "section": [
+      {
+        "properties": {
+          "verticalAlignment": {
+            "expr": {
+              "Literal": {
+                "Value": "'Top'"
+              }
+            }
+          }
+        }
+      }
+    ],
+    "outspacePane": [
+      {
+        "properties": {
+          "expanded": {
+            "expr": {
+              "Literal": {
+                "Value": "false"
+              }
+            }
+          },
+          "visible": {
+            "expr": {
+              "Literal": {
+                "Value": "false"
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  "publicCustomVisuals": [
+    "CardBrowser8D7CFFDA2E7E400C9474F41B9EDBBA58",
+    "textSearchSlicerF85E2E78BE4A4D7D9F99ED75B5D71C85",
+    "advanceCardE03760C5AB684758B56AA29F9E6C257B",
+    "ImageCarouselByMAQSoftware1448688110701",
+    "iconMapV34089C0EB522B416294AA926F71B4FDBB",
+    "massFilter2E7137AC1174403C8CF3456F3EB0B7D7",
+    "imagepro72F4F4C66B5C47EDB72C8CA5F4BFCD1A",
+    "BoxandWhiskerByMAQ1823AD39DT234AB532063E128AX"
+  ],
+  "resourcePackages": [
+    {
+      "name": "SharedResources",
+      "type": "SharedResources",
+      "items": [
+        {
+          "name": "CY24SU02",
+          "path": "BaseThemes/CY24SU02.json",
+          "type": "BaseTheme"
+        }
+      ]
+    },
+    {
+      "name": "RegisteredResources",
+      "type": "RegisteredResources",
+      "items": [
+        {
+          "name": "360_F_437519066_OLrSfrnBk5hioG7838065155203471.jpg",
+          "path": "360_F_437519066_OLrSfrnBk5hioG7838065155203471.jpg",
+          "type": "Image"
+        },
+        {
+          "name": "547861303147958309500343.png",
+          "path": "547861303147958309500343.png",
+          "type": "Image"
+        },
+        {
+          "name": "547861345650881389831155.png",
+          "path": "547861345650881389831155.png",
+          "type": "Image"
+        },
+        {
+          "name": "H_Light_Transparent442245377559243.png",
+          "path": "H_Light_Transparent442245377559243.png",
+          "type": "Image"
+        },
+        {
+          "name": "Hazen4164996421689897.json",
+          "path": "Hazen4164996421689897.json",
+          "type": "CustomTheme"
+        },
+        {
+          "name": "MicrosoftTeams-image8032354670103692.png",
+          "path": "MicrosoftTeams-image8032354670103692.png",
+          "type": "Image"
+        },
+        {
+          "name": "R_(1)21528797993260018.png",
+          "path": "R_(1)21528797993260018.png",
+          "type": "Image"
+        },
+        {
+          "name": "White_logo045520808214360775.png",
+          "path": "White_logo045520808214360775.png",
+          "type": "Image"
+        }
+      ]
+    }
+  ],
+  "settings": {
+    "useStylableVisualContainerHeader": true,
+    "exportDataMode": "AllowSummarized",
+    "defaultDrillFilterOtherVisuals": true,
+    "allowChangeFilterTypes": true,
+    "useEnhancedTooltips": true,
+    "useDefaultAggregateDisplayName": true
+  }
+}

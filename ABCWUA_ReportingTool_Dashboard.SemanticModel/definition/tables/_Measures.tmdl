@@ -1,0 +1,513 @@
+table _Measures
+	lineageTag: 8ff10b7d-b570-486c-b03b-cec661a2b5fd
+
+	measure Current_MonthYear_Total = ```
+			
+			VAR SelectedYear = YEAR(SELECTEDVALUE(Totalizers_Timeseries[LogDate]))
+			VAR SelectedMonth = MONTH(SELECTEDVALUE(Totalizers_Timeseries[LogDate]))
+			
+			VAR MostRecentDateWithValues = 
+			    CALCULATE(
+			        MAX(Totalizers_Timeseries[LogDate]),
+			        FILTER(
+			            Totalizers_Timeseries,
+			            NOT(ISBLANK(Totalizers_Timeseries[Volume])) &&
+			            NOT(Totalizers_Timeseries[UID] IN {44, 90})
+			        )
+			    )
+			
+			RETURN
+			IF(
+			    ISBLANK(SELECTEDVALUE(Totalizers_Timeseries[LogDate])),
+			    CALCULATE(
+			        SUM(Totalizers_Timeseries[Volume]),
+			        Totalizers_Timeseries[LogDate] = MostRecentDateWithValues,
+			        NOT(Totalizers_Timeseries[UID] IN {44, 90}),
+			        NOT(Totalizer_Dim[Type] = "Waste Water")
+			    ),
+			    CALCULATE(
+			        SUM(Totalizers_Timeseries[Volume]),
+			            YEAR(Totalizers_Timeseries[LogDate]) = SelectedYear &&
+			            MONTH(Totalizers_Timeseries[LogDate]) = SelectedMonth &&
+			            NOT(Totalizers_Timeseries[UID] IN {44, 90}),
+			            NOT(Totalizer_Dim[Type] = "Waste Water")
+			            
+			    )
+			)
+			
+			```
+		lineageTag: b490eb44-a2ea-49a1-b949-e9c582a997d0
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure Last_YearSameMonth_Total = ```
+			
+			// CALCULATE(
+			//     SUM(Totalizers_Fact_Table[Volume]),
+			//     YEAR(Totalizers_Fact_Table[LogDate]) = YEAR(SELECTEDVALUE(Totalizers_Fact_Table[LogDate])) - 1,
+			//     MONTH(Totalizers_Fact_Table[LogDate]) = MONTH(SELECTEDVALUE(Totalizers_Fact_Table[LogDate]))
+			// )
+			
+			// VAR SelectedLogDate = SELECTEDVALUE(Totalizers_Fact_Table[LogDate])
+			
+			VAR MostRecentDate = 
+			    CALCULATE(
+			        MAX(Totalizers_Timeseries[LogDate]),
+			        FILTER(
+			            Totalizers_Timeseries,
+			            NOT(ISBLANK(Totalizers_Timeseries[Volume])) &&
+			            NOT(Totalizers_Timeseries[UID] IN {44, 90})
+			        )
+			    )
+			-- Find the most recent date with non-blank volume values, excluding specific UIDs
+			
+			VAR MostRecentDatePriorYear = 
+			    DATE(YEAR(MostRecentDate) - 1, MONTH(MostRecentDate), DAY(MostRecentDate))
+			-- Calculate the date one year prior to the most recent date
+			
+			RETURN
+			    CALCULATE(
+			        SUM(Totalizers_Timeseries[Volume]),
+			        Totalizers_Timeseries[LogDate] = MostRecentDatePriorYear &&
+			        NOT(Totalizers_Timeseries[UID] IN {44, 90}),
+			        NOT(Totalizer_Dim[Type] = "Waste Water")
+			    )
+			
+			
+			
+			
+			
+			
+			
+			```
+		lineageTag: 7aecac64-8221-4180-ab74-ffc3ba276ec9
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure Calculate_to_AcreFeet = ```
+			
+			CALCULATE(
+			    SUMX(
+			        Totalizers_Timeseries,
+			        IF(
+			            RELATED(Totalizer_Dim[VolumeUnits]) = "gallons" && Totalizers_Timeseries[UID] IN {90, 44},
+			            -- Convert gallons to acre-feet (1 acre-foot = 325,851.43 gallons)
+			            Totalizers_Timeseries[Volume] / 325851.43,
+			            -- Leave the volume unchanged for acre-feet units
+			            Totalizers_Timeseries[Volume]
+			        )
+			    )
+			)
+			
+			```
+		lineageTag: e89f3d2a-d00c-49f7-9064-c468ad01fb3b
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure Current_MonthYear_Total_AllCategories = ```
+			
+			
+			VAR MostRecentDate = 
+			    CALCULATE(
+			        MAX(Totalizers_Timeseries[LogDate]),
+			        FILTER(
+			            Totalizers_Timeseries,
+			            NOT(ISBLANK(Totalizers_Timeseries[Volume])) &&
+			            NOT(Totalizers_Timeseries[UID] IN {44, 90})
+			        )
+			    )
+			RETURN
+			
+			CALCULATE(
+			    SUM(Totalizers_Timeseries[Volume]),
+			    Totalizers_Timeseries[LogDate] = MostRecentDate,
+			    NOT(Totalizer_Dim[Type] = "Waste Water"),
+			    ALL(Totalizers_Timeseries),  // Replace with your actual category column
+			    NOT(Totalizers_Timeseries[UID] IN {44, 90})  // Exclude specific readings
+			)
+			
+			// CALCULATE(
+			//     SUM(Totalizers_Fact_Table[Volume]),
+			//     YEAR(Totalizers_Fact_Table[LogDate]) = YEAR(SELECTEDVALUE(Totalizers_Fact_Table[LogDate])),
+			//     MONTH(Totalizers_Fact_Table[LogDate]) = MONTH(SELECTEDVALUE(Totalizers_Fact_Table[LogDate])),
+			//     ALL(Totalizers_Fact_Table),  // Replace with your actual category column
+			//     NOT(Totalizers_Fact_Table[UID] IN {44, 90})  // Exclude specific readings
+			// )
+			// )
+			```
+		lineageTag: ec50cb62-24b5-41da-9258-c4ee8ece9f7d
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure Last_YearSameMonth_Total_AllCategories = ```
+			
+			
+			VAR MostRecentDate = 
+			    CALCULATE(
+			        MAX(Totalizers_Timeseries[LogDate]),
+			        FILTER(
+			            Totalizers_Timeseries,
+			            NOT(ISBLANK(Totalizers_Timeseries[Volume])) &&
+			            NOT(Totalizers_Timeseries[UID] IN {44, 90})
+			        )
+			    )
+			-- Find the most recent date with non-blank volume values, excluding specific UIDs
+			
+			VAR MostRecentDatePriorYear = 
+			    DATE(YEAR(MostRecentDate) - 1, MONTH(MostRecentDate), DAY(MostRecentDate))
+			RETURN
+			CALCULATE(
+			    SUM(Totalizers_Timeseries[Volume]),
+			    Totalizers_Timeseries[LogDate] = MostRecentDatePriorYear,
+			    NOT(Totalizer_Dim[Type] = "Waste Water"),
+			    ALL(Totalizers_Timeseries),
+			    NOT(Totalizers_Timeseries[UID] IN {44, 90})  // Exclude specific readings
+			)
+			
+			
+			
+			// CALCULATE(
+			//     SUM(Totalizers_Fact_Table[Volume]),
+			//     YEAR(Totalizers_Fact_Table[LogDate]) = YEAR(SELECTEDVALUE(Totalizers_Fact_Table[LogDate])) - 1,
+			//     MONTH(Totalizers_Fact_Table[LogDate]) = MONTH(SELECTEDVALUE(Totalizers_Fact_Table[LogDate])),
+			//     ALL(Totalizers_Fact_Table),
+			//     NOT(Totalizers_Fact_Table[UID] IN {44, 90})  // Exclude specific readings
+			// )
+			
+			```
+		lineageTag: 2e92fa1b-cc57-44d0-a1ce-b31c37373af9
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure Calculate_Totalizer_Monthly_Diff = ```
+			
+			VAR CurrentMonthVolume = CALCULATE(
+			    SUM(Totalizers_Timeseries[Volume]), 
+			    Totalizers_Timeseries[UID] IN {44,90}
+			)
+			
+			VAR PreviousMonthVolume = CALCULATE(
+			    SUM(Totalizers_Timeseries[Volume]), 
+			    Totalizers_Timeseries[UID] IN {44,90}, 
+			    DATEADD(Totalizers_Timeseries[LogDate], -1, MONTH)
+			)
+			
+			RETURN 
+			    CurrentMonthVolume - PreviousMonthVolume
+			```
+		lineageTag: 0476acec-2d96-4eb2-82d3-aa84b5e3eb85
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure MostRecentDateWithValues = ```
+			
+			VAR MostRecentDate = 
+			    CALCULATE(
+			        MAX(Totalizers_Timeseries[LogDate]),
+			        FILTER(
+			            Totalizers_Timeseries,
+			            NOT(ISBLANK(Totalizers_Timeseries[Volume])) &&
+			            NOT(Totalizers_Timeseries[UID] IN {44, 90})
+			        )
+			    )
+			-- Find the most recent date with non-blank volume values, excluding specific UIDs
+			
+			VAR MostRecentDatePriorYear = 
+			    DATE(YEAR(MostRecentDate) - 1, MONTH(MostRecentDate), DAY(MostRecentDate))
+			-- Calculate the date one year prior to the most recent date
+			
+			RETURN MostRecentDatePriorYear
+			-- Return the date one year prior to the most recent date with values
+			
+			```
+		formatString: General Date
+		lineageTag: 7f77ea87-c761-4c43-97fb-72bba0915921
+
+	measure 'Report URL MRPT' = "https://hazenandsawyer.sharepoint.com/:x:/r/teams/70133-001/Engineering/Reports/MRPT/NWSA%20July%202024%20RG-4462.xlsx?d=wd394cf947cc44785a6e3f2099fc59dd8&csf=1&web=1&e=aXBMpI"
+		lineageTag: 4767dbe5-d974-42ca-8b38-361101b4c2b4
+		dataCategory: WebUrl
+
+	measure DroughtMonitor_URL_Concat = ```
+			CONCATENATEX(DroughtMonitor_Image_URL, DroughtMonitor_Image_URL[ImageURL], "", DroughtMonitor_Image_URL[ID]) 
+			```
+		lineageTag: 61314fe2-3f40-4fa7-80ee-fb1ee887509d
+		dataCategory: ImageUrl
+
+	measure Streamflow_Aggregated = ```
+			
+			SWITCH(
+			    SELECTEDVALUE(AggregationTypeTable[AggregationType]),
+			    "Sum", SUM(USGS_Streamflow_Timeseries[Value]),
+			    "Average", AVERAGE(USGS_Streamflow_Timeseries[Value]),
+			    "Median", MEDIAN(USGS_Streamflow_Timeseries[Value]),
+			    "Count", COUNT(USGS_Streamflow_Timeseries[Value]),
+			    "Min", MIN(USGS_Streamflow_Timeseries[Value]),
+			    "Max", MAX(USGS_Streamflow_Timeseries[Value]),
+			    "StandardDeviation", STDEV.P(USGS_Streamflow_Timeseries[Value]),
+			    "Variance", VAR.P(USGS_Streamflow_Timeseries[Value]),
+			    BLANK() -- Default case if no selection is made
+			)
+			
+			
+			
+			
+			
+			```
+		lineageTag: ca7d9010-9382-4746-9cdd-37cfe71ba2b0
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure Report_Link_R5 = ```
+			
+			VAR SelectedDate = SELECTEDVALUE(Time_DateKey[MMMM-YY]) -- Get selected date
+			VAR ReportURL = 
+			    LOOKUPVALUE(
+			        'ReportStatus'[ReportURL], 
+			        'ReportStatus'[ReportID], "R-5",
+			        'ReportStatus'[LogDate], SelectedDate
+			    )
+			RETURN
+			    IF(ISBLANK(ReportURL), BLANK(), ReportURL)
+			
+			```
+		formatString: 0
+		lineageTag: 15495ffa-028e-47b4-bae3-b081648dcb72
+
+	measure R18_Percentiles
+		lineageTag: 8e011ccd-22a5-4e17-9c55-3cce60760274
+
+	measure 'R14 DWP Surface Water Diversion' = CALCULATE(SUM(Totalizers_Timeseries[Volume]), Totalizers_Timeseries[UID] IN {101, 135})
+		formatString: 0
+		lineageTag: c8514f53-0927-4149-96dd-4707ac8097b1
+
+	measure 'R14 GW Pumping' = CALCULATE(SUM(Totalizers_Timeseries[Volume]), Totalizer_Dim[Type] = "Well")
+		lineageTag: 8b4f6a09-e46b-4784-82d9-f7522e1d712b
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'R14 Non Potable Diversions' = CALCULATE(SUM(Totalizers_Timeseries[Volume]), Totalizer_Dim[Type] = "Non-Potable Project Diversion")
+		lineageTag: b7761768-4ae3-4c27-9532-89d26208c32d
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'R12 GW Pumping' =
+			
+			//CALCULATE(SUM(Totalizers_Timeseries[Volume]), Totalizer_Dim[Type] = "Well")
+			
+			CALCULATE(
+			    SUM(Totalizers_Timeseries[Volume]),
+			    Totalizer_Dim[Type] = "Well",
+			    DATESYTD(Time_DateKey[Date])  -- Ensures accumulation from January 1st to the current date
+			)
+		lineageTag: b894524c-19c4-4693-b889-ee2c83e3ae38
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'R12 GW Pumping for the Selected Year' =
+			
+			CALCULATE(
+			    SUM(Totalizers_Timeseries[Volume]),
+			    Totalizer_Dim[Type] = "Well",
+			    YEAR(Time_DateKey[Date]) = SELECTEDVALUE(Time_DateKey[Year])
+			)
+		lineageTag: 2c504e9d-7ad6-4066-b8ce-b615d2ab01b7
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure DataReady = ```
+			
+			VAR SelectedFrequency =
+			    SELECTEDVALUE ( ReportInfo[ReportFrequency] )
+			
+			VAR SelectedMonth =
+			    SELECTEDVALUE ( 'Select_MonthDD'[MonthStartDate] )
+			
+			VAR LookupDate =
+			    SWITCH (
+			        SelectedFrequency,
+			        "Annual", DATE ( Year(SelectedMonth), 12, 15 ),
+			         DATE(Year(SelectedMonth), Month(SelectedMonth), 15)   -- same base date used for Monthly/Quarterly
+			    )
+			
+			VAR MinSuccess =
+			    MINX (
+			        'Dependencies',
+			        VAR Statusx =
+			            CALCULATE (
+			                MIN ( DataSourceStatusLog[ImportStatus] ),
+			                DataSourceStatusLog[LogDate] = LookupDate
+			            )
+			        RETURN IF ( Statusx = 1, 1, 0 )
+			    )
+			
+			
+			RETURN MinSuccess
+			
+			```
+		formatString: 0
+		lineageTag: ad08aaff-a93f-4dbb-a13a-385dc29d1132
+
+	measure Selected_Month =
+			
+			VAR SelectedDate = SELECTEDVALUE(Select_MonthDD[MMMM-YY])
+			Return SelectedDate
+		lineageTag: d829cc07-7ce7-4585-8910-e16c4b903949
+
+	measure Selected_Quarter =
+			
+			VAR SelectedDate = SELECTEDVALUE(Select_MonthDD[MMMM-YY])
+			VAR SelQ = CALCULATE(MIN(Time_DateKey[QtrYear]), Time_DateKey[MMMM-YY] = SelectedDate)
+			RETURN SelQ
+		lineageTag: 437f4460-05e4-4279-abc2-6b083200d375
+
+	measure Selected_Year =
+			
+			VAR SelectedDate = SELECTEDVALUE(Select_MonthDD[MMMM-YY])
+			VAR SelY = CALCULATE(MIN(Time_DateKey[Year]), Time_DateKey[MMMM-YY] = SelectedDate)
+			RETURN SelY
+		formatString: 0
+		lineageTag: 650068ed-2fa4-4a76-9f3c-075537c24abe
+
+	measure ReportGenerated = ```
+			
+			VAR SelectedFrequency =
+			    SELECTEDVALUE ( ReportInfo[ReportFrequency] )
+			
+			VAR SelectedMonth =
+			    SELECTEDVALUE ( 'Select_MonthDD'[MonthStartDate] )
+			
+			--  Equivalent to PowerApps Switch logic
+			VAR LookupDate =
+			    SWITCH (
+			        SelectedFrequency,
+			        "Annual", DATE ( Year(SelectedMonth), 12, 15 ),
+			         DATE(Year(SelectedMonth), Month(SelectedMonth), 15)   -- same base date used for Monthly/Quarterly
+			    )
+			
+			RETURN
+			CALCULATE (
+			    MAX ( ReportStatus[ReportStatus] ),
+			    ReportStatus[LogDate] = LookupDate
+			)
+			
+			```
+		formatString: 0
+		lineageTag: 1c33284d-33ab-4f1e-bea0-5b7050c214b1
+
+	measure ReportURL = ```
+			
+			VAR SelectedFrequency =
+			    SELECTEDVALUE ( ReportInfo[ReportFrequency] )
+			
+			VAR SelectedMonth =
+			    SELECTEDVALUE ( 'Select_MonthDD'[MonthStartDate] )
+			
+			--  Equivalent to PowerApps Switch logic
+			VAR LookupDate =
+			    SWITCH (
+			        SelectedFrequency,
+			        "Annual", DATE ( Year(SelectedMonth), 12, 15 ),
+			         DATE(Year(SelectedMonth), Month(SelectedMonth), 15)   -- same base date used for Monthly/Quarterly
+			    )
+			
+			RETURN
+			CALCULATE (
+			    MAX ( ReportStatus[ReportURL_Web] ),
+			    ReportStatus[LogDate] = LookupDate
+			)
+			
+			```
+		lineageTag: 35a7fa2f-5153-47aa-be5c-c267e09c0904
+		dataCategory: WebUrl
+
+	measure test = ```
+			
+			VAR SelectedFrequency =
+			    SELECTEDVALUE ( ReportInfo[ReportFrequency] )
+			
+			VAR SelectedReportID =
+			    SELECTEDVALUE ( ReportInfo[ReportID] )
+			
+			VAR DataSourceCount =
+			    CALCULATE (
+			        COUNTROWS ( 'Dependencies' ),
+			        'Dependencies'[ReportID] = SelectedReportID
+			    )
+			
+			VAR NoDataSources =
+			    DataSourceCount = 0
+			
+			VAR Result =
+			    SWITCH (
+			        SelectedFrequency,
+			
+			        -- Monthly = ALL sources must be ready
+			        "Monthly",
+			            CALCULATE (
+			                MIN ( DataSourceStatusLog[LogDate] ),
+			                'Dependencies'[ReportID] = SelectedReportID,
+			                FILTER (
+			                    Time_DateKey,
+			                    Time_DateKey[MMMM-YY] = [Selected_Month]
+			                )
+			            ),
+			
+			        -- Quarterly/Annual = ANY source ready
+			        "Quarterly",
+			            CALCULATE (
+			                MAX ( DataSourceStatusLog[LogDate] ),
+			                'Dependencies'[ReportID] = SelectedReportID,
+			                FILTER (
+			                    Time_DateKey,
+			                    Time_DateKey[QtrYear] = [Selected_Quarter]
+			                )
+			            ),
+			
+			        "Annual",
+			            CALCULATE (
+			                MAX ( DataSourceStatusLog[LogDate] ),
+			                'Dependencies'[ReportID] = SelectedReportID,
+			                FILTER (
+			                    Time_DateKey,
+			                    Time_DateKey[Year] = [Selected_Year]
+			                )
+			            )
+			    )
+			
+			
+			RETURN
+			   Result
+			
+			```
+		formatString: General Date
+		lineageTag: e3f2cc82-3630-4be8-923f-08ad5904af8d
+
+	measure ShowMonth =
+			
+			VAR SelectedMonth = SELECTEDVALUE(Select_MonthDD[End of Month])
+			VAR CurrentMonth = EOMONTH(TODAY(),0)
+			RETURN IF(SelectedMonth <= CurrentMonth, 1, 0)
+		formatString: 0
+		lineageTag: d6dac8f9-b6c5-44b7-9810-21afc258abcf
+
+	measure SelectedTag = SELECTEDVALUE(ReportInfo[ReportNameShort])
+		lineageTag: 79563c72-8593-40c3-a16c-bfc06c0cf132
+
+	column Column
+		isHidden
+		formatString: 0
+		lineageTag: f1dc1a0a-ee1c-4422-afde-a2f504d6be75
+		summarizeBy: sum
+		isNameInferred
+		sourceColumn: [Column]
+
+		annotation SummarizationSetBy = Automatic
+
+	partition _Measures = calculated
+		mode: import
+		source = Row("Column", BLANK())
+
+	annotation PBI_Id = c42d495ac03d45049b735634af717512
+
+	annotation 436ba87b-9c83-4389-a31b-ebd06a36be98 = {"Expression":""}
+

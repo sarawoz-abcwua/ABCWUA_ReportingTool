@@ -1,0 +1,69 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
+  "name": "c2376e4bad968388a23c",
+  "position": {
+    "x": 242.77602523659306,
+    "y": 102.96529968454259,
+    "z": 2000,
+    "height": 533,
+    "width": 794.44794952681389,
+    "tabOrder": 3000
+  },
+  "visual": {
+    "visualType": "PowerApps_PBI_CV_C29F1DCC_81F5_4973_94AD_0517D44CC06A",
+    "query": {
+      "queryState": {
+        "table": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Totalizers_Timeseries"
+                    }
+                  },
+                  "Property": "UID"
+                }
+              },
+              "queryRef": "Totalizers_Fact_Table.UID",
+              "nativeQueryRef": "UID"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "appId": {
+              "expr": {
+                "Literal": {
+                  "Value": "'/providers/Microsoft.PowerApps/apps/00cd18a9-ec97-4d74-a249-71ba6c29d06b'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "visualHeader": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "parentGroupName": "43b7e41b7e39bd8692cc"
+}

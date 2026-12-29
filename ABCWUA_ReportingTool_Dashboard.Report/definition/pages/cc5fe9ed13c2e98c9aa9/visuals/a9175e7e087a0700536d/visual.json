@@ -1,0 +1,282 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
+  "name": "a9175e7e087a0700536d",
+  "position": {
+    "x": 234.78127398311585,
+    "y": 103.14658480429776,
+    "z": 3000,
+    "height": 615.93246354566384,
+    "width": 1045.2187260168839,
+    "tabOrder": 3000
+  },
+  "visual": {
+    "visualType": "clusteredColumnChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Time_DateKey"
+                    }
+                  },
+                  "Property": "YYYYQQ"
+                }
+              },
+              "queryRef": "Time_DateKey.YYYYQQ",
+              "nativeQueryRef": "Quarter",
+              "active": true,
+              "displayName": "Quarter"
+            }
+          ]
+        },
+        "Tooltips": {
+          "projections": [
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Time_DateKey"
+                        }
+                      },
+                      "Property": "QtrYear"
+                    }
+                  },
+                  "Function": 3
+                }
+              },
+              "queryRef": "Min(Time_DateKey.QtrYear)",
+              "nativeQueryRef": "Quarter-Year",
+              "displayName": "Quarter-Year"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Cond16"
+                    }
+                  },
+                  "Property": "Cond16_TotalSJCHeronRelease"
+                }
+              },
+              "queryRef": "Cond16.Cond16_TotalSJCHeronRelease",
+              "nativeQueryRef": "Cond16_TotalSJCHeronRelease",
+              "displayName": "Total SJC Heron Release"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Cond16"
+                    }
+                  },
+                  "Property": "Cond16_TotalSJCAbiquiuRelease"
+                }
+              },
+              "queryRef": "Cond16.Cond16_TotalSJCAbiquiuRelease",
+              "nativeQueryRef": "Cond16_TotalSJCAbiquiuRelease",
+              "displayName": "Total SJC Abiquiu Release"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Cond16"
+                    }
+                  },
+                  "Property": "Cond16_GWDiversion"
+                }
+              },
+              "queryRef": "Cond16.Cond16_GWDiversion",
+              "nativeQueryRef": "Cond16_GWDiversion",
+              "displayName": "GW Diversion RG-960 & RG-4462"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Cond16"
+                    }
+                  },
+                  "Property": "Cond16_DWPDiversion"
+                }
+              },
+              "queryRef": "Cond16.Cond16_DWPDiversion",
+              "nativeQueryRef": "Cond16_DWPDiversion",
+              "displayName": "DWP Diversion SP-4830"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Cond16"
+                    }
+                  },
+                  "Property": "Cond16_NPDiversion"
+                }
+              },
+              "queryRef": "Cond16.Cond16_NPDiversion",
+              "nativeQueryRef": "Cond16_NPDiversion",
+              "displayName": "NP Diversion SP-4819"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Cond16"
+                    }
+                  },
+                  "Property": "Cond16_TotalDiversion"
+                }
+              },
+              "queryRef": "Cond16.Cond16_TotalDiversion",
+              "nativeQueryRef": "Total Diversion From All Sources",
+              "displayName": "Total Diversion From All Sources"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Cond16"
+                    }
+                  },
+                  "Property": "Cond16_TotalReturnFlow"
+                }
+              },
+              "queryRef": "Cond16.Cond16_TotalReturnFlow",
+              "nativeQueryRef": "Cond16_TotalReturnFlow",
+              "displayName": "Total Return Flow"
+            }
+          ],
+          "fieldParameters": [
+            {
+              "parameterExpr": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Cond16_Fields"
+                    }
+                  },
+                  "Property": "Cond16_Fields"
+                }
+              },
+              "index": 0,
+              "length": 7
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "Time_DateKey"
+                  }
+                },
+                "Property": "YYYYQQ"
+              }
+            },
+            "direction": "Ascending"
+          }
+        ]
+      }
+    },
+    "objects": {
+      "categoryAxis": [
+        {
+          "properties": {
+            "showAxisTitle": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "valueAxis": [
+        {
+          "properties": {
+            "titleText": {
+              "expr": {
+                "Literal": {
+                  "Value": "'acre-feet'"
+                }
+              }
+            },
+            "start": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "legend": [
+        {
+          "properties": {
+            "position": {
+              "expr": {
+                "Literal": {
+                  "Value": "'TopCenter'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "visualHeader": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "properties": {
+    "activities": [
+      {
+        "type": "RefreshDataflow",
+        "typeProperties": {
+          "dataflowId": "68bab219-9efa-4984-bec6-83c9fa30f0e8",
+          "workspaceId": "bdcf4a59-0a55-4c35-9d8b-95ec36b5b700",
+          "notifyOption": "NoNotification",
+          "dataflowType": "Dataflow-Gen2"
+        },
+        "policy": {
+          "timeout": "0.12:00:00",
+          "retry": 0,
+          "retryIntervalInSeconds": 30,
+          "secureInput": false,
+          "secureOutput": false
+        },
+        "name": "DataSourceFileExists",
+        "dependsOn": [
+          {
+            "activity": "Update Settings and Status",
+            "dependencyConditions": [
+              "Succeeded"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "RefreshDataflow",
+        "typeProperties": {
+          "dataflowId": "1c0ad695-4a7e-4ef0-84ef-d84a1478cbb4",
+          "workspaceId": "bdcf4a59-0a55-4c35-9d8b-95ec36b5b700",
+          "notifyOption": "NoNotification",
+          "dataflowType": "Dataflow-Gen2"
+        },
+        "policy": {
+          "timeout": "0.12:00:00",
+          "retry": 0,
+          "retryIntervalInSeconds": 30,
+          "secureInput": false,
+          "secureOutput": false
+        },
+        "name": "DroughtImage",
+        "dependsOn": [
+          {
+            "activity": "DataSourceFileExists",
+            "dependencyConditions": [
+              "Completed"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "Script",
+        "typeProperties": {
+          "scripts": [
+            {
+              "text": {
+                "value": "DECLARE @SelectedLogDate DATE =\n--DATEADD(DAY,15,EOMONTH(GETDATE(),-2)) --Previous month\nDATEADD(DAY,15,EOMONTH(GETDATE(),-1)) --Current month\nEXEC ABCWUA_WR_RT.UpdateDataSourceStatus @SelectedLogDate",
+                "type": "Expression"
+              },
+              "type": "NonQuery"
+            }
+          ],
+          "scriptBlockExecutionTimeout": "02:00:00"
+        },
+        "connectionSettings": {
+          "name": "ABCWUA_WR_ReportingTool",
+          "properties": {
+            "type": "DataWarehouse",
+            "typeProperties": {
+              "artifactId": "f2a6af02-4a20-8570-450e-dff562a58100",
+              "endpoint": "dgqbp3skm2jurgx2xfwmfzicve-lffm7pkvbi2uzhmlsxwdnnnxaa.datawarehouse.fabric.microsoft.com",
+              "workspaceId": "00000000-0000-0000-0000-000000000000"
+            },
+            "externalReferences": {
+              "connection": "9c62b20f-62b7-487b-94c5-fbf39074d6d0"
+            },
+            "annotations": []
+          }
+        },
+        "policy": {
+          "timeout": "0.12:00:00",
+          "retry": 0,
+          "retryIntervalInSeconds": 30,
+          "secureInput": false,
+          "secureOutput": false
+        },
+        "name": "Update Settings and Status",
+        "dependsOn": []
+      }
+    ]
+  }
+}

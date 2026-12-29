@@ -1,0 +1,99 @@
+table MAS_Readings
+	lineageTag: 87d5b48e-539e-4b19-abcc-ccc27b4bedde
+
+	column UID
+		dataType: int64
+		formatString: 0
+		sourceProviderType: bigint
+		lineageTag: 276ac260-13e7-4de8-a929-afecadb45c75
+		summarizeBy: none
+		sourceColumn: UID
+
+		annotation SummarizationSetBy = Automatic
+
+	column LogDate
+		dataType: dateTime
+		formatString: Short Date
+		sourceProviderType: date
+		lineageTag: 8ddcb732-933d-4b9a-bdcc-9b8552fdc1d2
+		summarizeBy: none
+		sourceColumn: LogDate
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column CurrentReading
+		dataType: double
+		sourceProviderType: float
+		lineageTag: 1a99f0af-a61a-424d-945f-a39b2c7cafbc
+		summarizeBy: none
+		sourceColumn: CurrentReading
+
+		annotation SummarizationSetBy = User
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Comments
+		dataType: string
+		sourceProviderType: varchar(8000)
+		lineageTag: 34a06e5d-91d5-4585-af28-98b0d2cd18db
+		summarizeBy: none
+		sourceColumn: Comments
+
+		annotation SummarizationSetBy = Automatic
+
+	column ImportDate
+		dataType: dateTime
+		formatString: Long Date
+		sourceProviderType: date
+		lineageTag: ff67fd29-817d-4cc7-91b5-32b58004f2e3
+		summarizeBy: none
+		sourceColumn: ImportDate
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Source
+		dataType: string
+		sourceProviderType: varchar(8000)
+		lineageTag: fb06fa94-46c9-438d-a59a-f996a99de6f6
+		summarizeBy: none
+		sourceColumn: Source
+
+		annotation SummarizationSetBy = Automatic
+
+	column HandEntered
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		sourceProviderType: bit
+		lineageTag: 7d9a5459-92ac-4df6-a4e5-96360f35cf02
+		summarizeBy: none
+		sourceColumn: HandEntered
+
+		annotation SummarizationSetBy = Automatic
+
+	column UploadedBy
+		dataType: string
+		sourceProviderType: varchar(8000)
+		lineageTag: 805d034a-6262-413d-8501-f42d86738b06
+		summarizeBy: none
+		sourceColumn: UploadedBy
+
+		annotation SummarizationSetBy = Automatic
+
+	partition MAS_Readings = m
+		mode: directQuery
+		queryGroup: Queries
+		source =
+				let
+				    Source = Sql.Database(Server, Database),
+				    ABCWUA_WR_RT_StatusAggregateScores = Source{[Schema="ABCWUA_WR_RT",Item="MAS_Readings"]}[Data]
+				in
+				    ABCWUA_WR_RT_StatusAggregateScores
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Exception
+

@@ -1,0 +1,211 @@
+table Settings
+	lineageTag: a805b4a0-58bb-4878-b2bf-fb1062db0d60
+
+	column ID
+		dataType: int64
+		formatString: 0
+		sourceProviderType: int
+		lineageTag: 8944486e-3aa8-450f-af1d-d8d3a991ffff
+		summarizeBy: count
+		sourceColumn: ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column Password
+		dataType: string
+		sourceProviderType: varchar(50)
+		lineageTag: d63558fa-f580-4055-8869-919735b4c492
+		summarizeBy: none
+		sourceColumn: Password
+
+		annotation SummarizationSetBy = Automatic
+
+	column CurrentDate
+		dataType: dateTime
+		formatString: Long Date
+		sourceProviderType: date
+		lineageTag: f1e961dc-9350-49a5-bdf1-69139a03cf5f
+		summarizeBy: none
+		sourceColumn: CurrentDate
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column LogDate
+		dataType: dateTime
+		formatString: Long Date
+		sourceProviderType: date
+		lineageTag: a48ae586-7102-4d16-a4c4-3e31364e0666
+		summarizeBy: none
+		sourceColumn: LogDate
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Month
+		dataType: int64
+		formatString: 0
+		sourceProviderType: smallint
+		lineageTag: dcfbec24-4f1a-4780-a3e3-07f145cb6ad2
+		summarizeBy: sum
+		sourceColumn: Month
+
+		annotation SummarizationSetBy = Automatic
+
+	column Quarter
+		dataType: int64
+		formatString: 0
+		sourceProviderType: smallint
+		lineageTag: db752b36-1f01-4986-a901-58e56c4ee49f
+		summarizeBy: sum
+		sourceColumn: Quarter
+
+		annotation SummarizationSetBy = Automatic
+
+	column Year
+		dataType: int64
+		formatString: 0
+		sourceProviderType: int
+		lineageTag: eece27bf-6f07-4502-84df-8b27694c3342
+		summarizeBy: sum
+		sourceColumn: Year
+
+		annotation SummarizationSetBy = Automatic
+
+	column UploadedBy
+		dataType: string
+		sourceProviderType: varchar(200)
+		lineageTag: 78e892e2-2acc-4302-8f6d-9b6a305b9e5e
+		summarizeBy: none
+		sourceColumn: UploadedBy
+
+		annotation SummarizationSetBy = Automatic
+
+	column ServerName
+		dataType: string
+		sourceProviderType: varchar(500)
+		lineageTag: 41b8bc39-59d6-4641-a09a-e51c6fc1a5eb
+		summarizeBy: none
+		sourceColumn: ServerName
+
+		annotation SummarizationSetBy = Automatic
+
+	column DatabaseName
+		dataType: string
+		sourceProviderType: varchar(500)
+		lineageTag: 3d35dc22-f39d-4e05-9cc2-2d2621ae320d
+		summarizeBy: none
+		sourceColumn: DatabaseName
+
+		annotation SummarizationSetBy = Automatic
+
+	column DataflowGroupID
+		dataType: string
+		sourceProviderType: varchar(500)
+		lineageTag: ead34e96-2a83-49df-a4ce-085f6b7162fe
+		summarizeBy: none
+		sourceColumn: DataflowGroupID
+
+		annotation SummarizationSetBy = Automatic
+
+	column Email_Admin
+		dataType: string
+		sourceProviderType: varchar(1000)
+		lineageTag: 018c6785-060e-4141-92e9-e8db77c49a5e
+		summarizeBy: none
+		sourceColumn: Email_Admin
+
+		annotation SummarizationSetBy = Automatic
+
+	column Email_User
+		dataType: string
+		sourceProviderType: varchar(1000)
+		lineageTag: 3bfbf5ca-21c9-47c6-a5ed-ab86349d3bcc
+		summarizeBy: none
+		sourceColumn: Email_User
+
+		annotation SummarizationSetBy = Automatic
+
+	column URL_Prefix
+		dataType: string
+		sourceProviderType: varchar(8000)
+		lineageTag: 809a015a-c864-4906-8d1b-cf09eac2d10b
+		summarizeBy: none
+		sourceColumn: URL_Prefix
+
+		annotation SummarizationSetBy = Automatic
+
+	column Email_SendFrom
+		dataType: string
+		lineageTag: 634439a6-422d-4ac0-bf0c-4362bcfa2f5d
+		summarizeBy: none
+		sourceColumn: Email_SendFrom
+
+		annotation SummarizationSetBy = Automatic
+
+	column Path_MAS_UserSOP
+		dataType: string
+		lineageTag: 4d0e0667-a122-4081-901b-6e86dd78048a
+		summarizeBy: none
+		sourceColumn: Path_MAS_UserSOP
+
+		annotation SummarizationSetBy = Automatic
+
+	column URL_Prefix_LibraryName
+		dataType: string
+		lineageTag: 68db93c9-ceed-4e32-8a60-4f891790b764
+		summarizeBy: none
+		sourceColumn: URL_Prefix_LibraryName
+
+		annotation SummarizationSetBy = Automatic
+
+	column DataflowID_DataSourceFileExists
+		dataType: string
+		lineageTag: bbd636f2-b798-4b8b-8ecb-fb3d1f38e683
+		summarizeBy: none
+		sourceColumn: DataflowID_DataSourceFileExists
+
+		annotation SummarizationSetBy = Automatic
+
+	column DataflowID_MASTotalUsage
+		dataType: string
+		lineageTag: be0a5add-f80c-44f2-8bdc-e4eff2884b66
+		summarizeBy: none
+		sourceColumn: DataflowID_MASTotalUsage
+
+		annotation SummarizationSetBy = Automatic
+
+	column ReportID
+		dataType: string
+		sourceProviderType: varchar(50)
+		lineageTag: c6047f48-4f50-4496-9e69-0bf17fb34ed2
+		summarizeBy: none
+		sourceColumn: ReportID
+
+		annotation SummarizationSetBy = Automatic
+
+	column URL_Prefix_LibraryName_Friendly
+		dataType: string
+		sourceProviderType: varchar(50)
+		lineageTag: b877e032-8e7e-4d20-816f-a60ded30ca11
+		summarizeBy: none
+		sourceColumn: URL_Prefix_LibraryName_Friendly
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Settings = m
+		mode: directQuery
+		queryGroup: Queries
+		source =
+				let
+				    Source = Sql.Database(Server, Database),
+				    ABCWUA_WR_RT_StatusAggregateScores = Source{[Schema="ABCWUA_WR_RT",Item="Settings"]}[Data]
+				in
+				    ABCWUA_WR_RT_StatusAggregateScores
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Exception
+

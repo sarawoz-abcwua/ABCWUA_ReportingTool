@@ -1,0 +1,4090 @@
+cultureInfo en-US
+
+	linguisticMetadata =
+			{
+			  "Version": "3.5.0",
+			  "Language": "en-US",
+			  "Entities": {
+			    "time_date_key.day": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Time_DateKey",
+			          "ConceptualProperty": "Day"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "day": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "time_date_key.month": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Time_DateKey",
+			          "ConceptualProperty": "Month"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "month": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "mth": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        }
+			      ]
+			    },
+			    "time_date_key.year": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Time_DateKey",
+			          "ConceptualProperty": "Year"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "year": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "yr": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        }
+			      ],
+			      "SemanticType": "Time"
+			    },
+			    "time_date_key.date": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Time_DateKey",
+			          "ConceptualProperty": "Date"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "date": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "moment": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "period": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        },
+			        {
+			          "Day": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ],
+			      "SemanticType": "Time"
+			    },
+			    "time_date_key": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Time_DateKey"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "time date key": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Time_DateKey": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "key": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "date key": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "duration date key": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "interval date key": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "moment date key": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "time moment key": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "moment key": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "period date key": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "timetable date key": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "time period key": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "period key": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "time date solution": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.482
+			          }
+			        }
+			      ]
+			    },
+			    "time_date_key.end_of_month": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Time_DateKey",
+			          "ConceptualProperty": "End of Month"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "end of month": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "end": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "completion of month": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "conclusion of month": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "expiration of month": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "close of month": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "finish of month": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "last of month": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "stop of month": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "closing of month": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "ending of month": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "completion": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        }
+			      ],
+			      "SemanticType": "Time"
+			    },
+			    "time_date_key.FY_start_date": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Time_DateKey",
+			          "ConceptualProperty": "FY Start Date"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "FY start date": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "start date": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "fy start moment": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "start moment": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "fy start period": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "start period": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "fy commencement date": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.615
+			          }
+			        },
+			        {
+			          "fy inception date": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.615
+			          }
+			        },
+			        {
+			          "fy kickoff date": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.615
+			          }
+			        },
+			        {
+			          "commencement date": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "inception date": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "kickoff date": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        }
+			      ],
+			      "SemanticType": "Time"
+			    },
+			    "time_date_key.fy": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Time_DateKey",
+			          "ConceptualProperty": "FY"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "fy": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "time_date_key.FY_name": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Time_DateKey",
+			          "ConceptualProperty": "FY Name"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "FY name": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "fy nickname": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "fy title": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "fy label": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "fy tag": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        }
+			      ]
+			    },
+			    "time_date_key.mmmm": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Time_DateKey",
+			          "ConceptualProperty": "mmmm"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "mmmm": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "time_date_key.md": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Time_DateKey",
+			          "ConceptualProperty": "m-d"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "m-d": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "m d": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "d": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        }
+			      ]
+			    },
+			    "time_date_key.mm": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Time_DateKey",
+			          "ConceptualProperty": "mm"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "mm": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "time_date_key.yymmm_1st_day": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Time_DateKey",
+			          "ConceptualProperty": "yy-mmm 1st Day"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "yy-mmm 1st day": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "yy mmm 1st day": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        }
+			      ]
+			    },
+			    "time_date_key.ddd": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Time_DateKey",
+			          "ConceptualProperty": "ddd"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "ddd": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "time_date_key.ingest_day_this_month": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Time_DateKey",
+			          "ConceptualProperty": "IngestDayThisMonth"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "ingest day this month": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "IngestDayThisMonth": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "ingest day this mth": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.771
+			          }
+			        }
+			      ],
+			      "SemanticType": "Time"
+			    },
+			    "time_date_key.cal_yr_start_date": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Time_DateKey",
+			          "ConceptualProperty": "Cal Yr Start Date"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "cal yr start date": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "start date": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "yr start date": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "cal yr start moment": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.771
+			          }
+			        },
+			        {
+			          "yr start moment": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "start moment": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "cal yr start period": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.748
+			          }
+			        },
+			        {
+			          "yr start period": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "start period": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "cal yr commencement date": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.629
+			          }
+			        },
+			        {
+			          "cal yr inception date": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.629
+			          }
+			        },
+			        {
+			          "cal yr kickoff date": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.629
+			          }
+			        },
+			        {
+			          "yr commencement date": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.615
+			          }
+			        }
+			      ],
+			      "SemanticType": "Time"
+			    },
+			    "time_date_key.cal_yr_end_date": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Time_DateKey",
+			          "ConceptualProperty": "Cal Yr End Date"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "cal yr end date": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "end date": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "yr end date": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "cal yr end moment": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.771
+			          }
+			        },
+			        {
+			          "yr end moment": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "end moment": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "cal yr end period": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.748
+			          }
+			        },
+			        {
+			          "yr end period": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "end period": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "cal yr culmination date": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.629
+			          }
+			        },
+			        {
+			          "cal yr completion date": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.617
+			          }
+			        },
+			        {
+			          "cal yr conclusion date": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.617
+			          }
+			        },
+			        {
+			          "cal yr expiration date": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.617
+			          }
+			        }
+			      ],
+			      "SemanticType": "Time"
+			    },
+			    "test_table": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "TestTable"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "test table": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "TestTable": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "test tabletop": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "test bench": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "test board": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "test counter": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "test stand": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "test slab": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "test desk": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "test stall": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "test table top": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "test spreadsheet": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        }
+			      ]
+			    },
+			    "test_table.ingest_data": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "TestTable",
+			          "ConceptualProperty": "IngestData"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "ingest data": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "IngestData": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "ingest information": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "ingest fact": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "ingest info": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "ingest statistic": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "ingest document": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "ingest figure": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "ingest record": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        }
+			      ]
+			    },
+			    "test_table.QAQC_data": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "TestTable",
+			          "ConceptualProperty": "QAQCData"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "QAQC data": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "QAQCData": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "data": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "qaqc information": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "qaqc fact": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "qaqc info": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "qaqc statistic": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "information": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "fact": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "info": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "statistic": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "qaqc document": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "qaqc figure": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        }
+			      ]
+			    },
+			    "test_table.generate_submit_report": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "TestTable",
+			          "ConceptualProperty": "GenerateSubmitReport"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "generate submit report": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "GenerateSubmitReport": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "generate submit information": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "generate submit commentary": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "generate submit description": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "generate submit presentation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "generate submit statement": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "generate submit forecast": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "generate submit account": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "generate submit article": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "generate submit narrative": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "generate submit paper": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        }
+			      ]
+			    },
+			    "test_table.generate_submit_report_measure": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "TestTable",
+			          "ConceptualProperty": "GenerateSubmitReport_Measure"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "generate submit report measure": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "GenerateSubmitReport_Measure": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "generate submit information measure": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.771
+			          }
+			        },
+			        {
+			          "generate submit commentary measure": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.771
+			          }
+			        },
+			        {
+			          "generate submit description measure": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.771
+			          }
+			        },
+			        {
+			          "generate submit presentation measure": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.771
+			          }
+			        },
+			        {
+			          "generate submit statement measure": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.771
+			          }
+			        },
+			        {
+			          "generate submit forecast measure": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.748
+			          }
+			        },
+			        {
+			          "generate submit account measure": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.748
+			          }
+			        },
+			        {
+			          "generate submit article measure": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.748
+			          }
+			        },
+			        {
+			          "generate submit narrative measure": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.748
+			          }
+			        },
+			        {
+			          "generate submit paper measure": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.748
+			          }
+			        }
+			      ]
+			    },
+			    "test_table.QAQC_data_measure": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "TestTable",
+			          "ConceptualProperty": "QAQCData_Measure"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "QAQC data measure": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "QAQCData_Measure": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "measure": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "data measure": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "qaqc information measure": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "qaqc fact measure": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "qaqc info measure": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "qaqc statistic measure": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "information measure": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "fact measure": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "info measure": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "statistic measure": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "qaqc document measure": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "qaqc figure measure": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        }
+			      ]
+			    },
+			    "test_table.ingest_data_measure": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "TestTable",
+			          "ConceptualProperty": "IngestData_Measure"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "ingest data measure": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "IngestData_Measure": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "ingest information measure": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "ingest fact measure": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "ingest info measure": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "ingest statistic measure": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "ingest document measure": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "ingest figure measure": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "ingest record measure": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "ingest data degree": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "ingest data quantity": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "ingest data quota": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        }
+			      ]
+			    },
+			    "test_table.report_ID": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "TestTable",
+			          "ConceptualProperty": "ReportID"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "report ID": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "ReportID": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "report": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "report identification": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "report identity": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "report identifier": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "information": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "commentary": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "description": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "presentation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "statement": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "report credential": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "forecast": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        }
+			      ]
+			    },
+			    "wh_fv1.total_expenditures": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "WH_FV-1",
+			          "ConceptualProperty": "Total_Expenditures"
+			        }
+			      },
+			      "State": "Generated"
+			    },
+			    "wh_fv1.total_revenue": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "WH_FV-1",
+			          "ConceptualProperty": "Total_Revenue"
+			        }
+			      },
+			      "State": "Generated"
+			    },
+			    "wh_fv1.cumulativeexpenditures": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "WH_FV-1",
+			          "ConceptualProperty": "CumulativeExpenditures"
+			        }
+			      },
+			      "State": "Generated"
+			    },
+			    "wh_fv1.cumulativerevenue": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "WH_FV-1",
+			          "ConceptualProperty": "CumulativeRevenue"
+			        }
+			      },
+			      "State": "Generated"
+			    },
+			    "indicators.iconurl": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Indicators",
+			          "ConceptualProperty": "IconURL"
+			        }
+			      },
+			      "State": "Generated"
+			    },
+			    "indicators.indicatorname": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Indicators",
+			          "ConceptualProperty": "IndicatorName"
+			        }
+			      },
+			      "State": "Generated"
+			    },
+			    "table_measures_scoring.status_currq_board": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Measures_Scoring",
+			          "ConceptualProperty": "Status_CurrQ_Board"
+			        }
+			      },
+			      "State": "Generated"
+			    },
+			    "table_measures_scoring.status_compq_board": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Measures_Scoring",
+			          "ConceptualProperty": "Status_CompQ_Board"
+			        }
+			      },
+			      "State": "Generated"
+			    },
+			    "totalizer_historical_dim_table.descr": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Totalizer_Dim",
+			          "ConceptualProperty": "Descr"
+			        }
+			      },
+			      "State": "Generated"
+			    },
+			    "totalizers_historical_fact_table.logdate": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Totalizers_Timeseries",
+			          "ConceptualProperty": "LogDate"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Date": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "totalizer_dim_table.totalizer_id": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Totalizer_Dim",
+			          "ConceptualProperty": "Totalizer_ID"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Totalizer ID": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "totalizer_dim_table.subtype": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Totalizer_Dim",
+			          "ConceptualProperty": "SubType"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "SubType": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "totalizer_dim_table.volumeunits": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Totalizer_Dim",
+			          "ConceptualProperty": "VolumeUnits"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Units": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "table_measures.calculate_to_acrefeet": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Measures",
+			          "ConceptualProperty": "Calculate_to_AcreFeet"
+			        }
+			      },
+			      "State": "Generated"
+			    },
+			    "table_measures.calculate_totalizer_monthly_diff": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Measures",
+			          "ConceptualProperty": "Calculate_Totalizer_Monthly_Diff"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Volume (gallons)": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "table_measures.report_url_mrpt": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Measures",
+			          "ConceptualProperty": "Report URL MRPT"
+			        }
+			      },
+			      "State": "Generated"
+			    },
+			    "usgs_streamflow_timeseries.gageid": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "USGS_Streamflow_Timeseries",
+			          "ConceptualProperty": "GageID"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Gage ID": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "aggregationtypetable.aggregationtype": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "AggregationTypeTable",
+			          "ConceptualProperty": "AggregationType"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Aggregation Type": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "table_measures.streamflow_aggregated": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Measures",
+			          "ConceptualProperty": "Streamflow_Aggregated"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Streamflow (CFS)": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "aggregation_date_levels_2.aggregation_date_levels": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Aggregation_Date_Levels 2",
+			          "ConceptualProperty": "Aggregation_Date_Levels"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Date Aggregation": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "table_measures.r12_gw_pumping": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Measures",
+			          "ConceptualProperty": "R12 GW Pumping"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Groundwater Pumping (acre feet)": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "table_measures.r12_gw_pumping_for_the_selected_year": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Measures",
+			          "ConceptualProperty": "R12 GW Pumping for the Selected Year"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Cumulative Groundwater Pumping for Selected Calendar Year": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "urgwom_dim.riverwareitems": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "URGWOM_Dim",
+			          "ConceptualProperty": "RiverWareItems"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Slot Name": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "urgwom_dim.volumechange": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "URGWOM_Dim",
+			          "ConceptualProperty": "VolumeChange"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Volume Change": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "urgwom_dim.volumeunits": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "URGWOM_Dim",
+			          "ConceptualProperty": "VolumeUnits"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Volume Units": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "urgwom_dim.actionsubtype": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "URGWOM_Dim",
+			          "ConceptualProperty": "ActionSubtype"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Action Subtype": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "urgwom_dim.actiontype": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "URGWOM_Dim",
+			          "ConceptualProperty": "ActionType"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Action Type": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "cond16_fields.cond16_fields": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Cond16_Fields",
+			          "ConceptualProperty": "Cond16_Fields"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Series": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "cond16.cond16_totalsjcheronrelease": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Cond16",
+			          "ConceptualProperty": "Cond16_TotalSJCHeronRelease"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Total SJC Heron Release": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "cond16.cond16_totalsjcabiquiurelease": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Cond16",
+			          "ConceptualProperty": "Cond16_TotalSJCAbiquiuRelease"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Total SJC Abiquiu Release": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "cond16.cond16_gwdiversion": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Cond16",
+			          "ConceptualProperty": "Cond16_GWDiversion"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "GW Diversion RG-960 & RG-4462": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "cond16.cond16_dwpdiversion": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Cond16",
+			          "ConceptualProperty": "Cond16_DWPDiversion"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "DWP Diversion SP-4830": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "cond16.cond16_npdiversion": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Cond16",
+			          "ConceptualProperty": "Cond16_NPDiversion"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "NP Diversion SP-4819": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "cond16.cond16_totalreturnflow": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Cond16",
+			          "ConceptualProperty": "Cond16_TotalReturnFlow"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Total Return Flow": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "time_datekey.yyyyqq": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Time_DateKey",
+			          "ConceptualProperty": "YYYYQQ"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Quarter": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "cond16.cond16_totaldiversion": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Cond16",
+			          "ConceptualProperty": "Cond16_TotalDiversion"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Total Diversion From All Sources": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "mas_readings.currentreading": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "MAS_Readings",
+			          "ConceptualProperty": "CurrentReading"
+			        }
+			      },
+			      "State": "Generated"
+			    },
+			    "mas_readings.logdate": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "MAS_Readings",
+			          "ConceptualProperty": "LogDate"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Log Date": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "mas_readings_other.currentreading": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "MAS_Readings_Other",
+			          "ConceptualProperty": "CurrentReading"
+			        }
+			      },
+			      "State": "Generated"
+			    },
+			    "reportinfo.reportfrequency": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "ReportInfo",
+			          "ConceptualProperty": "ReportFrequency"
+			        }
+			      },
+			      "State": "Generated"
+			    },
+			    "reportinfo.reportid_name": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "ReportInfo",
+			          "ConceptualProperty": "ReportID_Name"
+			        }
+			      },
+			      "State": "Generated"
+			    },
+			    "table_measures.reportgenerated": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Measures",
+			          "ConceptualProperty": "ReportGenerated"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Report Generated": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "table_measures.reporturl": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Measures",
+			          "ConceptualProperty": "ReportURL"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Report URL": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "table_measures.dataready1": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Measures",
+			          "ConceptualProperty": "DataReady"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Data Ready": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "table_measures_aop.aop_checkgoldsimoutputs_totaldemand": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Measures_AOP",
+			          "ConceptualProperty": "AOP_GoldSimOutputs_RiverEffect"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "River Effect": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "table_measures_aop.aop_checkgoldsimoutputs_gpcd": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Measures_AOP",
+			          "ConceptualProperty": "AOP_GoldSimOutputs_CityPumping"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "City Pumping": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "aop_goldsim_outputs.year_model": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "AOP_GoldSim_Outputs",
+			          "ConceptualProperty": "Year_Model"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Year": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "table_measures_aop.aop_goldsimoutputs_columnbases": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Measures_AOP",
+			          "ConceptualProperty": "AOP_GoldSimOutputs_ColumnBases"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Base": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "table_measures_aop.aop_goldsimoutputs_waterremoved": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Measures_AOP",
+			          "ConceptualProperty": "AOP_GoldSimOutputs_WaterRemoved"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Water Removed from Storage": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "table_measures_aop.aop_goldsimoutputs_wateradded": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Measures_AOP",
+			          "ConceptualProperty": "AOP_GoldSimOutputs_WaterAdded"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Water Added to Storage": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "table_measures_aop.aop_goldsimoutputs_groundwaterused": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Measures_AOP",
+			          "ConceptualProperty": "AOP_GoldSimOutputs_GroundwaterUsed"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Groundwater": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "table_measures_aop.aop_goldsimoutputs_surfacewater": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Measures_AOP",
+			          "ConceptualProperty": "AOP_GoldSimOutputs_SurfaceWater"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Surface Water": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "table_measures_aop.aop_goldsimoutputs_reuse": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Measures_AOP",
+			          "ConceptualProperty": "AOP_GoldSimOutputs_Reuse"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Reuse": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "table_measures_aop.aop_goldsimoutputs_totaldemand": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Measures_AOP",
+			          "ConceptualProperty": "AOP_GoldSimOutputs_TotalDemand"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Total Demand": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "table_measures_aop.aop_goldsimoutputs_numberofaccounts": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Measures_AOP",
+			          "ConceptualProperty": "AOP_GoldSimOutputs_NumberOfAccounts"
+			        }
+			      },
+			      "State": "Generated"
+			    },
+			    "table_measures_aop.aop_goldsimoutputs_gpcdactual": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Measures_AOP",
+			          "ConceptualProperty": "AOP_GoldSimOutputs_GPCDActual"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "GPCD": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "table_measures_aop.aop_goldsimoutputs_demand": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Measures_AOP",
+			          "ConceptualProperty": "AOP_GoldSimOutputs_Demand"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Demand": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "table_measures_aop.aop_goldsimoutputs_returnflow": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Measures_AOP",
+			          "ConceptualProperty": "AOP_GoldSimOutputs_ReturnFlow"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Return Flow": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "table_measures_aop.aop_goldsimoutputs_consumptiveuse": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Measures_AOP",
+			          "ConceptualProperty": "AOP_GoldSimOutputs_ConsumptiveUse"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Consumptive Use": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "table_measures_aop.aop_goldsimoutputs_plot_legendplaceholder_gpcd": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Measures_AOP",
+			          "ConceptualProperty": "AOP_GoldSimOutputs_Plot_LegendPlaceholder_GPCD"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "GPCD": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "table_measures_aop.aop_goldsimoutputs_plot_legendplaceholder_accounts": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Measures_AOP",
+			          "ConceptualProperty": "AOP_GoldSimOutputs_Plot_LegendPlaceholder_Accounts"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Number of Accounts": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "table_measures_aop.aop_figure1_inflow": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Measures_AOP",
+			          "ConceptualProperty": "AOP_Figure1_Inflow"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Inflow": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "table_measures_aop.aop_figure1_outflow": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Measures_AOP",
+			          "ConceptualProperty": "AOP_Figure1_Outflow"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Outflow": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "table_measures_aop.aop_figure1_storage": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Measures_AOP",
+			          "ConceptualProperty": "AOP_Figure1_Storage"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Storage": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "table_measures_aop.aop_figure2_dwp": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Measures_AOP",
+			          "ConceptualProperty": "AOP_Figure2_DWP"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "DWP Diversion": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "table_measures_aop.aop_figure2_gw": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Measures_AOP",
+			          "ConceptualProperty": "AOP_Figure2_GW"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Groundwater": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "table_measures_aop.aop_figure2_npp": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Measures_AOP",
+			          "ConceptualProperty": "AOP_Figure2_NPP"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Non-Potable Project Diversion": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "table_measures_aop.aop_figure2_ww": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Measures_AOP",
+			          "ConceptualProperty": "AOP_Figure2_WW"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Wastewater Reuse": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "table_measures_aop.aop_figure2_total": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Measures_AOP",
+			          "ConceptualProperty": "AOP_Figure2_Total"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Total": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    }
+			  },
+			  "Relationships": {
+			    "test_table_has_generate_submit_report_measure": {
+			      "Binding": {
+			        "ConceptualEntity": "TestTable"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "test_table": {
+			          "Target": {
+			            "Entity": "test_table"
+			          }
+			        },
+			        "test_table.generate_submit_report_measure": {
+			          "Target": {
+			            "Entity": "test_table.generate_submit_report_measure"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "test_table"
+			            },
+			            "Object": {
+			              "Role": "test_table.generate_submit_report_measure"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "test_tables_have_generate_submit_report_measure"
+			        }
+			      ]
+			    },
+			    "test_table_has_generate_submit_report": {
+			      "Binding": {
+			        "ConceptualEntity": "TestTable"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "test_table": {
+			          "Target": {
+			            "Entity": "test_table"
+			          }
+			        },
+			        "test_table.generate_submit_report": {
+			          "Target": {
+			            "Entity": "test_table.generate_submit_report"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "test_table"
+			            },
+			            "Object": {
+			              "Role": "test_table.generate_submit_report"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "test_tables_have_generate_submit_report"
+			        }
+			      ]
+			    },
+			    "test_table_has_QAQC_data": {
+			      "Binding": {
+			        "ConceptualEntity": "TestTable"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "test_table": {
+			          "Target": {
+			            "Entity": "test_table"
+			          }
+			        },
+			        "test_table.QAQC_data": {
+			          "Target": {
+			            "Entity": "test_table.QAQC_data"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "test_table"
+			            },
+			            "Object": {
+			              "Role": "test_table.QAQC_data"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "test_tables_have_QAQC_data"
+			        }
+			      ]
+			    },
+			    "test_table_has_ingest_data": {
+			      "Binding": {
+			        "ConceptualEntity": "TestTable"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "test_table": {
+			          "Target": {
+			            "Entity": "test_table"
+			          }
+			        },
+			        "test_table.ingest_data": {
+			          "Target": {
+			            "Entity": "test_table.ingest_data"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "test_table"
+			            },
+			            "Object": {
+			              "Role": "test_table.ingest_data"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "test_tables_have_ingest_data"
+			        }
+			      ]
+			    },
+			    "time_date_key_has_cal_yr_end_date": {
+			      "Binding": {
+			        "ConceptualEntity": "Time_DateKey"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "time_date_key": {
+			          "Target": {
+			            "Entity": "time_date_key"
+			          }
+			        },
+			        "time_date_key.cal_yr_end_date": {
+			          "Target": {
+			            "Entity": "time_date_key.cal_yr_end_date"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "time_date_key"
+			            },
+			            "Object": {
+			              "Role": "time_date_key.cal_yr_end_date"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "time_date_keys_have_cal_yr_end_dates"
+			        }
+			      ]
+			    },
+			    "time_date_key_has_cal_yr_start_date": {
+			      "Binding": {
+			        "ConceptualEntity": "Time_DateKey"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "time_date_key": {
+			          "Target": {
+			            "Entity": "time_date_key"
+			          }
+			        },
+			        "time_date_key.cal_yr_start_date": {
+			          "Target": {
+			            "Entity": "time_date_key.cal_yr_start_date"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "time_date_key"
+			            },
+			            "Object": {
+			              "Role": "time_date_key.cal_yr_start_date"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "time_date_keys_have_cal_yr_start_dates"
+			        }
+			      ]
+			    },
+			    "time_date_key_has_ingest_day_this_month": {
+			      "Binding": {
+			        "ConceptualEntity": "Time_DateKey"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "time_date_key": {
+			          "Target": {
+			            "Entity": "time_date_key"
+			          }
+			        },
+			        "time_date_key.ingest_day_this_month": {
+			          "Target": {
+			            "Entity": "time_date_key.ingest_day_this_month"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "time_date_key"
+			            },
+			            "Object": {
+			              "Role": "time_date_key.ingest_day_this_month"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "time_date_keys_have_ingest_day_this_month"
+			        }
+			      ]
+			    },
+			    "time_date_key_has_ddd": {
+			      "Binding": {
+			        "ConceptualEntity": "Time_DateKey"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "time_date_key": {
+			          "Target": {
+			            "Entity": "time_date_key"
+			          }
+			        },
+			        "time_date_key.ddd": {
+			          "Target": {
+			            "Entity": "time_date_key.ddd"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "time_date_key"
+			            },
+			            "Object": {
+			              "Role": "time_date_key.ddd"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "time_date_keys_have_ddds"
+			        }
+			      ]
+			    },
+			    "time_date_key_has_yymmm_1st_day": {
+			      "Binding": {
+			        "ConceptualEntity": "Time_DateKey"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "time_date_key": {
+			          "Target": {
+			            "Entity": "time_date_key"
+			          }
+			        },
+			        "time_date_key.yymmm_1st_day": {
+			          "Target": {
+			            "Entity": "time_date_key.yymmm_1st_day"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "time_date_key"
+			            },
+			            "Object": {
+			              "Role": "time_date_key.yymmm_1st_day"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "time_date_keys_have_yymmm_1st_days"
+			        }
+			      ]
+			    },
+			    "time_date_key_has_mm": {
+			      "Binding": {
+			        "ConceptualEntity": "Time_DateKey"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "time_date_key": {
+			          "Target": {
+			            "Entity": "time_date_key"
+			          }
+			        },
+			        "time_date_key.mm": {
+			          "Target": {
+			            "Entity": "time_date_key.mm"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "time_date_key"
+			            },
+			            "Object": {
+			              "Role": "time_date_key.mm"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "time_date_keys_have_mms"
+			        }
+			      ]
+			    },
+			    "time_date_key_has_md": {
+			      "Binding": {
+			        "ConceptualEntity": "Time_DateKey"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "time_date_key": {
+			          "Target": {
+			            "Entity": "time_date_key"
+			          }
+			        },
+			        "time_date_key.md": {
+			          "Target": {
+			            "Entity": "time_date_key.md"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "time_date_key"
+			            },
+			            "Object": {
+			              "Role": "time_date_key.md"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "time_date_keys_have_mDs"
+			        }
+			      ]
+			    },
+			    "time_date_key_has_mmmm": {
+			      "Binding": {
+			        "ConceptualEntity": "Time_DateKey"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "time_date_key": {
+			          "Target": {
+			            "Entity": "time_date_key"
+			          }
+			        },
+			        "time_date_key.mmmm": {
+			          "Target": {
+			            "Entity": "time_date_key.mmmm"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "time_date_key"
+			            },
+			            "Object": {
+			              "Role": "time_date_key.mmmm"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "time_date_keys_have_mmmms"
+			        }
+			      ]
+			    },
+			    "time_date_key_has_FY_name": {
+			      "Binding": {
+			        "ConceptualEntity": "Time_DateKey"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "time_date_key": {
+			          "Target": {
+			            "Entity": "time_date_key"
+			          }
+			        },
+			        "time_date_key.FY_name": {
+			          "Target": {
+			            "Entity": "time_date_key.FY_name"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "time_date_key"
+			            },
+			            "Object": {
+			              "Role": "time_date_key.FY_name"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "time_date_keys_have_FY_names"
+			        }
+			      ]
+			    },
+			    "time_date_key_has_fy": {
+			      "Binding": {
+			        "ConceptualEntity": "Time_DateKey"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "time_date_key": {
+			          "Target": {
+			            "Entity": "time_date_key"
+			          }
+			        },
+			        "time_date_key.fy": {
+			          "Target": {
+			            "Entity": "time_date_key.fy"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "time_date_key"
+			            },
+			            "Object": {
+			              "Role": "time_date_key.fy"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "time_date_keys_have_FYs"
+			        }
+			      ]
+			    },
+			    "time_date_key_has_FY_start_date": {
+			      "Binding": {
+			        "ConceptualEntity": "Time_DateKey"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "time_date_key": {
+			          "Target": {
+			            "Entity": "time_date_key"
+			          }
+			        },
+			        "time_date_key.FY_start_date": {
+			          "Target": {
+			            "Entity": "time_date_key.FY_start_date"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "time_date_key"
+			            },
+			            "Object": {
+			              "Role": "time_date_key.FY_start_date"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "time_date_keys_have_FY_start_dates"
+			        }
+			      ]
+			    },
+			    "time_date_key_has_end_of_month": {
+			      "Binding": {
+			        "ConceptualEntity": "Time_DateKey"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "time_date_key": {
+			          "Target": {
+			            "Entity": "time_date_key"
+			          }
+			        },
+			        "time_date_key.end_of_month": {
+			          "Target": {
+			            "Entity": "time_date_key.end_of_month"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "time_date_key"
+			            },
+			            "Object": {
+			              "Role": "time_date_key.end_of_month"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "time_date_keys_have_end_of_month"
+			        }
+			      ]
+			    },
+			    "time_date_key_has_date": {
+			      "Binding": {
+			        "ConceptualEntity": "Time_DateKey"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "time_date_key": {
+			          "Target": {
+			            "Entity": "time_date_key"
+			          }
+			        },
+			        "time_date_key.date": {
+			          "Target": {
+			            "Entity": "time_date_key.date"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "time_date_key"
+			            },
+			            "Object": {
+			              "Role": "time_date_key.date"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "time_date_keys_have_dates"
+			        }
+			      ]
+			    },
+			    "time_date_key_has_year": {
+			      "Binding": {
+			        "ConceptualEntity": "Time_DateKey"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "time_date_key": {
+			          "Target": {
+			            "Entity": "time_date_key"
+			          }
+			        },
+			        "time_date_key.year": {
+			          "Target": {
+			            "Entity": "time_date_key.year"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "time_date_key"
+			            },
+			            "Object": {
+			              "Role": "time_date_key.year"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "time_date_keys_have_years"
+			        }
+			      ]
+			    },
+			    "time_date_key_has_month": {
+			      "Binding": {
+			        "ConceptualEntity": "Time_DateKey"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "time_date_key": {
+			          "Target": {
+			            "Entity": "time_date_key"
+			          }
+			        },
+			        "time_date_key.month": {
+			          "Target": {
+			            "Entity": "time_date_key.month"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "time_date_key"
+			            },
+			            "Object": {
+			              "Role": "time_date_key.month"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "time_date_keys_have_months"
+			        }
+			      ]
+			    },
+			    "time_date_key_has_day": {
+			      "Binding": {
+			        "ConceptualEntity": "Time_DateKey"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "time_date_key": {
+			          "Target": {
+			            "Entity": "time_date_key"
+			          }
+			        },
+			        "time_date_key.day": {
+			          "Target": {
+			            "Entity": "time_date_key.day"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "time_date_key"
+			            },
+			            "Object": {
+			              "Role": "time_date_key.day"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "time_date_keys_have_days"
+			        }
+			      ]
+			    },
+			    "time_date_key_is_ended_on_cal_yr_end_date": {
+			      "Binding": {
+			        "ConceptualEntity": "Time_DateKey"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "time_date_key": {
+			          "Target": {
+			            "Entity": "time_date_key"
+			          }
+			        },
+			        "time_date_key.cal_yr_end_date": {
+			          "Target": {
+			            "Entity": "time_date_key.cal_yr_end_date"
+			          }
+			        }
+			      },
+			      "SemanticSlots": {
+			        "When": {
+			          "Role": "time_date_key.cal_yr_end_date"
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Verb": {
+			            "Verbs": [
+			              {
+			                "end": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Object": {
+			              "Role": "time_date_key"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.9,
+			          "ID": "time_date_keys_are_ended_on_cal_yr_end_dates"
+			        }
+			      ]
+			    },
+			    "time_date_key_is_started_on_cal_yr_start_date": {
+			      "Binding": {
+			        "ConceptualEntity": "Time_DateKey"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "time_date_key": {
+			          "Target": {
+			            "Entity": "time_date_key"
+			          }
+			        },
+			        "time_date_key.cal_yr_start_date": {
+			          "Target": {
+			            "Entity": "time_date_key.cal_yr_start_date"
+			          }
+			        }
+			      },
+			      "SemanticSlots": {
+			        "When": {
+			          "Role": "time_date_key.cal_yr_start_date"
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Verb": {
+			            "Verbs": [
+			              {
+			                "start": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Object": {
+			              "Role": "time_date_key"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.9,
+			          "ID": "time_date_keys_are_started_on_cal_yr_start_dates"
+			        }
+			      ]
+			    },
+			    "time_date_key_is_started_on_FY_start_date": {
+			      "Binding": {
+			        "ConceptualEntity": "Time_DateKey"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "time_date_key": {
+			          "Target": {
+			            "Entity": "time_date_key"
+			          }
+			        },
+			        "time_date_key.FY_start_date": {
+			          "Target": {
+			            "Entity": "time_date_key.FY_start_date"
+			          }
+			        }
+			      },
+			      "SemanticSlots": {
+			        "When": {
+			          "Role": "time_date_key.FY_start_date"
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Verb": {
+			            "Verbs": [
+			              {
+			                "start": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Object": {
+			              "Role": "time_date_key"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.9,
+			          "ID": "time_date_keys_are_started_on_FY_start_dates"
+			        }
+			      ]
+			    },
+			    "test_table_has_QAQC_data_measure": {
+			      "Binding": {
+			        "ConceptualEntity": "TestTable"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "test_table": {
+			          "Target": {
+			            "Entity": "test_table"
+			          }
+			        },
+			        "test_table.QAQC_data_measure": {
+			          "Target": {
+			            "Entity": "test_table.QAQC_data_measure"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "test_table"
+			            },
+			            "Object": {
+			              "Role": "test_table.QAQC_data_measure"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "test_tables_have_QAQC_data_measure"
+			        }
+			      ]
+			    },
+			    "test_table_has_ingest_data_measure": {
+			      "Binding": {
+			        "ConceptualEntity": "TestTable"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "test_table": {
+			          "Target": {
+			            "Entity": "test_table"
+			          }
+			        },
+			        "test_table.ingest_data_measure": {
+			          "Target": {
+			            "Entity": "test_table.ingest_data_measure"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "test_table"
+			            },
+			            "Object": {
+			              "Role": "test_table.ingest_data_measure"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "test_tables_have_ingest_data_measure"
+			        }
+			      ]
+			    },
+			    "test_table_has_report_ID": {
+			      "Binding": {
+			        "ConceptualEntity": "TestTable"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "test_table": {
+			          "Target": {
+			            "Entity": "test_table"
+			          }
+			        },
+			        "test_table.report_ID": {
+			          "Target": {
+			            "Entity": "test_table.report_ID"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "test_table"
+			            },
+			            "Object": {
+			              "Role": "test_table.report_ID"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "test_tables_have_report_ID"
+			        }
+			      ]
+			    }
+			  }
+			}
+		contentType: json
+

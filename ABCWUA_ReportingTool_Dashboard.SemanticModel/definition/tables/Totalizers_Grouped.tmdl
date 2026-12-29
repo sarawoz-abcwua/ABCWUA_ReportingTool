@@ -1,0 +1,41 @@
+table Totalizers_Grouped
+	lineageTag: e8ed1db4-e736-4074-8e95-d09a2c7957fa
+
+	column Descr
+		dataType: string
+		sourceProviderType: varchar(8000)
+		lineageTag: 7681b82f-a4ba-446c-a6b9-2d0fc97c29e1
+		summarizeBy: none
+		sourceColumn: Descr
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Total Volume'
+		dataType: double
+		sourceProviderType: float
+		lineageTag: 157c4b29-9a2e-4820-9715-0658bc6ab3f9
+		summarizeBy: sum
+		sourceColumn: Total Volume
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition Totalizers_Grouped = m
+		mode: directQuery
+		queryGroup: Queries
+		source =
+				let
+				    Source = Sql.Database(Server, Database),
+				    ABCWUA_WR_RT_StatusAggregateScores = Source{[Schema="ABCWUA_WR_RT",Item="Totalizer_Timeseries"]}[Data],
+				    #"Filtered Rows" = Table.SelectRows(ABCWUA_WR_RT_StatusAggregateScores, each [LogDate] > #date(2024, 6, 15)),
+				    #"Merged Queries" = Table.NestedJoin(#"Filtered Rows", {"UID"}, Totalizer_Dim, {"UID"}, "Totalizer_Historical_Dim_Table", JoinKind.LeftOuter),
+				    #"Expanded Totalizer_Historical_Dim_Table" = Table.ExpandTableColumn(#"Merged Queries", "Totalizer_Historical_Dim_Table", {"Descr"}, {"Descr"}),
+				    #"Grouped Rows" = Table.Group(#"Expanded Totalizer_Historical_Dim_Table", {"Descr"}, {{"Total Volume", each List.Sum([Volume]), type nullable number}})
+				in
+				    #"Grouped Rows"
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

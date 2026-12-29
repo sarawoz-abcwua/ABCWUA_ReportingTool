@@ -1,0 +1,58 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/bookmark/2.1.0/schema.json",
+  "displayName": "GPCD",
+  "name": "4b6f80c305da18227a06",
+  "options": {
+    "targetVisualNames": []
+  },
+  "explorationState": {
+    "version": "1.3",
+    "activeSection": "3d5eef30a03c7ccb410f",
+    "sections": {
+      "3d5eef30a03c7ccb410f": {
+        "visualContainers": {},
+        "visualContainerGroups": {
+          "1ce4c3b41b51810c7968": {
+            "children": {
+              "7e8237438de83d7f66d8": {
+                "children": {
+                  "25657915b619aeb52790": {
+                    "children": {
+                      "e2bf065f1f5346496227": {
+                        "isHidden": true
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "objects": {
+      "merge": {
+        "outspacePane": [
+          {
+            "properties": {
+              "expanded": {
+                "expr": {
+                  "Literal": {
+                    "Value": "false"
+                  }
+                }
+              },
+              "visible": {
+                "expr": {
+                  "Literal": {
+                    "Value": "false"
+                  }
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,139 @@
+table Cond16
+	lineageTag: 44dc5780-fb56-4f67-a0a0-6cb1bb651ff3
+
+	measure Cond16_GWDiversion = ```
+			
+			    CALCULATE(
+			        SUM(Totalizers_Timeseries[Volume]),
+			        Totalizer_Dim[SubType] IN {
+			            "ATR - ATRISCO",
+			            "BUR - BURTON",
+			            "CHW - CHARLES WELLS",
+			            "COL - COLLEGE",
+			            "COR - CORONADO",
+			            "DUR - DURANES",
+			            "EUB - EUBANK/LOVE",
+			            "GON - GONZALES",
+			            "GRI - GRIEGOS",
+			            "LDR - LEYENDECKER",
+			            "LEA - LEAVITT",
+			            "LOM - LOMAS",
+			            "MRD - MILES ROAD",
+			            "PON - PONDEROSA",
+			            "RID - RIDGECREST",
+			            "SBA - SANTA BARBARA",
+			            "SJE - SAN JOSE",
+			            "THS - THOMAS",
+			            "VCL - VOLCANO CLIFFS",
+			            "VLA - VOLANDIA",
+			            "WAW - W.A. WEBSTER",
+			            "WKR - WALKER",
+			            "WSM - WEST MESA",
+			            "YAL - YALE",
+			            "ZAM - ZAMORA",
+			            "NWSA"
+			        }
+			    )
+			```
+		formatString: #,0
+		lineageTag: 4e80944a-fcf3-4b63-9c91-b00200cb8ac2
+
+		annotation PBI_FormatHint = {"isDecimal":true}
+
+	measure Cond16_TotalSJCHeronRelease = ```
+			
+			    CALCULATE(
+			        SUM(URGWOM_Timeseries[Volume]),
+			        URGWOM_Dim[ResTransIndex] = "38"
+			    )
+			```
+		formatString: #,0
+		lineageTag: 86cfe036-b782-4d3a-bf83-f253c22e94c2
+
+		annotation PBI_FormatHint = {"isDecimal":true}
+
+	measure Cond16_TotalSJCAbiquiuRelease = ```
+			
+			    CALCULATE(
+			        SUM(URGWOM_Timeseries[Volume]),
+			        URGWOM_Dim[ResTransIndex] = "65"
+			    )
+			```
+		formatString: #,0
+		lineageTag: 7be046a3-fdc4-484c-8be2-ecb7ad4a6119
+
+		annotation PBI_FormatHint = {"isDecimal":true}
+
+	measure Cond16_DWPDiversion = ```
+			
+			    CALCULATE(
+			        SUM(Totalizers_Timeseries[Volume]),
+			        Totalizer_Dim[SubType] IN {
+			            "SYSTEM TOTAL DWP"
+			        }
+			    )
+			```
+		formatString: #,0
+		lineageTag: bea03862-1c72-46b1-8264-688edf431c19
+
+		annotation PBI_FormatHint = {"isDecimal":true}
+
+	measure Cond16_NPDiversion = ```
+			
+			    CALCULATE(
+			        SUM(Totalizers_Timeseries[Volume]),
+			        Totalizer_Dim[SubType] IN {
+			            "NPSWRP PERMIT SP 4819"
+			        }
+			    )
+			```
+		formatString: #,0
+		lineageTag: 36e0b8d1-e9cc-48c2-ad46-ee4a98051160
+
+		annotation PBI_FormatHint = {"isDecimal":true}
+
+	measure Cond16_TotalReturnFlow = ```
+			
+			    CALCULATE(
+			        SUM(Totalizers_Timeseries[Volume]),
+			        Totalizer_Dim[SubType] IN {
+			            "TOTAL SWRP DISCHARGE"
+			        }
+			    )
+			    -
+			    CALCULATE(
+			        SUM(Totalizers_Timeseries[Volume]),
+			        Totalizer_Dim[SubType] IN {
+			            "INTEL",
+			            "Sandia Peak Svcs",
+			            "Tierra West MHP",
+			            "Village of Tijeras"
+			        }
+			    )
+			```
+		formatString: #,0
+		lineageTag: 85811bab-c347-4d56-bd67-911de809b14b
+
+		annotation PBI_FormatHint = {"isDecimal":true}
+
+	measure Cond16_TotalDiversion = [Cond16_DWPDiversion] + [Cond16_GWDiversion] + [Cond16_NPDiversion]
+		formatString: 0
+		lineageTag: f99b16f4-8b24-4832-acdb-9dcdc3bdd615
+
+	column Column
+		formatString: 0
+		lineageTag: b96f6471-d593-4997-a5e5-5ff40c0b725e
+		summarizeBy: sum
+		isNameInferred
+		sourceColumn: [Column]
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Cond16 = calculated
+		mode: import
+		source = Row("Column", BLANK())
+
+	annotation PBI_Id = 858c7b3613b44dcf9669328d515f3410
+
+	annotation 436ba87b-9c83-4389-a31b-ebd06a36be98 = {"Expression":""}
+

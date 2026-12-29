@@ -1,0 +1,126 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
+  "name": "b2a7c309a67c9201b01d",
+  "position": {
+    "x": 265.23407521105139,
+    "y": 164.05218726016884,
+    "z": 3000,
+    "height": 523.59171143514959,
+    "width": 967.6132003069838,
+    "tabOrder": 3000
+  },
+  "visual": {
+    "visualType": "lineChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Time_DateKey"
+                    }
+                  },
+                  "Property": "Date"
+                }
+              },
+              "queryRef": "Time_DateKey.Date",
+              "nativeQueryRef": "Day",
+              "active": true,
+              "displayName": "Day"
+            }
+          ],
+          "fieldParameters": [
+            {
+              "parameterExpr": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Aggregation_Date_Levels 2"
+                    }
+                  },
+                  "Property": "Aggregation_Date_Levels"
+                }
+              },
+              "index": 0,
+              "length": 1
+            }
+          ]
+        },
+        "Series": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "USGS_Streamflow_Timeseries"
+                    }
+                  },
+                  "Property": "GageID"
+                }
+              },
+              "queryRef": "USGS_Streamflow_Timeseries.GageID",
+              "nativeQueryRef": "GageID"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Streamflow_Aggregated"
+                }
+              },
+              "queryRef": "_Measures.Streamflow_Aggregated",
+              "nativeQueryRef": "Streamflow (CFS)",
+              "displayName": "Streamflow (CFS)"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "Time_DateKey"
+                  }
+                },
+                "Property": "Date"
+              }
+            },
+            "direction": "Ascending"
+          }
+        ],
+        "isDefaultSort": true
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

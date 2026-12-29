@@ -1,0 +1,62 @@
+table AOP_Values
+	lineageTag: 4dc380e2-1d82-470a-8acd-53715819249f
+
+	column Year_AOP
+		dataType: int64
+		formatString: 0
+		lineageTag: 272e17ce-b044-4409-836e-48df5249f200
+		summarizeBy: sum
+		sourceColumn: Year_AOP
+
+		annotation SummarizationSetBy = Automatic
+
+	column Date
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 89fc668c-2f5f-4381-9cb2-0a70676e6fc0
+		summarizeBy: none
+		sourceColumn: Date
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Tag
+		dataType: string
+		lineageTag: 3314a1b8-d02a-47f4-af02-91438091d736
+		summarizeBy: none
+		sourceColumn: Tag
+
+		annotation SummarizationSetBy = Automatic
+
+	column Value
+		dataType: double
+		lineageTag: 9e7bf6a8-c9fb-4de3-b3d7-cf3e6f46acde
+		summarizeBy: sum
+		sourceColumn: Value
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column SOMonth = DATEVALUE(EOMONTH(AOP_Values[Date],-1)) + 1
+		formatString: General Date
+		lineageTag: 280a325f-76c7-49fc-a728-80c2a9f8e748
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	partition AOP_Values = m
+		mode: directQuery
+		queryGroup: Queries
+		source =
+				let
+				    Source = Sql.Database(Server, Database),
+				    ABCWUA_WR_RT_StatusAggregateScores = Source{[Schema="ABCWUA_WR_RT",Item="AOP_Values"]}[Data]
+				in
+				    ABCWUA_WR_RT_StatusAggregateScores
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Exception
+

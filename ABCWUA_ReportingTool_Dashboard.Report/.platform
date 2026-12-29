@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "ABCWUA_ReportingTool_Dashboard"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "70f49f44-3bba-af2f-49c1-b40340522dff"
+  }
+}

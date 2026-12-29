@@ -1,0 +1,142 @@
+table ReportStatus
+	lineageTag: 435f7b4f-8336-41b5-aabd-e3c65ad9d2c9
+
+	column ReportID
+		dataType: string
+		sourceProviderType: char
+		lineageTag: 4bff0602-8efc-4435-b2c8-11c3cbbb7db7
+		summarizeBy: none
+		sourceColumn: ReportID
+
+		annotation SummarizationSetBy = Automatic
+
+	column LogDate
+		dataType: dateTime
+		formatString: Long Date
+		sourceProviderType: date
+		lineageTag: 3c1de14c-65ab-492b-acc7-818a7e5fece8
+		summarizeBy: none
+		sourceColumn: LogDate
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column ReportFilename
+		dataType: string
+		sourceProviderType: varchar(500)
+		lineageTag: 873e88cf-476a-4fcc-b49f-16492d03897f
+		summarizeBy: none
+		sourceColumn: ReportFilename
+
+		annotation SummarizationSetBy = Automatic
+
+	column ReportGenerationDate
+		dataType: dateTime
+		formatString: Long Date
+		sourceProviderType: date
+		lineageTag: 8fe166e9-d4fa-4e56-9525-74746ea3c49b
+		summarizeBy: none
+		sourceColumn: ReportGenerationDate
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column ReportStatus
+		dataType: int64
+		formatString: 0
+		sourceProviderType: int
+		lineageTag: cfd0ca9f-666d-4a20-b47f-354131f446d0
+		summarizeBy: sum
+		sourceColumn: ReportStatus
+
+		annotation SummarizationSetBy = Automatic
+
+	column ReportURL
+		dataType: string
+		sourceProviderType: varchar(max)
+		lineageTag: f44afb30-182a-4ae0-bc60-23d7b12e76da
+		summarizeBy: none
+		sourceColumn: ReportURL
+
+		annotation SummarizationSetBy = Automatic
+
+	column Report_Link_R5 = ```
+			IF(
+			    'ReportStatus'[ReportID] = "R-5", 
+			    'ReportStatus'[ReportURL], 
+			    BLANK()
+			)
+			
+			```
+		lineageTag: ce877f7c-9166-45ff-b20f-1fdbb7b0ecc3
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	column Report_Link_R4 = ```
+			IF(
+			    'ReportStatus'[ReportID] = "R-4", 
+			    'ReportStatus'[ReportURL], 
+			    BLANK()
+			)
+			```
+		lineageTag: 5ebd1c8c-d802-46e8-9fd5-01d8bd8cbe0f
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	column Report_Link_R1 = ```
+			IF(
+			    'ReportStatus'[ReportID] = "R-1", 
+			    'ReportStatus'[ReportURL], 
+			    BLANK()
+			)
+			```
+		lineageTag: 22545b02-ccf0-413f-b26d-494e2869402d
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	column Report_Link_R2 = ```
+			IF(
+			    'ReportStatus'[ReportID] = "R-2", 
+			    'ReportStatus'[ReportURL], 
+			    BLANK()
+			)
+			```
+		lineageTag: 523284bb-6390-4375-a562-ad5486159bd4
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	column ReportURL_Web = If(ISBLANK(ReportStatus[ReportURL]), Blank(), ReportStatus[ReportURL] & "?web=1")
+		lineageTag: e257aac7-6aea-4ec4-8415-311c726b7f84
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	column PreventRegeneration
+		dataType: int64
+		formatString: 0
+		lineageTag: f6ad151b-5290-4da0-af2d-87739292bd77
+		summarizeBy: sum
+		sourceColumn: PreventRegeneration
+
+		annotation SummarizationSetBy = Automatic
+
+	partition ReportStatus = m
+		mode: directQuery
+		queryGroup: Queries
+		source =
+				let
+				    Source = Sql.Database(Server, Database),
+				    ABCWUA_WR_RT_StatusAggregateScores = Source{[Schema="ABCWUA_WR_RT",Item="ReportStatus"]}[Data]
+				in
+				    ABCWUA_WR_RT_StatusAggregateScores
+
+	annotation PBI_ResultType = Table
+
+	annotation PBI_NavigationStepName = Navigation
+

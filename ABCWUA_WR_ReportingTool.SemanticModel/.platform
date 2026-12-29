@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "ABCWUA_WR_ReportingTool"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "e9ae9d21-230b-8635-4420-9d1215b1f747"
+  }
+}

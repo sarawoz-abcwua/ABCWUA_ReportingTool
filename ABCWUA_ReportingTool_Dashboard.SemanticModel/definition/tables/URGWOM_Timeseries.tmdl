@@ -1,0 +1,106 @@
+table URGWOM_Timeseries
+	lineageTag: ed55ba85-a3c6-4e14-a558-ba2dae78987d
+
+	column ResTransIndex
+		dataType: int64
+		formatString: 0
+		sourceProviderType: bigint
+		lineageTag: 163c6d3e-7238-41cf-bb2c-c89ffc0726e4
+		summarizeBy: none
+		sourceColumn: ResTransIndex
+
+		annotation SummarizationSetBy = Automatic
+
+	column LogDate
+		dataType: dateTime
+		formatString: Long Date
+		sourceProviderType: date
+		lineageTag: 1065ece7-4d33-4b03-bfbe-383f925d7445
+		summarizeBy: none
+		sourceColumn: LogDate
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Volume
+		dataType: double
+		formatString: 0.0
+		sourceProviderType: float
+		lineageTag: f1735b62-fa1e-4763-b6d4-e391084f7bdc
+		summarizeBy: sum
+		sourceColumn: Volume
+
+		annotation SummarizationSetBy = Automatic
+
+	column Agreement
+		dataType: string
+		sourceProviderType: varchar(8000)
+		lineageTag: e839257e-ea68-4786-915d-64eb049f6d23
+		summarizeBy: none
+		sourceColumn: Agreement
+
+		annotation SummarizationSetBy = Automatic
+
+	column Notes
+		dataType: string
+		sourceProviderType: varchar(8000)
+		lineageTag: c12fa803-2685-49a7-8e0b-8dd81b5af0da
+		summarizeBy: none
+		sourceColumn: Notes
+
+		annotation SummarizationSetBy = Automatic
+
+	column OLD_Type
+		dataType: string
+		sourceProviderType: varchar(8000)
+		lineageTag: 773ba109-5074-4c65-bd34-9c31f97b75a6
+		summarizeBy: none
+		sourceColumn: OLD_Type
+
+		annotation SummarizationSetBy = Automatic
+
+	column Source
+		dataType: string
+		sourceProviderType: varchar(8000)
+		lineageTag: b5e6eecc-2dc7-4de3-b4b9-2fa39f2ea105
+		summarizeBy: none
+		sourceColumn: Source
+
+		annotation SummarizationSetBy = Automatic
+
+	column ImportDate
+		dataType: dateTime
+		formatString: Long Date
+		sourceProviderType: date
+		lineageTag: bf178e2e-f262-4600-b4b0-583003e0785b
+		summarizeBy: none
+		sourceColumn: ImportDate
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column UploadedBy
+		dataType: string
+		sourceProviderType: varchar(8000)
+		lineageTag: 50ac5f34-4486-4904-bf07-e18bd924bae3
+		summarizeBy: none
+		sourceColumn: UploadedBy
+
+		annotation SummarizationSetBy = Automatic
+
+	partition URGWOM_Timeseries = m
+		mode: directQuery
+		queryGroup: Queries
+		source =
+				let
+				    Source = Sql.Database(Server, Database),
+				    ABCWUA_WR_RT_StatusAggregateScores = Source{[Schema="ABCWUA_WR_RT",Item="URGWOM_Timeseries"]}[Data]
+				in
+				    ABCWUA_WR_RT_StatusAggregateScores
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

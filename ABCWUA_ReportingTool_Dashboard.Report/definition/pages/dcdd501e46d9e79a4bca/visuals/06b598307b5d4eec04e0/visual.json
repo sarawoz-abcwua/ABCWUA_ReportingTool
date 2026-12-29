@@ -1,0 +1,16 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
+  "name": "06b598307b5d4eec04e0",
+  "position": {
+    "x": 0,
+    "y": 0,
+    "z": 500,
+    "height": 105.48264984222536,
+    "width": 1278,
+    "tabOrder": 1000
+  },
+  "visualGroup": {
+    "displayName": "UI",
+    "groupMode": "ScaleMode"
+  }
+}

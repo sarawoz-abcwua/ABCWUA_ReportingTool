@@ -1,0 +1,13 @@
+model 15b1f747-9d12-4420-8635-230be9ae9d21
+	culture: en-US
+	collation: Latin1_General_100_BIN2_UTF8
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-US
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 0
+
+annotation SourceLineageTagType = DatabaseFullyQualifiedName
+

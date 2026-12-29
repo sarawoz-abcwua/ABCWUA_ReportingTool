@@ -1,0 +1,95 @@
+table TestTable
+	lineageTag: 0a53288d-cc2a-49ae-8a3a-c71b105711f8
+
+	measure IngestData_Measure = SELECTEDVALUE(TestTable[IngestData])
+		formatString: 0
+		lineageTag: 7dc3a9fd-f4ef-4f69-8958-edb8120c145c
+
+	measure QAQCData_Measure = ```
+			SELECTEDVALUE(TestTable[QAQCData])
+			
+			```
+		formatString: 0
+		lineageTag: 9a420c64-e0b2-4d12-bbe8-775ad8ff9b82
+
+	measure GenerateSubmitReport_Measure = SELECTEDVALUE(TestTable[GenerateSubmitReport])
+		formatString: 0
+		lineageTag: cd721cdf-e872-4f40-9784-6a91d48754b6
+
+	measure ElementName = ```
+			
+			VAR SelectedID = SELECTEDVALUE(StatusAggregateScores[ReportID])
+			RETURN
+			SWITCH(
+			    TRUE(),
+			    SelectedID = "R1" && SELECTEDVALUE(StatusAggregateScores[Ingestion_Status]) >= 0, "Ingest Data for Report",
+			    SelectedID = "R1" && SELECTEDVALUE(StatusAggregateScores[ReportGeneration_Status]) >= 0, "Generate & Submit Report",
+			    SelectedID = "R1" && SELECTEDVALUE(StatusAggregateScores[QAQC_Status]) >= 0, "QA/QC Data",
+			    "Other"
+			)
+			
+			```
+		lineageTag: c5b69239-437a-434a-828c-83508af2fcda
+
+	measure StatusR1 = ```
+			FILTER(StatusAggregateScores, StatusAggregateScores[ReportID] = R1) 
+			
+			```
+		lineageTag: 6d49d82f-61ab-40da-bc10-de2a9887837e
+
+	column IngestData
+		formatString: 0
+		lineageTag: 3aa34446-8c8e-4465-931f-ff0260a46482
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [IngestData]
+
+		annotation SummarizationSetBy = User
+
+	column QAQCData
+		formatString: 0
+		lineageTag: 3c2de396-b8fd-4f71-9fe6-8a093e95859c
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [QAQCData]
+
+		annotation SummarizationSetBy = User
+
+	column GenerateSubmitReport
+		formatString: 0
+		lineageTag: f932e365-a1f5-4736-8155-970aef430b0a
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [GenerateSubmitReport]
+
+		annotation SummarizationSetBy = User
+
+	column ReportID
+		lineageTag: d3bb4a76-0764-4828-bdc4-e5a49e71145a
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [ReportID]
+
+		annotation SummarizationSetBy = Automatic
+
+	partition TestTable = calculated
+		mode: import
+		source =
+				
+				DATATABLE(
+				    "ReportID", STRING,
+				    "IngestData", INTEGER,
+				    "QAQCData", INTEGER,
+				    "GenerateSubmitReport", INTEGER,
+				    {
+				        {"R1: USR-2", 1, 1, 1},  -- All green
+				        {"R2: USR-4", 1, 0, 1},  -- QAQCData is red
+				        {"R3: MRPT",  1, 1, 0},  -- GenerateSubmitReport is red
+				        {"R4: NWSA",  1, 0, 0},  -- QAQCData and GenerateSubmitReport are red
+				        {"R5: ASR-01", 1, 1, 1}, -- All green
+				        {"R6: VZ-01", 0, 1, 1}   -- IngestData is red
+				    }
+				)
+
+	annotation PBI_Id = 403a43cf1eca49508612f66aab88c165
+

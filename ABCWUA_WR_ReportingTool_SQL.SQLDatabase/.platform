@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SQLDatabase",
+    "displayName": "ABCWUA_WR_ReportingTool_SQL"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "b6017e39-763a-a0c3-4269-227a1a7bf265"
+  }
+}

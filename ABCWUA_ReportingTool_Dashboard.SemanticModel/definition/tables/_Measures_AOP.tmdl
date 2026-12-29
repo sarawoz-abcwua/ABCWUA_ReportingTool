@@ -1,0 +1,333 @@
+table _Measures_AOP
+	lineageTag: 33b1586e-7396-4888-915b-ab7e6bc2d961
+
+	measure AOP_GoldSimOutputs_RiverEffect =
+			
+			CALCULATE(
+			    SUM(AOP_GoldSim_Outputs[Value]),
+			    AOP_GoldSim_Outputs[Year_AOP] = YEAR(MIN(Settings[LogDate])),
+			    AOP_GoldSim_Outputs[Tag] = "River Effect"
+			)
+		formatString: #,0
+		lineageTag: 923470a0-b16b-42dc-88c9-65bf3d85a8af
+
+		annotation PBI_FormatHint = {"isDecimal":true}
+
+	measure AOP_GoldSimOutputs_Title_GroundwaterReserve = "Groundwater Reserve Plot for AOP Report " & YEAR(MIN(Settings[LogDate]))
+		lineageTag: 982faa65-3a56-427a-a3c8-4d88d7f79a2f
+
+	measure AOP_ReportYear = YEAR(MIN(Settings[LogDate]))
+		formatString: 0
+		lineageTag: 8c7cdcb5-6784-4a8e-8d68-4d4dc16baadb
+
+	measure AOP_GoldSimOutputs_CityPumping =
+			
+			CALCULATE(
+			    SUM(AOP_GoldSim_Outputs[Value]),
+			    AOP_GoldSim_Outputs[Year_AOP] = YEAR(MIN(Settings[LogDate])),
+			    AOP_GoldSim_Outputs[Tag] = "R+S+ET (City Pumping)"
+			)
+		formatString: #,0
+		lineageTag: 322f760d-5e5b-4d9c-ab8f-06757b5bd6eb
+
+		annotation PBI_FormatHint = {"isDecimal":true}
+
+	measure AOP_GoldSimOutputs_ColumnBases =
+			
+			CALCULATE(
+			    SUM(AOP_GoldSim_Outputs[Value]),
+			    AOP_GoldSim_Outputs[Year_AOP] = YEAR(MIN(Settings[LogDate])),
+			    AOP_GoldSim_Outputs[Tag] = "Base of Stacked Columns"
+			)
+		formatString: #,0
+		lineageTag: c6932bfa-b3da-4fec-a5a7-61d763d6bb5a
+
+		annotation PBI_FormatHint = {"isDecimal":true}
+
+	measure AOP_GoldSimOutputs_WaterRemoved =
+			
+			CALCULATE(
+			    SUM(AOP_GoldSim_Outputs[Value]),
+			    AOP_GoldSim_Outputs[Year_AOP] = YEAR(MIN(Settings[LogDate])),
+			    AOP_GoldSim_Outputs[Tag] = "Water Removed From Storage"
+			)
+		formatString: #,0
+		lineageTag: 2bd6dad8-43d9-4419-b854-2d854165cf3f
+
+		annotation PBI_FormatHint = {"isDecimal":true}
+
+	measure AOP_GoldSimOutputs_WaterAdded =
+			
+			CALCULATE(
+			    SUM(AOP_GoldSim_Outputs[Value]),
+			    AOP_GoldSim_Outputs[Year_AOP] = YEAR(MIN(Settings[LogDate])),
+			    AOP_GoldSim_Outputs[Tag] = "Water Added to Storage"
+			)
+		formatString: #,0
+		lineageTag: 4b026aa3-bed1-407a-b339-0394b7b45487
+
+		annotation PBI_FormatHint = {"isDecimal":true}
+
+	measure AOP_GoldSimOutputs_Title_HistoricalDemand = "Historical Demand & GPCD Plot for AOP Report " & YEAR(MIN(Settings[LogDate]))
+		lineageTag: ffe39f27-94a9-4c0d-9650-f9107f61db42
+
+	measure AOP_GoldSimOutputs_TotalDemand =
+			
+			VAR ReportYear = [AOP_ReportYear]
+			RETURN
+			CALCULATE(
+			    SUM(AOP_GoldSim_Outputs[Value]),
+			    AOP_GoldSim_Outputs[Year_AOP] = YEAR(MIN(Settings[LogDate])),
+			    AOP_GoldSim_Outputs[Tag] = "Total"
+			)
+		formatString: #,0
+		lineageTag: 6d9c0529-42eb-4ca1-8eb2-d1ff5c7b9399
+
+		annotation PBI_FormatHint = {"isDecimal":true}
+
+	measure AOP_GoldSimOutputs_Title_HistoricalDemand_Demand = "Historical Demand Plot for AOP Report " & YEAR(MIN(Settings[LogDate]))
+		lineageTag: 0dc8df98-eb74-4ba7-8eda-3253e471c796
+
+	measure AOP_GoldSimOutputs_Title_HistoricalDemand_GPCD = "Historical GPCD Plot for AOP Report " & YEAR(MIN(Settings[LogDate]))
+		lineageTag: 4d14e2d5-ecb3-4ea2-a34c-6636ed9ec632
+
+	measure AOP_GoldSimOutputs_GroundwaterUsed =
+			
+			CALCULATE(
+			    SUM(AOP_GoldSim_Outputs[Value]),
+			    AOP_GoldSim_Outputs[Year_AOP] = YEAR(MIN(Settings[LogDate])),
+			    AOP_GoldSim_Outputs[Tag] = "Plot GW Used"
+			)
+		formatString: #,0
+		lineageTag: 0e39f79e-341b-418b-8369-9e4f177f227c
+
+		annotation PBI_FormatHint = {"isDecimal":true}
+
+	measure AOP_GoldSimOutputs_SurfaceWater =
+			
+			CALCULATE(
+			    SUM(AOP_GoldSim_Outputs[Value]),
+			    AOP_GoldSim_Outputs[Year_AOP] = YEAR(MIN(Settings[LogDate])),
+			    AOP_GoldSim_Outputs[Tag] = "DWP"
+			)
+		formatString: #,0
+		lineageTag: faf23a4a-2d88-4ae3-8f68-acd1a636a2cf
+
+		annotation PBI_FormatHint = {"isDecimal":true}
+
+	measure AOP_GoldSimOutputs_Reuse =
+			
+			CALCULATE(
+			    SUM(AOP_GoldSim_Outputs[Value]),
+			    AOP_GoldSim_Outputs[Year_AOP] = YEAR(MIN(Settings[LogDate])),
+			    AOP_GoldSim_Outputs[Tag] = "Nonpotable"
+			)
+		formatString: #,0
+		lineageTag: 89ba2522-dbf3-4a8c-929a-9e0c4cb37473
+
+		annotation PBI_FormatHint = {"isDecimal":true}
+
+	measure AOP_GoldSimOutputs_NumberOfAccounts =
+			
+			CALCULATE(
+			    SUM(AOP_GoldSim_Outputs[Value]),
+			    AOP_GoldSim_Outputs[Year_AOP] = YEAR(MIN(Settings[LogDate])),
+			    AOP_GoldSim_Outputs[Tag] = "Number of Accounts"
+			)
+		lineageTag: 7aa728a2-7fbd-4972-9d17-ce3551ed52ff
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure AOP_GoldSimOutputs_GPCDActual =
+			
+			VAR SelectedModelYear = SELECTEDVALUE(AOP_GoldSim_Outputs[Year_Model])
+			RETURN
+			CALCULATE(
+			    SUM(AOP_Annual_GPCD_Data[Value]),
+			    AOP_Annual_GPCD_Data[Year] = SelectedModelYear,
+			    AOP_Annual_GPCD_Data[ID] = 3
+			)
+		lineageTag: fac44990-b6e1-460d-93db-81fbe47eccf2
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure AOP_GoldSimOutputs_Title_ConsumptiveUse = "Return Flow & Consumptive Use Plot for AOP Report " & YEAR(MIN(Settings[LogDate]))
+		lineageTag: 5826f977-79cc-41ae-82c5-52edf4a8dc74
+
+	measure AOP_GoldSimOutputs_Demand =
+			
+			CALCULATE(
+			    SUM(AOP_GoldSim_Outputs_ConsumptiveUse[Demand]),
+			    AOP_GoldSim_Outputs_ConsumptiveUse[Year_AOP] = YEAR(MIN(Settings[LogDate]))
+			)
+		formatString: #,0
+		lineageTag: c5ce3c57-6b07-4629-94ad-b8da8b716b7e
+
+		annotation PBI_FormatHint = {"isDecimal":true}
+
+	measure AOP_GoldSimOutputs_ReturnFlow =
+			
+			CALCULATE(
+			    SUM(AOP_GoldSim_Outputs_ConsumptiveUse[ReturnFlow]),
+			    AOP_GoldSim_Outputs_ConsumptiveUse[Year_AOP] = YEAR(MIN(Settings[LogDate]))
+			)
+		formatString: #,0
+		lineageTag: 2e1ce907-edae-4970-992a-bee3e31e7b83
+
+		annotation PBI_FormatHint = {"isDecimal":true}
+
+	measure AOP_GoldSimOutputs_ConsumptiveUse =
+			
+			VAR ReportYear = [AOP_ReportYear]
+			RETURN
+			CALCULATE(
+			    SUM(AOP_GoldSim_Outputs_ConsumptiveUse[ConsumptiveUse]),
+			    AOP_GoldSim_Outputs_ConsumptiveUse[Year_AOP] = YEAR(MIN(Settings[LogDate]))
+			)
+		formatString: #,0
+		lineageTag: e006db97-ac45-46f3-b562-bd53915292dd
+
+		annotation PBI_FormatHint = {"isDecimal":true}
+
+	measure AOP_GoldSimOutputs_Plot_LegendPlaceholder_GPCD = BLANK()
+		formatString: 0
+		lineageTag: f55a0d91-101e-4862-b575-aa2a75fe6862
+
+	measure AOP_GoldSimOutputs_Plot_LegendPlaceholder_Accounts = BLANK()
+		formatString: 0
+		lineageTag: d5365603-0c0c-4da8-8b26-02992129020c
+
+	measure AOP_ShowYear_Historical =
+			
+			VAR SelectedYear = SELECTEDVALUE(AOP_GoldSim_Outputs[Year_Model])
+			VAR ReportYear = [AOP_ReportYear]
+			RETURN IF(SelectedYear <= ReportYear - 1,1)
+		formatString: 0
+		lineageTag: 8ee9cb5a-3e97-4632-894b-dee4239d95dd
+
+	measure AOP_Figure1_Inflow =
+			
+			VAR ReportYear = [AOP_ReportYear]
+			RETURN
+			CALCULATE(
+			    SUM(AOP_FederalForecast[Value]),
+			    AOP_FederalForecast[Year_AOP] = ReportYear,
+			    AOP_FederalForecast[Tag] = "Abiquiu_Inflow_50"
+			)
+		lineageTag: b2007b6c-be94-4345-975c-6cea66f95c54
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure AOP_Figure1_Outflow =
+			
+			VAR ReportYear = [AOP_ReportYear]
+			RETURN
+			CALCULATE(
+			    SUM(AOP_FederalForecast[Value]),
+			    AOP_FederalForecast[Year_AOP] = ReportYear,
+			    AOP_FederalForecast[Tag] = "Abiquiu_Outflow_50"
+			)
+		lineageTag: c1bf3f4b-c073-4953-ae5d-3c6cd19281be
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure AOP_Figure1_Storage =
+			
+			VAR ReportYear = [AOP_ReportYear]
+			RETURN
+			CALCULATE(
+			    SUM(AOP_FederalForecast[Value]),
+			    AOP_FederalForecast[Year_AOP] = ReportYear,
+			    AOP_FederalForecast[Tag] = "Abiquiu_Storage_50"
+			)
+		lineageTag: 4405978b-4706-4245-89a2-833e1cb1d504
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure AOP_Figure2_DWP =
+			
+			VAR ReportYear = [AOP_ReportYear]
+			RETURN
+			CALCULATE(
+			    SUM(AOP_Values[Value]),
+			    AOP_Values[Year_AOP] = ReportYear,
+			    AOP_Values[Tag] IN {"DWP Diversion"}
+			)
+		lineageTag: ccab2b76-7b9b-4df5-99b1-ee3477780108
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure AOP_Figure2_GW =
+			
+			VAR ReportYear = [AOP_ReportYear]
+			RETURN
+			CALCULATE(
+			    SUM(AOP_Values[Value]),
+			    AOP_Values[Year_AOP] = ReportYear,
+			    AOP_Values[Tag] IN {"Groundwater Diversion"}
+			)
+		lineageTag: e1a6b1dd-1c77-4780-bf69-757d512eb67d
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure AOP_Figure2_NPP =
+			
+			VAR ReportYear = [AOP_ReportYear]
+			RETURN
+			CALCULATE(
+			    SUM(AOP_Values[Value]),
+			    AOP_Values[Year_AOP] = ReportYear,
+			    AOP_Values[Tag] IN {"Non-Potable Project Diversion"}
+			)
+		lineageTag: cac9a31a-78d0-4db2-a70c-d5ce1307b0ed
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure AOP_Figure2_WW =
+			
+			VAR ReportYear = [AOP_ReportYear]
+			RETURN
+			CALCULATE(
+			    SUM(AOP_Values[Value]),
+			    AOP_Values[Year_AOP] = ReportYear,
+			    AOP_Values[Tag] IN {"Wastewater Reuse"}
+			)
+		lineageTag: ca8d0014-1131-4dbf-b835-e97465c4f64f
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure AOP_Figure2_Total = [AOP_Figure2_DWP] + [AOP_Figure2_GW] + [AOP_Figure2_NPP] + [AOP_Figure2_WW]
+		lineageTag: be8b7d64-b3a0-402c-8527-6a2fa9a3f53e
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure AOP_ShowYear_ConsumptiveUse =
+			
+			VAR SelectedYear = SELECTEDVALUE(AOP_GoldSim_Outputs_ConsumptiveUse[Year])
+			VAR ReportYear = [AOP_ReportYear]
+			RETURN IF(SelectedYear <= ReportYear - 1,1)
+		formatString: 0
+		lineageTag: e0cd6df7-ee8e-4cb9-8546-b3b12cbbe7d9
+
+	measure AOP_PreviousYear = [AOP_ReportYear] - 1
+		formatString: 0
+		lineageTag: 46f762b3-5445-4718-8cbc-312177150718
+
+	column Column
+		isHidden
+		formatString: 0
+		lineageTag: 4c55a9ce-d840-4390-9da6-b74219f2d21b
+		summarizeBy: sum
+		isNameInferred
+		sourceColumn: [Column]
+
+		annotation SummarizationSetBy = Automatic
+
+	partition _Measures_AOP = calculated
+		mode: import
+		source = Row("Column", BLANK())
+
+	annotation PBI_Id = 0c47bc1241604490982b0ba8891cc1b3
+
+	annotation 436ba87b-9c83-4389-a31b-ebd06a36be98 = {"Expression":""}
+

@@ -1,0 +1,45 @@
+table AOP_Annual_GPCD_Data
+	lineageTag: 5df15419-aba8-43e1-9a37-936137914c68
+
+	column Year
+		dataType: int64
+		formatString: 0
+		lineageTag: cdda4f77-89e2-46cb-a7e1-41e19e141de6
+		summarizeBy: sum
+		sourceColumn: Year
+
+		annotation SummarizationSetBy = Automatic
+
+	column ID
+		dataType: int64
+		formatString: 0
+		lineageTag: 74552054-d64f-4e49-b95f-f64f86c3b39e
+		summarizeBy: count
+		sourceColumn: ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column Value
+		dataType: double
+		lineageTag: e845d666-a9ec-485d-ac2e-6d8a4f9d957e
+		summarizeBy: sum
+		sourceColumn: Value
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition AOP_Annual_GPCD_Data = m
+		mode: directQuery
+		queryGroup: Queries
+		source =
+				let
+				    Source = Sql.Database(Server, Database),
+				    ABCWUA_WR_RT_StatusAggregateScores = Source{[Schema="ABCWUA_WR_RT",Item="AOP_Annual_GPCD_Data"]}[Data]
+				in
+				    ABCWUA_WR_RT_StatusAggregateScores
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

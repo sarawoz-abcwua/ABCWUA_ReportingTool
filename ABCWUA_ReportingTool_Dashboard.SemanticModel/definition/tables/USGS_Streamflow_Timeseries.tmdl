@@ -1,0 +1,49 @@
+table USGS_Streamflow_Timeseries
+	lineageTag: b06cf50d-5b00-42cb-b2dc-339fd9b2a309
+
+	column Date
+		dataType: dateTime
+		formatString: Long Date
+		sourceProviderType: date
+		lineageTag: 613af224-77fa-4aa7-bf3d-f266b0f72156
+		summarizeBy: none
+		sourceColumn: Date
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column GageID
+		dataType: string
+		sourceProviderType: varchar(100)
+		lineageTag: c851cf22-e27a-4ff6-a8b7-af242422490a
+		summarizeBy: none
+		sourceColumn: GageID
+
+		annotation SummarizationSetBy = Automatic
+
+	column Value
+		dataType: double
+		sourceProviderType: float
+		lineageTag: fe036826-b30e-494a-94ea-370662e4314f
+		summarizeBy: sum
+		sourceColumn: Value
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition USGS_Streamflow_Timeseries = m
+		mode: directQuery
+		queryGroup: Queries
+		source =
+				let
+				    Source = Sql.Database(Server, Database),
+				    ABCWUA_WR_RT_StatusAggregateScores = Source{[Schema="ABCWUA_WR_RT",Item="USGS_Streamflow_Timeseries"]}[Data]
+				in
+				    ABCWUA_WR_RT_StatusAggregateScores
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

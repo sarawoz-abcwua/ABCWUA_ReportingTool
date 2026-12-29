@@ -1,0 +1,65 @@
+table AOP_GoldSim_Outputs_ConsumptiveUse
+	lineageTag: 1eef8f80-0c02-4d2f-b871-da875d40df7f
+
+	column Year_AOP
+		dataType: int64
+		formatString: 0
+		lineageTag: 6b855e84-c40b-4007-bf09-36e2ea591995
+		summarizeBy: sum
+		sourceColumn: Year_AOP
+
+		annotation SummarizationSetBy = Automatic
+
+	column Year
+		dataType: int64
+		formatString: 0
+		lineageTag: e51bf214-483d-437b-8adb-43c6db6ca7dc
+		summarizeBy: sum
+		sourceColumn: Year
+
+		annotation SummarizationSetBy = Automatic
+
+	column ReturnFlow
+		dataType: double
+		lineageTag: c7912058-0faa-4c62-a6b2-adbccb556b22
+		summarizeBy: sum
+		sourceColumn: ReturnFlow
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Demand
+		dataType: double
+		lineageTag: 57b4070f-fe8b-403e-a4a5-294563911876
+		summarizeBy: sum
+		sourceColumn: Demand
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column ConsumptiveUse
+		dataType: double
+		lineageTag: 506b2b9a-e03e-4090-ba0b-706cfad5db1f
+		summarizeBy: sum
+		sourceColumn: ConsumptiveUse
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition AOP_GoldSim_Outputs_ConsumptiveUse = m
+		mode: directQuery
+		queryGroup: Queries
+		source =
+				let
+				    Source = Sql.Database(Server, Database),
+				    ABCWUA_WR_RT_StatusAggregateScores = Source{[Schema="ABCWUA_WR_RT",Item="AOP_GoldSim_Outputs_ConsumptiveUse"]}[Data]
+				in
+				    ABCWUA_WR_RT_StatusAggregateScores
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

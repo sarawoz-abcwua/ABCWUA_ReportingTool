@@ -1,0 +1,72 @@
+table Totalizer_Dim
+	lineageTag: 5722de89-5062-49eb-9c55-6156ac977fcf
+
+	column UID
+		dataType: int64
+		formatString: 0
+		sourceProviderType: bigint
+		lineageTag: 3fb541c6-5c0c-43fd-b282-ddbe2d92adaf
+		summarizeBy: none
+		sourceColumn: UID
+
+		annotation SummarizationSetBy = Automatic
+
+	column Totalizer_ID
+		dataType: string
+		sourceProviderType: varchar(8000)
+		lineageTag: d3647c40-d7ee-453e-9d47-bba84c53a7ac
+		summarizeBy: none
+		sourceColumn: Totalizer_ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column Descr
+		dataType: string
+		sourceProviderType: varchar(8000)
+		lineageTag: c6f809ec-ada4-4971-86f6-adf5ba6326b4
+		summarizeBy: none
+		sourceColumn: Descr
+
+		annotation SummarizationSetBy = Automatic
+
+	column Type
+		dataType: string
+		sourceProviderType: varchar(8000)
+		lineageTag: 71d1a0cb-6dd2-44e0-864e-9f25595a9f49
+		summarizeBy: none
+		sourceColumn: Type
+
+		annotation SummarizationSetBy = Automatic
+
+	column SubType
+		dataType: string
+		sourceProviderType: varchar(8000)
+		lineageTag: 93c7bdd3-937a-4544-8280-3550f68bca47
+		summarizeBy: none
+		sourceColumn: SubType
+
+		annotation SummarizationSetBy = Automatic
+
+	column VolumeUnits
+		dataType: string
+		sourceProviderType: varchar(8000)
+		lineageTag: 3966db15-aaa8-4802-99fc-aa72834699f0
+		summarizeBy: none
+		sourceColumn: VolumeUnits
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Totalizer_Dim = m
+		mode: directQuery
+		queryGroup: Queries
+		source =
+				let
+				    Source = Sql.Database(Server, Database),
+				    ABCWUA_WR_RT_StatusAggregateScores = Source{[Schema="ABCWUA_WR_RT",Item="Totalizer_Dim_Table"]}[Data]
+				in
+				    ABCWUA_WR_RT_StatusAggregateScores
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

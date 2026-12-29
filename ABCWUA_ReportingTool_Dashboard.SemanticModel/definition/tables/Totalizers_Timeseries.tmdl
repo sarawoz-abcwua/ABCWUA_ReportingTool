@@ -1,0 +1,98 @@
+table Totalizers_Timeseries
+	lineageTag: d7088bf7-211a-41ef-9c22-1eb6380f87a9
+
+	column UID
+		dataType: int64
+		formatString: 0
+		sourceProviderType: bigint
+		lineageTag: 391b0970-f9f6-4cc6-b8f0-bc8035033b60
+		summarizeBy: none
+		sourceColumn: UID
+
+		annotation SummarizationSetBy = Automatic
+
+	column LogDate
+		dataType: dateTime
+		formatString: Long Date
+		sourceProviderType: date
+		lineageTag: d3a43721-21c7-4b7a-9547-77326f140258
+		summarizeBy: none
+		sourceColumn: LogDate
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Volume
+		dataType: double
+		formatString: #,0.0
+		sourceProviderType: float
+		lineageTag: 137b60eb-f054-4d7d-b78a-8edf2932c4b9
+		summarizeBy: sum
+		sourceColumn: Volume
+
+		annotation SummarizationSetBy = Automatic
+
+	column Comments
+		dataType: string
+		sourceProviderType: varchar(8000)
+		lineageTag: 23a69275-8943-4dfd-81e9-88159dc7fe8c
+		summarizeBy: none
+		sourceColumn: Comments
+
+		annotation SummarizationSetBy = Automatic
+
+	column ImportDate
+		dataType: dateTime
+		formatString: Long Date
+		sourceProviderType: date
+		lineageTag: fd19bf43-9c38-4c1b-9e29-c8294dbfb16d
+		summarizeBy: none
+		sourceColumn: ImportDate
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Source
+		dataType: string
+		sourceProviderType: varchar(8000)
+		lineageTag: 0576e0f3-13f8-453b-97b3-e0a958f80b30
+		summarizeBy: none
+		sourceColumn: Source
+
+		annotation SummarizationSetBy = Automatic
+
+	column HandEntered
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		sourceProviderType: bit
+		lineageTag: 680434f2-81f2-4907-8621-0a174a6fcb36
+		summarizeBy: none
+		sourceColumn: HandEntered
+
+		annotation SummarizationSetBy = Automatic
+
+	column UploadedBy
+		dataType: string
+		sourceProviderType: varchar(8000)
+		lineageTag: 08f8e55d-2026-4458-85e6-afa1e46b42cc
+		summarizeBy: none
+		sourceColumn: UploadedBy
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Totalizers_Timeseries = m
+		mode: directQuery
+		queryGroup: Queries
+		source =
+				let
+				    Source = Sql.Database(Server, Database),
+				    ABCWUA_WR_RT_StatusAggregateScores = Source{[Schema="ABCWUA_WR_RT",Item="Totalizer_Timeseries"]}[Data]
+				in
+				    ABCWUA_WR_RT_StatusAggregateScores
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

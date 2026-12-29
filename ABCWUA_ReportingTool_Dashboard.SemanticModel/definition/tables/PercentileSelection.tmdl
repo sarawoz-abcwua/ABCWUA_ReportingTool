@@ -1,0 +1,34 @@
+table PercentileSelection
+	lineageTag: 9ba9414e-2420-49fa-88bd-0d802c8316cb
+
+	column Percentile
+		lineageTag: 62764d93-4aea-4a47-82df-fdcc755e3a10
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Percentile]
+
+		annotation SummarizationSetBy = Automatic
+
+	partition PercentileSelection = calculated
+		mode: import
+		source =
+				
+				DATATABLE(
+				    "Percentile", STRING,
+				    {
+				        {"Min"},
+				        {"P10"},
+				        {"P20"},
+				        {"P30"},
+				        {"P40"},
+				        {"P50"},
+				        {"P60"},
+				        {"P70"},
+				        {"P80"},
+				        {"P90"},
+				        {"Max"}
+				    }
+				)
+
+	annotation PBI_Id = da6916bb8f954695bdd9f89af56f6b19
+

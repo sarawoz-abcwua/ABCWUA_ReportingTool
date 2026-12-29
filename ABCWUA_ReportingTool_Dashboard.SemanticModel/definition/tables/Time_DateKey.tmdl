@@ -1,0 +1,232 @@
+table Time_DateKey
+	lineageTag: 0389042b-862e-4978-aca9-212b1b4fb5cd
+
+	column Date
+		formatString: Short Date
+		lineageTag: 07f8089a-1173-4617-80c9-875245a7853d
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Date]
+
+		annotation SummarizationSetBy = Automatic
+
+	column Year = YEAR(Time_DateKey[Date])
+		formatString: 0
+		lineageTag: eaf977ae-f1d5-4a2e-897e-14790ac7661f
+		summarizeBy: none
+
+		annotation SummarizationSetBy = User
+
+	column Month = MONTH(Time_DateKey[Date])
+		formatString: 0
+		lineageTag: 406b5898-6ddf-4684-8c48-7ed788e9580c
+		summarizeBy: sum
+
+		annotation SummarizationSetBy = Automatic
+
+	column Day = DAY(Time_DateKey[Date])
+		formatString: 0
+		lineageTag: aba467c7-aba3-4df1-b59f-818b9aa0158e
+		summarizeBy: sum
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'End of Month' = EOMONTH(Time_DateKey[Date],0)
+		formatString: General Date
+		lineageTag: d7a5bea0-21e0-468a-8403-4b772a629c17
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'FY Start Date' =
+			
+			VAR FYCutoffMonth = 7
+			VAR FYCutoffDayofCutoffMonth = 1
+			VAR DateisOnorAfterFYCutoffforCalendarYear = DATE(YEAR(Time_DateKey[Date]),FYCutoffMonth,FYCutoffDayofCutoffMonth) <= Time_DateKey[Date] //test if the given date is ON OR AFTER the FY cutoff for the given calendar year
+			VAR CalendarYear = YEAR(Time_DateKey[Date])
+			RETURN DATE(IF(DateisOnorAfterFYCutoffforCalendarYear,CalendarYear,CalendarYear-1),FYCutoffMonth,FYCutoffDayofCutoffMonth)
+		formatString: General Date
+		lineageTag: d48db3d7-82a2-48ed-8318-3236f89981cf
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	column FY = YEAR(Time_DateKey[FY Start Date])+1
+		formatString: 0
+		lineageTag: 8438a364-d33a-4f39-99ba-15fcad863768
+		summarizeBy: sum
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'FY Name' = "FY" & RIGHT(Time_DateKey[FY],2)
+		lineageTag: ba0ea0de-4739-4bbf-98c5-ebad2b90f694
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	column mmmm = FORMAT(Time_DateKey[Date],"mmmm")
+		lineageTag: 74628acc-23b2-4a94-b2be-5a57029d1f67
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	column m-d = FORMAT(Time_DateKey[Date],"m-d")
+		lineageTag: a0a966c7-7523-4508-b6e5-dd8cca8262d2
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	column mm = FORMAT(Time_DateKey[Date],"mmm")
+		lineageTag: bff54165-6865-4bf8-8338-19b50cf1ece5
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'yy-mmm 1st Day' = IF(Time_DateKey[Day]=1,FORMAT(Time_DateKey[Date],"yy-mmm"),BLANK())
+		lineageTag: 2cfa2c8c-3245-4060-a0f4-346e90a320b5
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	column ddd = FORMAT(Time_DateKey[Date],"ddd")
+		lineageTag: 5eed1d2e-1769-4ed7-9a2d-85ef81e6a90c
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	column IngestDayThisMonth =
+			
+			//Assumes third Tuesday as export day
+			VAR MonthAtRow = Time_DateKey[Month]
+			VAR YearAtRow = Time_DateKey[Year]
+			RETURN
+			MINX(FILTER(Time_DateKey,Time_DateKey[ddd]="Tue" && Time_DateKey[Year]=YearAtRow && Time_DateKey[Month]=MonthAtRow),Time_DateKey[Date])+14
+			//Identifies the first tuesday of the month, then adds 14 days to get to the Third tuesday.
+		formatString: General Date
+		lineageTag: ccd50a08-d0e5-4ad1-b957-0ae9c624c030
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Cal Yr Start Date' =
+			
+			VAR CYCutoffMonth = 1
+			VAR CYCutoffDayofCutoffMonth = 1
+			VAR DateisOnorAfterFYCutoffforCalendarYear = DATE(YEAR(Time_DateKey[Date]),CYCutoffMonth,CYCutoffDayofCutoffMonth) <= Time_DateKey[Date] //test if the given date is ON OR AFTER the FY cutoff for the given calendar year
+			VAR CalendarYear = YEAR(Time_DateKey[Date])
+			RETURN DATE(IF(DateisOnorAfterFYCutoffforCalendarYear,CalendarYear,CalendarYear),CYCutoffMonth,CYCutoffDayofCutoffMonth)
+		formatString: General Date
+		lineageTag: fb8615cd-81eb-4e98-a07a-23672b77b3bb
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Cal Yr End Date' =
+			
+			VAR CYCutoffMonth = 12
+			VAR CYCutoffDayofCutoffMonth = 1
+			VAR DateisOnorAfterFYCutoffforCalendarYear = DATE(YEAR(Time_DateKey[Date]),CYCutoffMonth,CYCutoffDayofCutoffMonth) <= Time_DateKey[Date] //test if the given date is ON OR AFTER the FY cutoff for the given calendar year
+			VAR CalendarYear = YEAR(Time_DateKey[Date])
+			RETURN DATE(IF(DateisOnorAfterFYCutoffforCalendarYear,CalendarYear,CalendarYear),CYCutoffMonth,CYCutoffDayofCutoffMonth)
+		formatString: General Date
+		lineageTag: f1e29b3a-354c-45a8-99fb-44ec6e35b8c6
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	column MMMM-YY = FORMAT(Time_DateKey[Date],"yyyy") & "-" & FORMAT(Time_DateKey[Date],"mm")
+		lineageTag: 027864ea-4614-4a81-9407-3adf5665a86a
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	column IsCurrentOrPrior =
+			
+			IF(
+			    Time_DateKey[Date] <= TODAY(),
+			    1,
+			    0
+			)
+		formatString: 0
+		lineageTag: c60f8b54-5d6b-4cb4-940c-713d95f3669f
+		summarizeBy: sum
+
+		annotation SummarizationSetBy = Automatic
+
+	column QtrYear = ```
+			
+			"Q" & 
+			ROUNDUP(MONTH(Time_DateKey[Date]) / 3, 0) & 
+			"-" & 
+			YEAR(Time_DateKey[Date])
+			
+			```
+		lineageTag: e886e7e9-f7b8-4900-8895-2409b295f856
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	column Quarter = ```
+			
+			"Q" & 
+			ROUNDUP(MONTH(Time_DateKey[Date]) / 3, 0)
+			```
+		lineageTag: b02abb4a-5aa6-4815-8983-1cebc03ff5fe
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Beginning of Quarter' = STARTOFQUARTER(Time_DateKey[Date])
+		formatString: Short Date
+		lineageTag: 0ab4a122-c85c-4459-a28a-68ba01729cce
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	column YYYYQQ = FORMAT([Date],"YYYY \QQ")
+		lineageTag: f7de60d0-c9ca-4d75-822b-c0aaf28ac7df
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	column MonthStartDate = DATE(Time_DateKey[Year], Time_DateKey[Month], 1)
+		formatString: General Date
+		lineageTag: 0c4e76e9-5338-4a63-82cc-da4709d15a8a
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	column EndOfQuarterDate = ```
+			
+			VAR SelectedMonth =
+			    SELECTEDVALUE ( 'Select_MonthDD'[MonthStartDate] )
+			
+			RETURN
+			EOMONTH (
+			    DATE (
+			        YEAR ( SelectedMonth ),
+			        ROUNDUP ( MONTH ( SelectedMonth ) / 3, 0 ) * 3,
+			        1
+			    ),
+			    0
+			)
+			
+			```
+		formatString: General Date
+		lineageTag: 7dabc5df-16fc-4b58-b9f3-0daa94148e68
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	column MonthYear = Time_DateKey[mmmm] & " " & Time_DateKey[Year]
+		lineageTag: 28e0b14d-4e63-420a-a6c7-0712b7048dbd
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Time_DateKey = calculated
+		mode: import
+		source = CALENDAR(DATE(2000,1,1),DATE(2040,1,1))
+
+	annotation PBI_Id = fa011fb038b5442387f1f7a1783e426d
+

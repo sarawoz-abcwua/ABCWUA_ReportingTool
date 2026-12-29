@@ -1,0 +1,9 @@
+CREATE TABLE [ABCWUA_WR_RT].[Totalizer_Timeseries_Cumulative_Corrections] (
+    [Date]                    DATE          NULL,
+    [UID]                     INT           NULL,
+    [Cumulative_KG_Corrected] FLOAT (53)    NULL,
+    [Comment]                 VARCHAR (MAX) NULL
+);
+
+
+GO

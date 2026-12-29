@@ -1,0 +1,65 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/bookmark/2.1.0/schema.json",
+  "displayName": "Drought Conditions Map",
+  "name": "36f1c69805221d133cc2",
+  "options": {
+    "targetVisualNames": []
+  },
+  "explorationState": {
+    "version": "1.3",
+    "activeSection": "75283ae363e2cc6b314f",
+    "sections": {
+      "75283ae363e2cc6b314f": {
+        "visualContainers": {
+          "8192edda1fe99c01aed9": {
+            "singleVisual": {
+              "visualType": "image",
+              "objects": {}
+            }
+          }
+        },
+        "visualContainerGroups": {
+          "cc26ae271a526d47ef81": {
+            "children": {
+              "54aa04820656c71ea056": {
+                "children": {
+                  "073186ee1652f4ab4788": {
+                    "children": {
+                      "75745685e2c7e3e8cfd9": {
+                        "isHidden": true
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "objects": {
+      "merge": {
+        "outspacePane": [
+          {
+            "properties": {
+              "expanded": {
+                "expr": {
+                  "Literal": {
+                    "Value": "false"
+                  }
+                }
+              },
+              "visible": {
+                "expr": {
+                  "Literal": {
+                    "Value": "false"
+                  }
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

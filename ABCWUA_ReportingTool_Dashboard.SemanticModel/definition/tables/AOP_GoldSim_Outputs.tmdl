@@ -1,0 +1,53 @@
+table AOP_GoldSim_Outputs
+	lineageTag: db37f50b-c4b6-4df2-9c34-cbdbc88de743
+
+	column Year_AOP
+		dataType: int64
+		formatString: 0
+		lineageTag: 0b393bde-b183-47b7-a985-09724aa72d57
+		summarizeBy: none
+		sourceColumn: Year_AOP
+
+		annotation SummarizationSetBy = User
+
+	column Year_Model
+		dataType: int64
+		formatString: 0
+		lineageTag: 42f51711-f455-4ce2-af60-8a8e919d3594
+		summarizeBy: none
+		sourceColumn: Year_Model
+
+		annotation SummarizationSetBy = User
+
+	column Tag
+		dataType: string
+		lineageTag: 76524eac-d548-42b7-aece-9b963b77125c
+		summarizeBy: none
+		sourceColumn: Tag
+
+		annotation SummarizationSetBy = Automatic
+
+	column Value
+		dataType: double
+		lineageTag: 5ae75351-6c33-414d-9026-c73697004c1c
+		summarizeBy: sum
+		sourceColumn: Value
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition AOP_GoldSim_Outputs = m
+		mode: directQuery
+		queryGroup: Queries
+		source =
+				let
+				    Source = Sql.Database(Server, Database),
+				    ABCWUA_WR_RT_StatusAggregateScores = Source{[Schema="ABCWUA_WR_RT",Item="AOP_GoldSim_Outputs"]}[Data]
+				in
+				    ABCWUA_WR_RT_StatusAggregateScores
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+
