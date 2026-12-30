@@ -2,8 +2,22 @@
   "properties": {
     "activities": [
       {
-        "name": "ASR-VDS_USR2_USR4",
         "type": "RefreshDataflow",
+        "typeProperties": {
+          "dataflowId": "ede4dcbe-87cc-8735-4f42-45aba0875df4",
+          "workspaceId": "00000000-0000-0000-0000-000000000000",
+          "notifyOption": "NoNotification",
+          "dataflowType": "DataflowFabric",
+          "executeMashupQueriesOnly": true
+        },
+        "policy": {
+          "timeout": "0.12:00:00",
+          "retry": 0,
+          "retryIntervalInSeconds": 30,
+          "secureInput": false,
+          "secureOutput": false
+        },
+        "name": "ASR-VDS_USR2_USR4",
         "dependsOn": [
           {
             "activity": "Totalizers",
@@ -11,24 +25,25 @@
               "Completed"
             ]
           }
-        ],
+        ]
+      },
+      {
+        "type": "RefreshDataflow",
+        "typeProperties": {
+          "dataflowId": "0591b4c1-1b03-8991-40e3-95fbe16e4383",
+          "workspaceId": "00000000-0000-0000-0000-000000000000",
+          "notifyOption": "NoNotification",
+          "dataflowType": "DataflowFabric",
+          "executeMashupQueriesOnly": true
+        },
         "policy": {
           "timeout": "0.12:00:00",
           "retry": 0,
           "retryIntervalInSeconds": 30,
-          "secureOutput": false,
-          "secureInput": false
+          "secureInput": false,
+          "secureOutput": false
         },
-        "typeProperties": {
-          "dataflowId": "a595a2af-7de8-498f-a3e5-a69d66f956b0",
-          "workspaceId": "bdcf4a59-0a55-4c35-9d8b-95ec36b5b700",
-          "notifyOption": "NoNotification",
-          "dataflowType": "Dataflow-Gen2"
-        }
-      },
-      {
         "name": "Totalizers",
-        "type": "RefreshDataflow",
         "dependsOn": [
           {
             "activity": "Update Settings and Status",
@@ -36,24 +51,25 @@
               "Succeeded"
             ]
           }
-        ],
+        ]
+      },
+      {
+        "type": "RefreshDataflow",
+        "typeProperties": {
+          "dataflowId": "cef61dd8-9105-a139-4c57-34eb8c94ee1a",
+          "workspaceId": "00000000-0000-0000-0000-000000000000",
+          "notifyOption": "NoNotification",
+          "dataflowType": "DataflowFabric",
+          "executeMashupQueriesOnly": true
+        },
         "policy": {
           "timeout": "0.12:00:00",
           "retry": 0,
           "retryIntervalInSeconds": 30,
-          "secureOutput": false,
-          "secureInput": false
+          "secureInput": false,
+          "secureOutput": false
         },
-        "typeProperties": {
-          "dataflowId": "b6ee7aa7-8368-443e-85bf-968a9727bcec",
-          "workspaceId": "bdcf4a59-0a55-4c35-9d8b-95ec36b5b700",
-          "notifyOption": "NoNotification",
-          "dataflowType": "Dataflow-Gen2"
-        }
-      },
-      {
         "name": "FlowData",
-        "type": "RefreshDataflow",
         "dependsOn": [
           {
             "activity": "ASR-VDS_USR2_USR4",
@@ -61,59 +77,45 @@
               "Completed"
             ]
           }
-        ],
-        "policy": {
-          "timeout": "0.12:00:00",
-          "retry": 0,
-          "retryIntervalInSeconds": 30,
-          "secureOutput": false,
-          "secureInput": false
-        },
-        "typeProperties": {
-          "dataflowId": "1e5a9cbc-ca90-4692-b248-f02d830d8073",
-          "workspaceId": "bdcf4a59-0a55-4c35-9d8b-95ec36b5b700",
-          "notifyOption": "NoNotification",
-          "dataflowType": "Dataflow-Gen2"
-        }
+        ]
       },
       {
-        "name": "Update Settings and Status",
         "type": "Script",
-        "dependsOn": [],
-        "policy": {
-          "timeout": "0.12:00:00",
-          "retry": 0,
-          "retryIntervalInSeconds": 30,
-          "secureOutput": false,
-          "secureInput": false
-        },
-        "connectionSettings": {
-          "name": "ABCWUA_WR_ReportingTool",
-          "properties": {
-            "annotations": [],
-            "type": "DataWarehouse",
-            "typeProperties": {
-              "endpoint": "dgqbp3skm2jurgx2xfwmfzicve-lffm7pkvbi2uzhmlsxwdnnnxaa.datawarehouse.fabric.microsoft.com",
-              "artifactId": "62a58100-dff5-450e-8570-4a20f2a6af02",
-              "workspaceId": "bdcf4a59-0a55-4c35-9d8b-95ec36b5b700"
-            },
-            "externalReferences": {
-              "connection": "4f41a1a2-d42c-4470-aca8-e865d425e159"
-            }
-          }
-        },
         "typeProperties": {
           "scripts": [
             {
-              "type": "NonQuery",
               "text": {
                 "value": "DECLARE @SelectedLogDate DATE =\nDATEADD(DAY,15,EOMONTH(GETDATE(),-2)) --Previous month\n--DATEADD(DAY,15,EOMONTH(GETDATE(),-1)) --Current month\nEXEC ABCWUA_WR_RT.UpdateDataSourceStatus @SelectedLogDate",
                 "type": "Expression"
-              }
+              },
+              "type": "NonQuery"
             }
           ],
           "scriptBlockExecutionTimeout": "02:00:00"
-        }
+        },
+        "connectionSettings": {
+          "name": "ABCWUA_WR_ReportingTool_SQL",
+          "properties": {
+            "type": "FabricSqlDatabase",
+            "typeProperties": {
+              "artifactId": "b6017e39-763a-a0c3-4269-227a1a7bf265",
+              "workspaceId": "00000000-0000-0000-0000-000000000000"
+            },
+            "externalReferences": {
+              "connection": "90a3f635-8ac2-4d12-a10b-1f5c32ace483"
+            },
+            "annotations": []
+          }
+        },
+        "policy": {
+          "timeout": "0.12:00:00",
+          "retry": 0,
+          "retryIntervalInSeconds": 30,
+          "secureInput": false,
+          "secureOutput": false
+        },
+        "name": "Update Settings and Status",
+        "dependsOn": []
       }
     ]
   }
