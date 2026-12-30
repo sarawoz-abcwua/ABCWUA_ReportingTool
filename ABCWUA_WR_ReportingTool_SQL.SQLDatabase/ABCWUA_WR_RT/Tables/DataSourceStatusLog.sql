@@ -2,7 +2,7 @@ CREATE TABLE [ABCWUA_WR_RT].[DataSourceStatusLog] (
     [DataSourceID]         INT            NULL,
     [DataSourceFilename]   NVARCHAR (250) NULL,
     [DataSourceSheetname]  NVARCHAR (250) NULL,
-    [LogDate]              DATETIME2 (7)  NULL,
+    [LogDate]              DATE           NULL,
     [FileExists]           INT            NULL,
     [ImportStatus]         INT            NULL,
     [ImportTriggered]      DATETIME2 (0)  NULL,

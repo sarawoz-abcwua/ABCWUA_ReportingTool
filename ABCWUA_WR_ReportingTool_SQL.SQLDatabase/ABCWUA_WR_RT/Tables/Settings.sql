@@ -1,8 +1,8 @@
 CREATE TABLE [ABCWUA_WR_RT].[Settings] (
     [ID]                              INT             NULL,
     [Password]                        NVARCHAR (50)   NULL,
-    [CurrentDate]                     DATETIME2 (7)   NULL,
-    [LogDate]                         DATETIME2 (7)   NULL,
+    [CurrentDate]                     DATE            NULL,
+    [LogDate]                         DATE            NULL,
     [Month]                           SMALLINT        NULL,
     [Quarter]                         SMALLINT        NULL,
     [Year]                            INT             NULL,

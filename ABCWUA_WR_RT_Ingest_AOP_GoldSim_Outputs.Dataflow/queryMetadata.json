@@ -1,0 +1,169 @@
+{
+  "formatVersion": "202502",
+  "computeEngineSettings": {
+    "allowModernEvaluationEngine": true
+  },
+  "name": "ABCWUA_WR_RT_Ingest_AOP_GoldSim_Outputs",
+  "queryGroups": [
+    {
+      "id": "6d62ece1-be41-44dc-ba2a-cbc034be226b",
+      "name": "Functions",
+      "description": "",
+      "order": 1
+    },
+    {
+      "id": "c8682c05-3b88-4c2e-8d78-990b08b85494",
+      "name": "Parameters",
+      "description": ""
+    }
+  ],
+  "documentLocale": "en-US",
+  "queriesMetadata": {
+    "AOP_GoldSim_Outputs": {
+      "queryId": "77341525-fee4-4a89-be61-494cfe7170ff",
+      "queryName": "AOP_GoldSim_Outputs",
+      "loadEnabled": false
+    },
+    "AOP_GoldSim_Outputs_History": {
+      "queryId": "66bfea53-acbe-4da5-ac59-0fd27912fb3d",
+      "queryName": "AOP_GoldSim_Outputs_History",
+      "loadEnabled": false
+    },
+    "AOP_GoldSim_Outputs_Merge": {
+      "queryId": "b7b81ad9-622a-4305-b73a-78e11854fb16",
+      "queryName": "AOP_GoldSim_Outputs_Merge",
+      "loadEnabled": false
+    },
+    "AOP_GoldSim_Outputs_Merge_DataDestination": {
+      "queryId": "6fc5b10f-d687-46f7-a4e2-dabc90540dd3",
+      "queryName": "AOP_GoldSim_Outputs_Merge_DataDestination",
+      "isHidden": true,
+      "loadEnabled": false
+    },
+    "CurrentRun_Export": {
+      "queryId": "32f378a1-6866-4e81-9e79-e7b5431e5f4e",
+      "queryName": "CurrentRun_Export",
+      "loadEnabled": false
+    },
+    "CurrentRun_Plot_Annual": {
+      "queryId": "9e360fc6-00a3-4ffd-9a56-d12e8ba6dd79",
+      "queryName": "CurrentRun_Plot_Annual",
+      "loadEnabled": false
+    },
+    "CurrentRun_Plot_Monthly": {
+      "queryId": "aa659b18-787e-49f1-8de5-b4bafa95e817",
+      "queryName": "CurrentRun_Plot_Monthly",
+      "loadEnabled": false
+    },
+    "Filename": {
+      "queryId": "0fe782d4-0189-4aec-9e9c-9dd6a6bb4998",
+      "queryName": "Filename",
+      "loadEnabled": false
+    },
+    "FolderPath": {
+      "queryId": "5622a115-d2f9-4b59-98e8-8ddae47f4ba8",
+      "queryName": "FolderPath",
+      "queryGroupId": "c8682c05-3b88-4c2e-8d78-990b08b85494",
+      "loadEnabled": false
+    },
+    "GoldSimData": {
+      "queryId": "878d4e6c-50f4-41e6-b290-a0d7bb676ee3",
+      "queryName": "GoldSimData",
+      "loadEnabled": false
+    },
+    "GoldSimOutput": {
+      "queryId": "415d3df0-c7b7-48d2-9abf-a3865b0a6df8",
+      "queryName": "GoldSimOutput",
+      "loadEnabled": false
+    },
+    "GoldSimTimeseries": {
+      "queryId": "b578fe86-203b-42d3-a878-435ed19059bc",
+      "queryName": "GoldSimTimeseries",
+      "loadEnabled": false
+    },
+    "GoldSimTimesteps": {
+      "queryId": "67517bdc-83a1-47db-8b23-2466e2099c17",
+      "queryName": "GoldSimTimesteps",
+      "loadEnabled": false
+    },
+    "Hist_Proj_Data": {
+      "queryId": "ff116dba-54d7-4f73-aa6b-d5a22f99c2b9",
+      "queryName": "Hist_Proj_Data",
+      "loadEnabled": false
+    },
+    "Hist_Proj_Data_Static": {
+      "queryId": "e22d8009-0fc4-4ccb-9d20-cac59ec06d02",
+      "queryName": "Hist_Proj_Data_Static",
+      "loadEnabled": false
+    },
+    "LogDate": {
+      "queryId": "260b63b9-f621-4201-bff7-a5785d806af1",
+      "queryName": "LogDate",
+      "loadEnabled": false
+    },
+    "NumberOfAccounts": {
+      "queryId": "7a9e0c0c-e935-427a-97d5-41da960b66a6",
+      "queryName": "NumberOfAccounts",
+      "loadEnabled": false
+    },
+    "Root": {
+      "queryId": "afc3f88f-91ad-44f2-acfb-d6854bac5eee",
+      "queryName": "Root",
+      "queryGroupId": "c8682c05-3b88-4c2e-8d78-990b08b85494",
+      "loadEnabled": false
+    },
+    "SQLDatabaseID": {
+      "queryId": "342a63e7-bfd6-43e7-a6c3-ed457ff4f9bb",
+      "queryName": "SQLDatabaseID",
+      "queryGroupId": "c8682c05-3b88-4c2e-8d78-990b08b85494",
+      "loadEnabled": false
+    },
+    "Settings": {
+      "queryId": "00a1b004-c490-4e2f-ab99-ab596d743849",
+      "queryName": "Settings",
+      "loadEnabled": false
+    },
+    "Site": {
+      "queryId": "08856d45-1da1-4bec-ad1b-938062290f40",
+      "queryName": "Site",
+      "queryGroupId": "c8682c05-3b88-4c2e-8d78-990b08b85494",
+      "loadEnabled": false
+    },
+    "UploadedBy": {
+      "queryId": "a64b79ca-48ec-48af-aa59-86d2f881661a",
+      "queryName": "UploadedBy",
+      "loadEnabled": false
+    },
+    "WarehouseID": {
+      "queryId": "0d5b2bd2-e111-4e8f-b49d-a687cf54df6b",
+      "queryName": "WarehouseID",
+      "queryGroupId": "c8682c05-3b88-4c2e-8d78-990b08b85494",
+      "loadEnabled": false
+    },
+    "WorkspaceID": {
+      "queryId": "dc2c22ca-5c2d-46c5-ac0e-6391c2af1f50",
+      "queryName": "WorkspaceID",
+      "queryGroupId": "c8682c05-3b88-4c2e-8d78-990b08b85494",
+      "loadEnabled": false
+    },
+    "fxUpsert": {
+      "queryId": "967d0750-b3b6-49b7-85c6-e2122ef28db4",
+      "queryName": "fxUpsert",
+      "queryGroupId": "6d62ece1-be41-44dc-ba2a-cbc034be226b",
+      "loadEnabled": false
+    }
+  },
+  "connections": [
+    {
+      "path": "FabricSql",
+      "kind": "FabricSql",
+      "connectionId": "{\"ClusterId\":\"52d8ac0d-de28-4043-98c3-d612739260ae\",\"DatasourceId\":\"90a3f635-8ac2-4d12-a10b-1f5c32ace483\"}"
+    },
+    {
+      "path": "https://abcwua.sharepoint.com/",
+      "kind": "SharePoint",
+      "connectionId": "{\"ClusterId\":\"52d8ac0d-de28-4043-98c3-d612739260ae\",\"DatasourceId\":\"a1511b71-2c81-4b23-93cc-957bddca2cca\"}"
+    }
+  ],
+  "allowNativeQueries": false
+}

@@ -1,0 +1,135 @@
+{
+  "formatVersion": "202502",
+  "computeEngineSettings": {
+    "allowModernEvaluationEngine": true
+  },
+  "name": "ABCWUA_WR_RT_Ingest_ASRVDS",
+  "queryGroups": [
+    {
+      "id": "0cd6568e-a474-4599-8a49-6d02c1eccc4f",
+      "name": "_Functions",
+      "description": "",
+      "order": 1
+    }
+  ],
+  "documentLocale": "en-US",
+  "gatewayObjectId": "3896092e-128f-4fbc-bf27-e6254cf83cbd",
+  "queriesMetadata": {
+    "ASR_VDS_Daily_Timeseries_KG": {
+      "queryId": "903ec961-52ae-4deb-aa05-6d7981e5b629",
+      "queryName": "ASR_VDS_Daily_Timeseries_KG",
+      "loadEnabled": false
+    },
+    "ASR_VDS_Daily_Timeseries_KG_History": {
+      "queryId": "4ae79810-4739-43d7-a39e-4b8fcf802534",
+      "queryName": "ASR_VDS_Daily_Timeseries_KG_History",
+      "loadEnabled": false
+    },
+    "ASR_VDS_Daily_Timeseries_KG_Merge": {
+      "queryId": "ecac1d00-ff81-468c-822b-c34039535826",
+      "queryName": "ASR_VDS_Daily_Timeseries_KG_Merge",
+      "loadEnabled": false
+    },
+    "ASR_VDS_Daily_Timeseries_KG_Merge_DataDestination": {
+      "queryId": "76de5a46-581c-44d9-bceb-56a6104f2332",
+      "queryName": "ASR_VDS_Daily_Timeseries_KG_Merge_DataDestination",
+      "isHidden": true,
+      "loadEnabled": false
+    },
+    "Data_ASR_AF_xlsx": {
+      "queryId": "4d419c7e-f22a-4c23-b243-8250232daf79",
+      "queryName": "Data_ASR_AF_xlsx",
+      "loadEnabled": false
+    },
+    "Data_ASR_KG_xlsx": {
+      "queryId": "4d457821-994d-4855-97aa-2b467d0f9e15",
+      "queryName": "Data_ASR_KG_xlsx",
+      "loadEnabled": false
+    },
+    "SQLDatabaseID": {
+      "queryId": "b4ba962c-a9bb-4a18-9ddd-acf05785c170",
+      "queryName": "SQLDatabaseID",
+      "loadEnabled": false
+    },
+    "Settings": {
+      "queryId": "140f85ea-117e-4895-9ca6-5316d7c0113e",
+      "queryName": "Settings",
+      "loadEnabled": false
+    },
+    "Totalizers": {
+      "queryId": "7d48a824-8d0b-41f7-a22f-a24d1b5a07cf",
+      "queryName": "Totalizers",
+      "loadEnabled": false
+    },
+    "Totalizers_Dim": {
+      "queryId": "cdfff819-12a2-49b8-a4d4-460d6cac20b4",
+      "queryName": "Totalizers_Dim",
+      "loadEnabled": false
+    },
+    "Totalizers_History": {
+      "queryId": "e107339c-ed6a-4756-b16c-2d95f259e7fe",
+      "queryName": "Totalizers_History",
+      "loadEnabled": false
+    },
+    "Totalizers_Merge": {
+      "queryId": "1f4f4360-7ada-49a4-bc09-4cb071f18dae",
+      "queryName": "Totalizers_Merge",
+      "loadEnabled": false
+    },
+    "Totalizers_Merge_DataDestination": {
+      "queryId": "5edb8bcf-d22b-421b-be42-b668741ed836",
+      "queryName": "Totalizers_Merge_DataDestination",
+      "isHidden": true,
+      "loadEnabled": false
+    },
+    "USR2_USR4_HachWIMS": {
+      "queryId": "f3de2a5a-908c-4a43-aa8b-c35f3226f567",
+      "queryName": "USR2_USR4_HachWIMS",
+      "loadEnabled": false
+    },
+    "USR2_USR4_HachWIMS_History": {
+      "queryId": "2b651fad-2c61-4dcf-843b-129affdf81f8",
+      "queryName": "USR2_USR4_HachWIMS_History",
+      "loadEnabled": false
+    },
+    "USR2_USR4_HachWIMS_Merge": {
+      "queryId": "f3515aca-875e-4da9-9194-4a7c085f3782",
+      "queryName": "USR2_USR4_HachWIMS_Merge",
+      "loadEnabled": false
+    },
+    "USR2_USR4_HachWIMS_Merge_DataDestination": {
+      "queryId": "e53c7ab5-d050-4d15-9369-7e7fdf184664",
+      "queryName": "USR2_USR4_HachWIMS_Merge_DataDestination",
+      "isHidden": true,
+      "loadEnabled": false
+    },
+    "UploadedBy": {
+      "queryId": "d48ce87c-7e61-41d8-9ad6-ed7c905cc2ce",
+      "queryName": "UploadedBy",
+      "loadEnabled": false
+    },
+    "WorkspaceID": {
+      "queryId": "925fdb89-d4e6-4c24-bf44-0d6d017bfb25",
+      "queryName": "WorkspaceID",
+      "loadEnabled": false
+    },
+    "fxUpsert": {
+      "queryId": "327bdcd6-e343-4828-8468-a037ed65b930",
+      "queryName": "fxUpsert",
+      "queryGroupId": "0cd6568e-a474-4599-8a49-6d02c1eccc4f",
+      "loadEnabled": false
+    }
+  },
+  "connections": [
+    {
+      "path": "sql19cluster;OPSABCWTP",
+      "kind": "SQL",
+      "connectionId": "{\"ClusterId\":\"3896092e-128f-4fbc-bf27-e6254cf83cbd\",\"DatasourceId\":\"4306b8b8-8187-4422-a0ee-37d2f45bb685\"}"
+    },
+    {
+      "path": "FabricSql",
+      "kind": "FabricSql",
+      "connectionId": "{\"ClusterId\":\"52d8ac0d-de28-4043-98c3-d612739260ae\",\"DatasourceId\":\"90a3f635-8ac2-4d12-a10b-1f5c32ace483\"}"
+    }
+  ]
+}

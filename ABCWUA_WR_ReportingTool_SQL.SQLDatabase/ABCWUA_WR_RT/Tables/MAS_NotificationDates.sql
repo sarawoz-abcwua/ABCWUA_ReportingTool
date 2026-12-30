@@ -1,7 +1,7 @@
 CREATE TABLE [ABCWUA_WR_RT].[MAS_NotificationDates] (
-    [TemplateGenerationDate] DATETIME2 (7) NULL,
-    [TemplateEmailDate]      DATETIME2 (7) NULL,
-    [TemplateIngestDate]     DATETIME2 (7) NULL
+    [TemplateGenerationDate] DATE NULL,
+    [TemplateEmailDate]      DATE NULL,
+    [TemplateIngestDate]     DATE NULL
 );
 
 

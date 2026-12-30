@@ -1,4 +1,4 @@
-CREATE       PROC [ABCWUA_WR_RT].[UpdateDataSourceStatus]
+CREATE   PROC [ABCWUA_WR_RT].[UpdateDataSourceStatus]
 @SelectedLogDate DATE
 AS
 BEGIN
@@ -22,52 +22,7 @@ UPDATE ABCWUA_WR_RT.Settings SET
     [Quarter] = @SelectedQuarter,
     [Year] = @SelectedYear
 
---Construct expected DataSourceStatus records
-;WITH ExpectedRecords AS (
-    SELECT
-        DataSourceID,
-        @SelectedLogDate AS LogDate,
-        CASE
-            WHEN DataSourceID = 1 THEN CONCAT('Totalizers ' , @SelectedMonthName , ' ' , @SelectedYear , '.xlsx')
-            WHEN DataSourceID = 2 THEN CONCAT('CSD End of year Billing Report_' , @SelectedYear , '.xlsx')
-            WHEN DataSourceID = 3 THEN CONCAT('MAS Templates ' , FORMAT(@SelectedLogDate,'M/d/yyyy'))
-            WHEN DataSourceID = 4 THEN CONCAT('NWSA ' , @SelectedMonthName , ' ' , @SelectedYear , ' RG-4462 RF1.xlsx')
-            WHEN DataSourceID = 8 THEN CONCAT('URGWOM_Export_' , @SelectedMonthName , '' , @SelectedYear , '.xlsx')
-            WHEN DataSourceID = 10 THEN CONCAT('Apr' , '' , @SelectedYear , '_Exceedance' , '.xlsx')
-        END AS DataSourceFilename,
-        CASE
-            WHEN DataSourceID = 8 THEN 'Output' --URGWOM
-            WHEN DataSourceID = 10 THEN '70%' --Cond4
-            WHEN DataSourceID = 2 THEN 'Conservation' --AOP Demands
-            WHEN DataSourceID = 4 THEN @SelectedMonthYear --NWSA
-        END AS DataSourceSheetname
-    FROM ABCWUA_WR_RT.DataSourceInfo
-)
-INSERT INTO ABCWUA_WR_RT.DataSourceStatusLog (DataSourceID,LogDate,DataSourceFilename,DataSourceSheetname)
-SELECT
-    ER.DataSourceID,
-    ER.LogDate,
-    ER.DataSourceFilename,
-    ER.DataSourceSheetname
-FROM ExpectedRecords ER
-FULL JOIN ABCWUA_WR_RT.DataSourceStatusLog DS
-ON (ER.DataSourceID = DS.DataSourceID AND ER.LogDate = DS.LogDate)
-WHERE DS.DataSourceID IS NULL
-
---Populate AOP records in the DataSourceStatusLog table according to the AOP_Status table
-UPDATE dssl
-SET ImportStatus =
-    CASE
-        WHEN EXISTS (
-            SELECT 1
-            FROM ABCWUA_WR_RT.AOP_Values a
-            WHERE a.[Date] = dssl.LogDate
-        )
-        THEN 1
-        ELSE 0
-    END
-FROM ABCWUA_WR_RT.DataSourceStatusLog dssl
-WHERE dssl.DataSourceID = 14;
+EXEC ABCWUA_WR_RT.AddDataSourceRows @SelectedLogDate, NULL
 
 --Construct expected MAS Status records
 ;WITH ExpectedRecords AS (

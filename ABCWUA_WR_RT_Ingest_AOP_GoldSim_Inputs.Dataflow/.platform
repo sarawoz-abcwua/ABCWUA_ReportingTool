@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Dataflow",
+    "displayName": "ABCWUA_WR_RT_Ingest_AOP_GoldSim_Inputs"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "4a2267a3-d8c7-ba46-4c7a-bd9883d2f167"
+  }
+}

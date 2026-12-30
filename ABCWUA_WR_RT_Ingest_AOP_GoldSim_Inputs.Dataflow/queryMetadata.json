@@ -1,0 +1,391 @@
+{
+  "formatVersion": "202502",
+  "computeEngineSettings": {
+    "allowModernEvaluationEngine": true
+  },
+  "name": "ABCWUA_WR_RT_Ingest_AOP_GoldSim_Inputs",
+  "queryGroups": [
+    {
+      "id": "2c372fea-c352-4e6c-9ad1-b2a3101cc5b8",
+      "name": "Functions",
+      "description": "",
+      "order": 1
+    },
+    {
+      "id": "1a6bdff2-87aa-4d5e-8b41-b81e364b26f7",
+      "name": "NonRevenueWater",
+      "description": "",
+      "order": 2
+    },
+    {
+      "id": "87ae6512-80c2-4f2b-af19-2ec84b0f8725",
+      "name": "Demand_Calcs",
+      "description": "These calculations follow the Demand_Calcs tab of ABCWUA_ReportingTool_v1.xlsm",
+      "order": 3
+    },
+    {
+      "id": "e80b579c-bd2f-48a2-86bc-1b40b65e0242",
+      "name": "Demand_Inputs",
+      "description": "",
+      "order": 4
+    },
+    {
+      "id": "70b1904d-62f0-4f28-8f5b-2ab4468922ab",
+      "name": "Parameters",
+      "description": ""
+    },
+    {
+      "id": "6c468932-af16-4f42-af78-7df16b7649f7",
+      "name": "DataInputToGoldSim",
+      "description": "",
+      "order": 5
+    }
+  ],
+  "documentLocale": "en-US",
+  "queriesMetadata": {
+    "AOP_Demand_Dim": {
+      "queryId": "e05d0af3-13b0-44e6-86db-2c05df7a2610",
+      "queryName": "AOP_Demand_Dim",
+      "queryGroupId": "87ae6512-80c2-4f2b-af19-2ec84b0f8725",
+      "loadEnabled": false
+    },
+    "AOP_Demands_DataInputToGoldSim": {
+      "queryId": "593d46a3-5192-4fbb-be9f-0eb82cffc2bd",
+      "queryName": "AOP_Demands_DataInputToGoldSim",
+      "queryGroupId": "6c468932-af16-4f42-af78-7df16b7649f7",
+      "loadEnabled": false
+    },
+    "AOP_Demands_History": {
+      "queryId": "a1f16c8c-1b62-49de-a31f-2e77de06c8ab",
+      "queryName": "AOP_Demands_History",
+      "queryGroupId": "1a6bdff2-87aa-4d5e-8b41-b81e364b26f7",
+      "loadEnabled": false
+    },
+    "AOP_Demands_Merge": {
+      "queryId": "3f78b427-bae6-4d51-9610-533ab9a002c3",
+      "queryName": "AOP_Demands_Merge",
+      "queryGroupId": "1a6bdff2-87aa-4d5e-8b41-b81e364b26f7",
+      "loadEnabled": false
+    },
+    "AOP_Demands_Merge_DataDestination": {
+      "queryId": "a703bcd3-134a-4cd1-b15e-c4577b4f2153",
+      "queryName": "AOP_Demands_Merge_DataDestination",
+      "isHidden": true,
+      "loadEnabled": false
+    },
+    "AOP_Demands_NonRevenueWater": {
+      "queryId": "182b452c-e79a-45e3-b6c9-526ddd182aac",
+      "queryName": "AOP_Demands_NonRevenueWater",
+      "queryGroupId": "1a6bdff2-87aa-4d5e-8b41-b81e364b26f7",
+      "loadEnabled": false
+    },
+    "AOP_Demands_Reuse": {
+      "queryId": "510cdea2-3fc4-483c-8c2c-79dff142147c",
+      "queryName": "AOP_Demands_Reuse",
+      "queryGroupId": "1a6bdff2-87aa-4d5e-8b41-b81e364b26f7",
+      "loadEnabled": false
+    },
+    "AOP_Demands_Reuse_RecentYear": {
+      "queryId": "23f81d6d-5776-4ef2-94d8-e804e583927d",
+      "queryName": "AOP_Demands_Reuse_RecentYear",
+      "queryGroupId": "1a6bdff2-87aa-4d5e-8b41-b81e364b26f7",
+      "loadEnabled": false
+    },
+    "AOP_FinalAccountingModel": {
+      "queryId": "d5df7adc-0141-416c-986a-04221e7af5a5",
+      "queryName": "AOP_FinalAccountingModel",
+      "queryGroupId": "6c468932-af16-4f42-af78-7df16b7649f7",
+      "loadEnabled": false
+    },
+    "AOP_FinalAccountingModel_Totals": {
+      "queryId": "d07a20fe-20d8-4ad9-9438-a661e5d34a67",
+      "queryName": "AOP_FinalAccountingModel_Totals",
+      "queryGroupId": "6c468932-af16-4f42-af78-7df16b7649f7",
+      "loadEnabled": false
+    },
+    "AOP_GoldSim_Inputs_DataInputToGoldSim": {
+      "queryId": "5d2d25d6-1a32-481f-848e-1024422bf883",
+      "queryName": "AOP_GoldSim_Inputs_DataInputToGoldSim",
+      "queryGroupId": "6c468932-af16-4f42-af78-7df16b7649f7",
+      "loadEnabled": false
+    },
+    "AOP_GoldSim_Inputs_DataInputToGoldSim_History": {
+      "queryId": "d245ea2e-4a1e-47d1-a6e7-b68c592af030",
+      "queryName": "AOP_GoldSim_Inputs_DataInputToGoldSim_History",
+      "queryGroupId": "6c468932-af16-4f42-af78-7df16b7649f7",
+      "loadEnabled": false
+    },
+    "AOP_GoldSim_Inputs_DataInputToGoldSim_Merge": {
+      "queryId": "1e76c900-4ae2-48b9-ba4c-964f3180fbd3",
+      "queryName": "AOP_GoldSim_Inputs_DataInputToGoldSim_Merge",
+      "queryGroupId": "6c468932-af16-4f42-af78-7df16b7649f7",
+      "loadEnabled": false
+    },
+    "AOP_GoldSim_Inputs_DataInputToGoldSim_Merge_DataDestination": {
+      "queryId": "a06ea65a-37f4-43b4-86ce-1dbf7d1e5b22",
+      "queryName": "AOP_GoldSim_Inputs_DataInputToGoldSim_Merge_DataDestination",
+      "isHidden": true,
+      "loadEnabled": false
+    },
+    "AOP_GoldSim_Inputs_Distribution_Annual": {
+      "queryId": "470d6fed-3ac0-48a1-a827-4fc8c469ca85",
+      "queryName": "AOP_GoldSim_Inputs_Distribution_Annual",
+      "queryGroupId": "e80b579c-bd2f-48a2-86bc-1b40b65e0242",
+      "loadEnabled": false
+    },
+    "AOP_GoldSim_Inputs_Distribution_Annual_History": {
+      "queryId": "fc92048c-4d38-4ca1-8d46-1ac2390d8ff0",
+      "queryName": "AOP_GoldSim_Inputs_Distribution_Annual_History",
+      "queryGroupId": "e80b579c-bd2f-48a2-86bc-1b40b65e0242",
+      "loadEnabled": false
+    },
+    "AOP_GoldSim_Inputs_Distribution_Annual_Merge": {
+      "queryId": "44131221-a5e7-4853-8635-77a4ab3e70e5",
+      "queryName": "AOP_GoldSim_Inputs_Distribution_Annual_Merge",
+      "queryGroupId": "e80b579c-bd2f-48a2-86bc-1b40b65e0242",
+      "loadEnabled": false
+    },
+    "AOP_GoldSim_Inputs_Distribution_Annual_Merge_DataDestination": {
+      "queryId": "03b59747-1d32-46d5-b255-e3486af3e0e9",
+      "queryName": "AOP_GoldSim_Inputs_Distribution_Annual_Merge_DataDestination",
+      "isHidden": true,
+      "loadEnabled": false
+    },
+    "AOP_GoldSim_Inputs_Distribution_Dim": {
+      "queryId": "924e6dbc-2ccf-4e08-baf1-a18b2d1b6b44",
+      "queryName": "AOP_GoldSim_Inputs_Distribution_Dim",
+      "queryGroupId": "e80b579c-bd2f-48a2-86bc-1b40b65e0242",
+      "loadEnabled": false
+    },
+    "AOP_GoldSim_Inputs_Distribution_Monthly": {
+      "queryId": "30bd6cb5-d25b-43b8-9e70-5ad4c6b03950",
+      "queryName": "AOP_GoldSim_Inputs_Distribution_Monthly",
+      "queryGroupId": "e80b579c-bd2f-48a2-86bc-1b40b65e0242",
+      "loadEnabled": false
+    },
+    "AOP_GoldSim_Inputs_Distribution_Monthly_History": {
+      "queryId": "9095cf02-b366-47d6-8d0f-27a12f538634",
+      "queryName": "AOP_GoldSim_Inputs_Distribution_Monthly_History",
+      "queryGroupId": "e80b579c-bd2f-48a2-86bc-1b40b65e0242",
+      "loadEnabled": false
+    },
+    "AOP_GoldSim_Inputs_Distribution_Monthly_Merge": {
+      "queryId": "c12a7209-ae2c-4758-bfd1-9e187019aad3",
+      "queryName": "AOP_GoldSim_Inputs_Distribution_Monthly_Merge",
+      "queryGroupId": "e80b579c-bd2f-48a2-86bc-1b40b65e0242",
+      "loadEnabled": false
+    },
+    "AOP_GoldSim_Inputs_Distribution_Monthly_Merge_DataDestination": {
+      "queryId": "1501b02b-6002-4f3f-94bc-7273ede28455",
+      "queryName": "AOP_GoldSim_Inputs_Distribution_Monthly_Merge_DataDestination",
+      "isHidden": true,
+      "loadEnabled": false
+    },
+    "AOP_GoldSim_Outputs_ConsumptiveUse": {
+      "queryId": "1aa26b0a-1b98-403c-b2aa-e46e98115485",
+      "queryName": "AOP_GoldSim_Outputs_ConsumptiveUse",
+      "queryGroupId": "6c468932-af16-4f42-af78-7df16b7649f7",
+      "loadEnabled": false
+    },
+    "AOP_GoldSim_Outputs_ConsumptiveUse_History": {
+      "queryId": "2af22ab6-c52c-4ccb-ab92-5934b5bb415f",
+      "queryName": "AOP_GoldSim_Outputs_ConsumptiveUse_History",
+      "queryGroupId": "6c468932-af16-4f42-af78-7df16b7649f7",
+      "loadEnabled": false
+    },
+    "AOP_GoldSim_Outputs_ConsumptiveUse_Merge": {
+      "queryId": "9b565674-8a85-4127-8ff6-ec98e6a8cda0",
+      "queryName": "AOP_GoldSim_Outputs_ConsumptiveUse_Merge",
+      "queryGroupId": "6c468932-af16-4f42-af78-7df16b7649f7",
+      "loadEnabled": false
+    },
+    "AOP_GoldSim_Outputs_ConsumptiveUse_Merge_DataDestination": {
+      "queryId": "1f68bb48-4d9c-4f50-8999-ae59b6718936",
+      "queryName": "AOP_GoldSim_Outputs_ConsumptiveUse_Merge_DataDestination",
+      "isHidden": true,
+      "loadEnabled": false
+    },
+    "DataInputToGoldSim": {
+      "queryId": "bf7bdf0a-5585-42ba-be60-80b49c97236a",
+      "queryName": "DataInputToGoldSim",
+      "queryGroupId": "6c468932-af16-4f42-af78-7df16b7649f7",
+      "loadEnabled": false
+    },
+    "Demand_Calcs_Outputs": {
+      "queryId": "d069c6e3-1b14-4451-b122-d08805a44cc3",
+      "queryName": "Demand_Calcs_Outputs",
+      "queryGroupId": "87ae6512-80c2-4f2b-af19-2ec84b0f8725",
+      "loadEnabled": false
+    },
+    "NonRevenueAnalysis": {
+      "queryId": "58eaa242-70d1-4962-8f70-834a52219eba",
+      "queryName": "NonRevenueAnalysis",
+      "queryGroupId": "87ae6512-80c2-4f2b-af19-2ec84b0f8725",
+      "loadEnabled": false
+    },
+    "ReturnFlow_1993_Annual": {
+      "queryId": "45ffe226-3841-4d44-ac6e-41ac512bd271",
+      "queryName": "ReturnFlow_1993_Annual",
+      "queryGroupId": "6c468932-af16-4f42-af78-7df16b7649f7",
+      "loadEnabled": false
+    },
+    "ReturnFlow_1993_Annual_Static": {
+      "queryId": "689fbd92-28a8-4d97-a84e-f579477b413b",
+      "queryName": "ReturnFlow_1993_Annual_Static",
+      "queryGroupId": "6c468932-af16-4f42-af78-7df16b7649f7",
+      "loadEnabled": false
+    },
+    "SQLDatabaseID": {
+      "queryId": "8308bd84-6788-4fde-bb35-49f936867eab",
+      "queryName": "SQLDatabaseID",
+      "queryGroupId": "70b1904d-62f0-4f28-8f5b-2ab4468922ab",
+      "loadEnabled": false
+    },
+    "Settings": {
+      "queryId": "4f072f2a-0cc3-42f4-a38d-4ba52b975320",
+      "queryName": "Settings",
+      "queryGroupId": "1a6bdff2-87aa-4d5e-8b41-b81e364b26f7",
+      "loadEnabled": false
+    },
+    "Step1_NonConsumptiveUseWinter": {
+      "queryId": "080f1c62-5c14-449c-918b-78158e167c83",
+      "queryName": "Step1_NonConsumptiveUseWinter",
+      "queryGroupId": "87ae6512-80c2-4f2b-af19-2ec84b0f8725",
+      "loadEnabled": false
+    },
+    "Step1_NonConsumptiveUseWinter_NonRevenue": {
+      "queryId": "7287c699-e91a-47d3-8fd1-ee20176e2332",
+      "queryName": "Step1_NonConsumptiveUseWinter_NonRevenue",
+      "queryGroupId": "87ae6512-80c2-4f2b-af19-2ec84b0f8725",
+      "loadEnabled": false
+    },
+    "Step2_NonConsumptiveUseModified": {
+      "queryId": "494c42eb-c412-4e4c-b49c-f7a478c318f0",
+      "queryName": "Step2_NonConsumptiveUseModified",
+      "queryGroupId": "87ae6512-80c2-4f2b-af19-2ec84b0f8725",
+      "loadEnabled": false
+    },
+    "Step2_NonConsumptiveUseModified_NonRevenue": {
+      "queryId": "9f5698e1-77a8-4cd3-b1f2-0e52284bdbc9",
+      "queryName": "Step2_NonConsumptiveUseModified_NonRevenue",
+      "queryGroupId": "87ae6512-80c2-4f2b-af19-2ec84b0f8725",
+      "loadEnabled": false
+    },
+    "Step3_WastewaterCalibration": {
+      "queryId": "c02a8c01-52c8-479b-a227-dc1193587b25",
+      "queryName": "Step3_WastewaterCalibration",
+      "queryGroupId": "87ae6512-80c2-4f2b-af19-2ec84b0f8725",
+      "loadEnabled": false
+    },
+    "Step4_ConsumptiveUse": {
+      "queryId": "adfe7d28-d084-45c7-a6ae-02ec81a3a5da",
+      "queryName": "Step4_ConsumptiveUse",
+      "queryGroupId": "87ae6512-80c2-4f2b-af19-2ec84b0f8725",
+      "loadEnabled": false
+    },
+    "ThreeYearsOfDemandData": {
+      "queryId": "442d97ab-db10-4ace-93b5-3d8b05b49474",
+      "queryName": "ThreeYearsOfDemandData",
+      "queryGroupId": "87ae6512-80c2-4f2b-af19-2ec84b0f8725",
+      "loadEnabled": false
+    },
+    "Totalizer_Dim": {
+      "queryId": "fd519df1-9903-4a6c-b0a7-d5db6614944e",
+      "queryName": "Totalizer_Dim",
+      "queryGroupId": "1a6bdff2-87aa-4d5e-8b41-b81e364b26f7",
+      "loadEnabled": false
+    },
+    "Totalizer_Timeseries": {
+      "queryId": "bff594b4-f880-44fb-a56b-6ea6d9e7420c",
+      "queryName": "Totalizer_Timeseries",
+      "queryGroupId": "87ae6512-80c2-4f2b-af19-2ec84b0f8725",
+      "loadEnabled": false
+    },
+    "Totalizer_Timeseries_DataInputToGoldSim": {
+      "queryId": "ca21208c-14d2-48d6-827c-92fa26e33794",
+      "queryName": "Totalizer_Timeseries_DataInputToGoldSim",
+      "queryGroupId": "6c468932-af16-4f42-af78-7df16b7649f7",
+      "loadEnabled": false
+    },
+    "Totalizer_Timeseries_Wastewater": {
+      "queryId": "02052fef-6c8a-4589-ba0d-a890692fd431",
+      "queryName": "Totalizer_Timeseries_Wastewater",
+      "queryGroupId": "87ae6512-80c2-4f2b-af19-2ec84b0f8725",
+      "loadEnabled": false
+    },
+    "Totalizer_Total_ASR_to_Storage": {
+      "queryId": "995a4fa1-8ef1-4657-a1f3-1265dc12b4f8",
+      "queryName": "Totalizer_Total_ASR_to_Storage",
+      "queryGroupId": "1a6bdff2-87aa-4d5e-8b41-b81e364b26f7",
+      "loadEnabled": false
+    },
+    "Totalizer_Total_DWP": {
+      "queryId": "a90091a9-39d9-4104-ae72-38ea19fb311e",
+      "queryName": "Totalizer_Total_DWP",
+      "queryGroupId": "1a6bdff2-87aa-4d5e-8b41-b81e364b26f7",
+      "loadEnabled": false
+    },
+    "Totalizer_Total_GW": {
+      "queryId": "d2349fff-d18f-4ce3-9f60-a416cc9b56e3",
+      "queryName": "Totalizer_Total_GW",
+      "queryGroupId": "1a6bdff2-87aa-4d5e-8b41-b81e364b26f7",
+      "loadEnabled": false
+    },
+    "Totalizer_Total_SP4819": {
+      "queryId": "4b2b641c-6b88-402a-8ca0-6b6528863bd9",
+      "queryName": "Totalizer_Total_SP4819",
+      "queryGroupId": "1a6bdff2-87aa-4d5e-8b41-b81e364b26f7",
+      "loadEnabled": false
+    },
+    "TrueAveragesWinterSeasonUsage": {
+      "queryId": "e6d76bf3-d7e3-47d2-acb4-d71b930fc8d8",
+      "queryName": "TrueAveragesWinterSeasonUsage",
+      "queryGroupId": "87ae6512-80c2-4f2b-af19-2ec84b0f8725",
+      "loadEnabled": false
+    },
+    "WarehouseID": {
+      "queryId": "f75117cc-26ad-4489-9f84-1587ecbd1f66",
+      "queryName": "WarehouseID",
+      "queryGroupId": "70b1904d-62f0-4f28-8f5b-2ab4468922ab",
+      "loadEnabled": false
+    },
+    "WastewaterCalibration": {
+      "queryId": "2f294a87-f5ad-43d1-aa87-455907568883",
+      "queryName": "WastewaterCalibration",
+      "queryGroupId": "87ae6512-80c2-4f2b-af19-2ec84b0f8725",
+      "loadEnabled": false
+    },
+    "WastewaterFactor": {
+      "queryId": "34706c4c-093d-4751-bb11-0f8a5eb03279",
+      "queryName": "WastewaterFactor",
+      "queryGroupId": "87ae6512-80c2-4f2b-af19-2ec84b0f8725",
+      "loadEnabled": false
+    },
+    "WorkspaceID": {
+      "queryId": "319a580b-6364-448d-92aa-5123d373c265",
+      "queryName": "WorkspaceID",
+      "queryGroupId": "70b1904d-62f0-4f28-8f5b-2ab4468922ab",
+      "loadEnabled": false
+    },
+    "fxRunningTotal": {
+      "queryId": "a3b73658-98fc-44aa-a9c9-b33d4c666df1",
+      "queryName": "fxRunningTotal",
+      "queryGroupId": "2c372fea-c352-4e6c-9ad1-b2a3101cc5b8",
+      "loadEnabled": false
+    },
+    "fxUpsert": {
+      "queryId": "68b92390-3fc5-4e11-88f6-f10846047de5",
+      "queryName": "fxUpsert",
+      "queryGroupId": "2c372fea-c352-4e6c-9ad1-b2a3101cc5b8",
+      "loadEnabled": false
+    }
+  },
+  "connections": [
+    {
+      "path": "FabricSql",
+      "kind": "FabricSql",
+      "connectionId": "{\"ClusterId\":\"52d8ac0d-de28-4043-98c3-d612739260ae\",\"DatasourceId\":\"90a3f635-8ac2-4d12-a10b-1f5c32ace483\"}"
+    }
+  ],
+  "allowNativeQueries": false
+}

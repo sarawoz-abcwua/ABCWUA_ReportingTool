@@ -1,0 +1,126 @@
+{
+  "formatVersion": "202502",
+  "computeEngineSettings": {
+    "allowModernEvaluationEngine": true
+  },
+  "name": "ABCWUA_WR_RT_Ingest_AOP_FinalAccountingModel",
+  "queryGroups": [
+    {
+      "id": "110352e0-16cf-4888-8ea7-2ff7c9450a55",
+      "name": "Parameters",
+      "description": "",
+      "order": 1
+    },
+    {
+      "id": "76ebef3b-4a57-45d1-b250-282f0e3bde8f",
+      "name": "Functions",
+      "description": "",
+      "order": 1
+    }
+  ],
+  "documentLocale": "en-US",
+  "queriesMetadata": {
+    "AOP_FinalAccountingModel": {
+      "queryId": "695fc37d-5d5a-4827-a496-b3194e8b9444",
+      "queryName": "AOP_FinalAccountingModel",
+      "loadEnabled": false
+    },
+    "AOP_FinalAccountingModel_History": {
+      "queryId": "f19ff0d8-f0a9-422b-92af-5c9b1522bdcb",
+      "queryName": "AOP_FinalAccountingModel_History",
+      "loadEnabled": false
+    },
+    "AOP_FinalAccountingModel_Merge": {
+      "queryId": "c29e271e-902e-47ed-ae8d-490a3c3f4d4d",
+      "queryName": "AOP_FinalAccountingModel_Merge",
+      "loadEnabled": false
+    },
+    "AOP_FinalAccountingModel_Merge_DataDestination": {
+      "queryId": "0283b2e3-366c-498e-845b-f118ff238492",
+      "queryName": "AOP_FinalAccountingModel_Merge_DataDestination",
+      "isHidden": true,
+      "loadEnabled": false
+    },
+    "Filename": {
+      "queryId": "7045119e-1970-4472-8a8b-708cf667f3bf",
+      "queryName": "Filename",
+      "loadEnabled": false
+    },
+    "FolderPath": {
+      "queryId": "6ed6c844-1ca1-4ce4-b84a-08ad41bd38a6",
+      "queryName": "FolderPath",
+      "queryGroupId": "110352e0-16cf-4888-8ea7-2ff7c9450a55",
+      "loadEnabled": false
+    },
+    "Import": {
+      "queryId": "0a330207-8936-4b22-86b0-ae872202167e",
+      "queryName": "Import",
+      "loadEnabled": false
+    },
+    "LogDate": {
+      "queryId": "89f24069-567b-4c26-873e-8b994fd137ec",
+      "queryName": "LogDate",
+      "loadEnabled": false
+    },
+    "Root": {
+      "queryId": "b52dae4e-81bc-46d9-a13d-b3c4990b63ce",
+      "queryName": "Root",
+      "queryGroupId": "110352e0-16cf-4888-8ea7-2ff7c9450a55",
+      "loadEnabled": false
+    },
+    "SQLDatabaseID": {
+      "queryId": "f502882e-8ee7-491f-8fa8-b12a997ccd0c",
+      "queryName": "SQLDatabaseID",
+      "queryGroupId": "110352e0-16cf-4888-8ea7-2ff7c9450a55",
+      "loadEnabled": false
+    },
+    "Settings": {
+      "queryId": "676c4386-d2d7-47ad-85e2-8d07ef50ce71",
+      "queryName": "Settings",
+      "loadEnabled": false
+    },
+    "SheetName": {
+      "queryId": "8723b932-a82c-4e9f-a591-fad264ea46e9",
+      "queryName": "SheetName",
+      "queryGroupId": "110352e0-16cf-4888-8ea7-2ff7c9450a55",
+      "loadEnabled": false
+    },
+    "Site": {
+      "queryId": "510a28f4-227c-4d73-bce5-503a6c8e752b",
+      "queryName": "Site",
+      "queryGroupId": "110352e0-16cf-4888-8ea7-2ff7c9450a55",
+      "loadEnabled": false
+    },
+    "WarehouseID": {
+      "queryId": "483c851a-33af-46ee-ae75-09a41b8b8615",
+      "queryName": "WarehouseID",
+      "queryGroupId": "110352e0-16cf-4888-8ea7-2ff7c9450a55",
+      "loadEnabled": false
+    },
+    "WorkspaceID": {
+      "queryId": "00970e60-732f-479c-932a-33958a25c59f",
+      "queryName": "WorkspaceID",
+      "queryGroupId": "110352e0-16cf-4888-8ea7-2ff7c9450a55",
+      "loadEnabled": false
+    },
+    "fxUpsert": {
+      "queryId": "3cb8e12f-2bf9-4b00-b219-ee39d1885837",
+      "queryName": "fxUpsert",
+      "queryGroupId": "76ebef3b-4a57-45d1-b250-282f0e3bde8f",
+      "loadEnabled": false
+    }
+  },
+  "connections": [
+    {
+      "path": "FabricSql",
+      "kind": "FabricSql",
+      "connectionId": "{\"ClusterId\":\"52d8ac0d-de28-4043-98c3-d612739260ae\",\"DatasourceId\":\"90a3f635-8ac2-4d12-a10b-1f5c32ace483\"}"
+    },
+    {
+      "path": "https://abcwua.sharepoint.com/",
+      "kind": "SharePoint",
+      "connectionId": "{\"ClusterId\":\"52d8ac0d-de28-4043-98c3-d612739260ae\",\"DatasourceId\":\"a1511b71-2c81-4b23-93cc-957bddca2cca\"}"
+    }
+  ],
+  "allowNativeQueries": false
+}

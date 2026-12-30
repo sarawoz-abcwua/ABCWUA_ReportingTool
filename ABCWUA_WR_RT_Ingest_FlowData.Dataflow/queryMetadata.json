@@ -1,0 +1,130 @@
+{
+  "formatVersion": "202502",
+  "computeEngineSettings": {
+    "allowModernEvaluationEngine": true
+  },
+  "name": "ABCWUA_WR_RT_Ingest_FlowData",
+  "queryGroups": [
+    {
+      "id": "00b58810-a23a-4c47-b6d1-2b631a3a166b",
+      "name": "Parameters",
+      "description": ""
+    },
+    {
+      "id": "4aff5ae2-342c-46da-b6d9-ee5e8d632878",
+      "name": "_Functions",
+      "description": "",
+      "order": 1
+    }
+  ],
+  "documentLocale": "en-US",
+  "queriesMetadata": {
+    "EndDate": {
+      "queryId": "018fe04b-7b8f-4dd6-9fe0-123777748aca",
+      "queryName": "EndDate",
+      "queryGroupId": "00b58810-a23a-4c47-b6d1-2b631a3a166b",
+      "loadEnabled": false
+    },
+    "Get_USGS_Data": {
+      "queryId": "fb0b7db5-7262-42d7-aaa6-e604792c62b2",
+      "queryName": "Get_USGS_Data"
+    },
+    "LogDate": {
+      "queryId": "81b38b3c-f1a5-40d9-9f8c-c0a6d70a77ae",
+      "queryName": "LogDate"
+    },
+    "SQLDatabaseID": {
+      "queryId": "64495758-9273-45ad-872d-f173c089215c",
+      "queryName": "SQLDatabaseID",
+      "queryGroupId": "00b58810-a23a-4c47-b6d1-2b631a3a166b",
+      "loadEnabled": false
+    },
+    "Settings": {
+      "queryId": "e0761499-73ea-4be0-b0aa-4c8b5a517fa3",
+      "queryName": "Settings"
+    },
+    "Site1": {
+      "queryId": "4e0b2856-7e67-4db9-a8d0-5c1b32e4df39",
+      "queryName": "Site1",
+      "queryGroupId": "00b58810-a23a-4c47-b6d1-2b631a3a166b",
+      "loadEnabled": false
+    },
+    "Site2": {
+      "queryId": "a25d2dec-5155-45a7-a4ac-b8ca2038f057",
+      "queryName": "Site2",
+      "queryGroupId": "00b58810-a23a-4c47-b6d1-2b631a3a166b",
+      "loadEnabled": false
+    },
+    "Site3": {
+      "queryId": "cc6816f8-838f-4b7b-ba34-24d4ba5d0374",
+      "queryName": "Site3",
+      "queryGroupId": "00b58810-a23a-4c47-b6d1-2b631a3a166b",
+      "loadEnabled": false
+    },
+    "Sites": {
+      "queryId": "ded86f62-3e05-4b07-b40f-a158718bff61",
+      "queryName": "Sites",
+      "queryGroupId": "00b58810-a23a-4c47-b6d1-2b631a3a166b",
+      "loadEnabled": false
+    },
+    "StartDate": {
+      "queryId": "1a83d74d-af94-4cd9-b742-c1cca76d4542",
+      "queryName": "StartDate",
+      "queryGroupId": "00b58810-a23a-4c47-b6d1-2b631a3a166b",
+      "loadEnabled": false
+    },
+    "USGS_Merge": {
+      "queryId": "605bc3a9-79da-45e4-a307-82442ab6ad40",
+      "queryName": "USGS_Merge",
+      "loadEnabled": false
+    },
+    "USGS_Merge_DataDestination": {
+      "queryId": "c99de518-cc38-4ccf-a8c7-dd45237b60ff",
+      "queryName": "USGS_Merge_DataDestination",
+      "isHidden": true,
+      "loadEnabled": false
+    },
+    "USGS_Streamflow_Data_Historical": {
+      "queryId": "3c91e844-e926-4661-86a0-920d391c4aa3",
+      "queryName": "USGS_Streamflow_Data_Historical"
+    },
+    "WorkspaceID": {
+      "queryId": "db13866f-2a93-4be9-9883-ba7bb570f1a7",
+      "queryName": "WorkspaceID",
+      "queryGroupId": "00b58810-a23a-4c47-b6d1-2b631a3a166b",
+      "loadEnabled": false
+    },
+    "fxRunningTotal": {
+      "queryId": "3aacca85-4d90-4519-9aaa-f4605f5f7e31",
+      "queryName": "fxRunningTotal",
+      "queryGroupId": "4aff5ae2-342c-46da-b6d9-ee5e8d632878",
+      "loadEnabled": false
+    },
+    "fxRunningTotal Documentation": {
+      "queryId": "18973b4c-aeb3-4047-9c24-cd8adb23208a",
+      "queryName": "fxRunningTotal Documentation",
+      "queryGroupId": "4aff5ae2-342c-46da-b6d9-ee5e8d632878",
+      "loadEnabled": false
+    },
+    "fxUpsert": {
+      "queryId": "7193ef03-6817-47ca-bd64-5c641c0fbf0d",
+      "queryName": "fxUpsert",
+      "queryGroupId": "4aff5ae2-342c-46da-b6d9-ee5e8d632878",
+      "loadEnabled": false
+    }
+  },
+  "connections": [
+    {
+      "path": "FabricSql",
+      "kind": "FabricSql",
+      "connectionId": "{\"ClusterId\":\"52d8ac0d-de28-4043-98c3-d612739260ae\",\"DatasourceId\":\"90a3f635-8ac2-4d12-a10b-1f5c32ace483\"}"
+    },
+    {
+      "path": "https://waterservices.usgs.gov/nwis/dv",
+      "kind": "Web",
+      "connectionId": "{\"ClusterId\":\"52d8ac0d-de28-4043-98c3-d612739260ae\",\"DatasourceId\":\"d654ce10-52ec-451d-85bd-97f8ca85d1ad\"}"
+    }
+  ],
+  "fastCombine": true,
+  "allowNativeQueries": false
+}

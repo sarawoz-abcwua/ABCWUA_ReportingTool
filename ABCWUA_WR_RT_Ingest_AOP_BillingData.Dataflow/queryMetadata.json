@@ -1,0 +1,157 @@
+{
+  "formatVersion": "202502",
+  "computeEngineSettings": {
+    "allowModernEvaluationEngine": true
+  },
+  "name": "ABCWUA_WR_RT_Ingest_AOP_BillingData",
+  "queryGroups": [
+    {
+      "id": "a80ad618-0e55-48a1-9d2f-18f536b14778",
+      "name": "Parameters",
+      "description": "",
+      "order": 1
+    },
+    {
+      "id": "4b0323f1-cdc6-4074-a94a-575d93225025",
+      "name": "Functions",
+      "description": "",
+      "order": 1
+    }
+  ],
+  "documentLocale": "en-US",
+  "queriesMetadata": {
+    "AOP_Accounts": {
+      "queryId": "a1031de2-3abc-4dad-81d1-ba55eeb53cbe",
+      "queryName": "AOP_Accounts",
+      "loadEnabled": false
+    },
+    "AOP_Accounts_History": {
+      "queryId": "8c088a86-544e-4132-aac6-1cbdd40b31d2",
+      "queryName": "AOP_Accounts_History",
+      "loadEnabled": false
+    },
+    "AOP_Accounts_Merge": {
+      "queryId": "4fbe01cc-f2dc-44cc-b27c-4c1bedb9141e",
+      "queryName": "AOP_Accounts_Merge",
+      "loadEnabled": false
+    },
+    "AOP_Accounts_Merge_DataDestination": {
+      "queryId": "067b0518-6176-437b-877e-2958de2f4559",
+      "queryName": "AOP_Accounts_Merge_DataDestination",
+      "isHidden": true,
+      "loadEnabled": false
+    },
+    "AOP_Demand_Data": {
+      "queryId": "948ef793-a196-4b2b-a619-289ea1473953",
+      "queryName": "AOP_Demand_Data",
+      "loadEnabled": false
+    },
+    "AOP_Demand_Data_History": {
+      "queryId": "530d3b96-0b2b-4b8f-878b-61ea92080b3c",
+      "queryName": "AOP_Demand_Data_History",
+      "loadEnabled": false
+    },
+    "AOP_Demand_Data_Merge": {
+      "queryId": "e43f0f12-aab5-4458-b936-65506130fa97",
+      "queryName": "AOP_Demand_Data_Merge",
+      "loadEnabled": false
+    },
+    "AOP_Demand_Data_Merge_DataDestination": {
+      "queryId": "c93a63c0-15eb-4779-bfe7-a770b0e40123",
+      "queryName": "AOP_Demand_Data_Merge_DataDestination",
+      "isHidden": true,
+      "loadEnabled": false
+    },
+    "AOP_Demand_Dim": {
+      "queryId": "ddf3ac0e-b6e1-453c-b3a9-0ff1ace3ad3c",
+      "queryName": "AOP_Demand_Dim",
+      "loadEnabled": false
+    },
+    "BillingData_Demands": {
+      "queryId": "ea4b4241-9dac-4364-80b9-709c52636c2a",
+      "queryName": "BillingData_Demands",
+      "loadEnabled": false
+    },
+    "BillingData_File": {
+      "queryId": "4477610d-a117-469d-a958-a1f9d1b98a56",
+      "queryName": "BillingData_File",
+      "loadEnabled": false
+    },
+    "BillingData_Filename": {
+      "queryId": "3bf036a3-17a3-4352-b307-a40e44a17fb9",
+      "queryName": "BillingData_Filename",
+      "loadEnabled": false
+    },
+    "FolderPath": {
+      "queryId": "450c70c7-b8ac-4485-9763-eb8b422f0825",
+      "queryName": "FolderPath",
+      "queryGroupId": "a80ad618-0e55-48a1-9d2f-18f536b14778",
+      "loadEnabled": false
+    },
+    "LogDate": {
+      "queryId": "b20a9772-897c-49ff-96fc-0de45b3ea188",
+      "queryName": "LogDate",
+      "loadEnabled": false
+    },
+    "Root": {
+      "queryId": "f346ac82-4074-40e6-9408-d186f53a4ce0",
+      "queryName": "Root",
+      "queryGroupId": "a80ad618-0e55-48a1-9d2f-18f536b14778",
+      "loadEnabled": false
+    },
+    "SQLDatabaseID": {
+      "queryId": "4b05e3f2-d5b8-4507-9f23-bc95ae835c74",
+      "queryName": "SQLDatabaseID",
+      "queryGroupId": "a80ad618-0e55-48a1-9d2f-18f536b14778",
+      "loadEnabled": false
+    },
+    "Settings": {
+      "queryId": "f14b74eb-0eef-466d-a28c-cc19be1a890d",
+      "queryName": "Settings",
+      "loadEnabled": false
+    },
+    "Site": {
+      "queryId": "57fdf4a8-7e69-4844-93a9-3baa07b7ba6e",
+      "queryName": "Site",
+      "queryGroupId": "a80ad618-0e55-48a1-9d2f-18f536b14778",
+      "loadEnabled": false
+    },
+    "UploadedBy": {
+      "queryId": "e328b9bb-bb74-4bd6-9c67-449e1a478d7f",
+      "queryName": "UploadedBy",
+      "loadEnabled": false
+    },
+    "WarehouseID": {
+      "queryId": "a00e2a61-dfb2-4ac0-9df5-87db876a12b9",
+      "queryName": "WarehouseID",
+      "queryGroupId": "a80ad618-0e55-48a1-9d2f-18f536b14778",
+      "loadEnabled": false
+    },
+    "WorkspaceID": {
+      "queryId": "177530af-68ce-49df-b5e1-447dde9e0e2f",
+      "queryName": "WorkspaceID",
+      "queryGroupId": "a80ad618-0e55-48a1-9d2f-18f536b14778",
+      "loadEnabled": false
+    },
+    "fxUpsert": {
+      "queryId": "c6959578-ab38-4438-9625-3ca636767b5f",
+      "queryName": "fxUpsert",
+      "queryGroupId": "4b0323f1-cdc6-4074-a94a-575d93225025",
+      "loadEnabled": false
+    }
+  },
+  "connections": [
+    {
+      "path": "FabricSql",
+      "kind": "FabricSql",
+      "connectionId": "{\"ClusterId\":\"52d8ac0d-de28-4043-98c3-d612739260ae\",\"DatasourceId\":\"90a3f635-8ac2-4d12-a10b-1f5c32ace483\"}"
+    },
+    {
+      "path": "https://abcwua.sharepoint.com/",
+      "kind": "SharePoint",
+      "connectionId": "{\"ClusterId\":\"52d8ac0d-de28-4043-98c3-d612739260ae\",\"DatasourceId\":\"a1511b71-2c81-4b23-93cc-957bddca2cca\"}"
+    }
+  ],
+  "fastCombine": true,
+  "allowNativeQueries": false
+}

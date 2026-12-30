@@ -2,62 +2,68 @@
   "properties": {
     "activities": [
       {
-        "name": "Query RunDates Table",
         "type": "Script",
-        "dependsOn": [],
+        "typeProperties": {
+          "scripts": [
+            {
+              "text": {
+                "value": "SELECT TemplateIngestDate FROM [ABCWUA_WR_RT].[MAS_NotificationDates] \nWHERE TemplateIngestDate = '@{formatDateTime(utcNow(), 'yyyy-MM-dd')}'",
+                "type": "Expression"
+              },
+              "type": "Query"
+            }
+          ],
+          "scriptBlockExecutionTimeout": "02:00:00"
+        },
+        "connectionSettings": {
+          "name": "ABCWUA_WR_ReportingTool_SQL",
+          "properties": {
+            "type": "FabricSqlDatabase",
+            "typeProperties": {
+              "artifactId": "b6017e39-763a-a0c3-4269-227a1a7bf265",
+              "workspaceId": "00000000-0000-0000-0000-000000000000"
+            },
+            "externalReferences": {
+              "connection": "90a3f635-8ac2-4d12-a10b-1f5c32ace483"
+            },
+            "annotations": []
+          }
+        },
         "policy": {
           "timeout": "0.12:00:00",
           "retry": 0,
           "retryIntervalInSeconds": 30,
-          "secureOutput": false,
-          "secureInput": false
+          "secureInput": false,
+          "secureOutput": false
         },
-        "linkedService": {
-          "name": "ABCWUA_WR_ReportingTool",
-          "properties": {
-            "annotations": [],
-            "type": "DataWarehouse",
-            "typeProperties": {
-              "endpoint": "dgqbp3skm2jurgx2xfwmfzicve-lffm7pkvbi2uzhmlsxwdnnnxaa.datawarehouse.fabric.microsoft.com",
-              "artifactId": "62a58100-dff5-450e-8570-4a20f2a6af02",
-              "workspaceId": "bdcf4a59-0a55-4c35-9d8b-95ec36b5b700"
-            }
-          }
-        },
-        "typeProperties": {
-          "scripts": [
-            {
-              "type": "Query",
-              "text": {
-                "value": "SELECT TemplateIngestDate FROM [ABCWUA_WR_RT].[MAS_NotificationDates] \nWHERE TemplateIngestDate = '@{formatDateTime(utcNow(), 'yyyy-MM-dd')}'",
-                "type": "Expression"
-              }
-            }
-          ],
-          "scriptBlockExecutionTimeout": "02:00:00"
-        }
+        "name": "Query RunDates Table",
+        "dependsOn": []
       },
       {
-        "name": "If Today is a RunDate",
         "type": "IfCondition",
-        "dependsOn": [
-          {
-            "activity": "Query RunDates Table",
-            "dependencyConditions": [
-              "Succeeded"
-            ]
-          }
-        ],
         "typeProperties": {
           "expression": {
             "value": "@not(equals(activity('Query RunDates Table').output?['resultSets']?[0]?['rows']?[0]?['TemplateIngestDate'],null))",
             "type": "Expression"
           },
-          "ifFalseActivities": [],
           "ifTrueActivities": [
             {
-              "name": "MAS and NWSA",
               "type": "RefreshDataflow",
+              "typeProperties": {
+                "dataflowId": "728b8bb7-3554-a9b2-426c-5bcf5cd77298",
+                "workspaceId": "00000000-0000-0000-0000-000000000000",
+                "notifyOption": "NoNotification",
+                "dataflowType": "DataflowFabric",
+                "executeMashupQueriesOnly": true
+              },
+              "policy": {
+                "timeout": "0.12:00:00",
+                "retry": 0,
+                "retryIntervalInSeconds": 30,
+                "secureInput": false,
+                "secureOutput": false
+              },
+              "name": "MAS and NWSA",
               "dependsOn": [
                 {
                   "activity": "Totalizers",
@@ -65,24 +71,25 @@
                     "Completed"
                   ]
                 }
-              ],
+              ]
+            },
+            {
+              "type": "RefreshDataflow",
+              "typeProperties": {
+                "dataflowId": "0591b4c1-1b03-8991-40e3-95fbe16e4383",
+                "workspaceId": "00000000-0000-0000-0000-000000000000",
+                "notifyOption": "NoNotification",
+                "dataflowType": "DataflowFabric",
+                "executeMashupQueriesOnly": true
+              },
               "policy": {
                 "timeout": "0.12:00:00",
                 "retry": 0,
                 "retryIntervalInSeconds": 30,
-                "secureOutput": false,
-                "secureInput": false
+                "secureInput": false,
+                "secureOutput": false
               },
-              "typeProperties": {
-                "dataflowId": "47b7609c-7a14-445e-ba78-8fb021ffcd26",
-                "workspaceId": "bdcf4a59-0a55-4c35-9d8b-95ec36b5b700",
-                "notifyOption": "NoNotification",
-                "dataflowType": "Dataflow-Gen2"
-              }
-            },
-            {
               "name": "Totalizers",
-              "type": "RefreshDataflow",
               "dependsOn": [
                 {
                   "activity": "Update Settings and Status",
@@ -90,63 +97,77 @@
                     "Succeeded"
                   ]
                 }
-              ],
-              "policy": {
-                "timeout": "0.12:00:00",
-                "retry": 0,
-                "retryIntervalInSeconds": 30,
-                "secureOutput": false,
-                "secureInput": false
-              },
-              "typeProperties": {
-                "dataflowId": "b6ee7aa7-8368-443e-85bf-968a9727bcec",
-                "workspaceId": "bdcf4a59-0a55-4c35-9d8b-95ec36b5b700",
-                "notifyOption": "NoNotification",
-                "dataflowType": "Dataflow-Gen2"
-              }
+              ]
             },
             {
-              "name": "Update Settings and Status",
               "type": "Script",
-              "dependsOn": [],
-              "policy": {
-                "timeout": "0.12:00:00",
-                "retry": 0,
-                "retryIntervalInSeconds": 30,
-                "secureOutput": false,
-                "secureInput": false
-              },
-              "linkedService": {
-                "name": "ABCWUA_WR_ReportingTool",
-                "properties": {
-                  "annotations": [],
-                  "type": "DataWarehouse",
-                  "typeProperties": {
-                    "endpoint": "dgqbp3skm2jurgx2xfwmfzicve-lffm7pkvbi2uzhmlsxwdnnnxaa.datawarehouse.fabric.microsoft.com",
-                    "artifactId": "62a58100-dff5-450e-8570-4a20f2a6af02",
-                    "workspaceId": "bdcf4a59-0a55-4c35-9d8b-95ec36b5b700"
-                  }
-                }
-              },
               "typeProperties": {
                 "scripts": [
                   {
-                    "type": "NonQuery",
                     "text": {
                       "value": "DECLARE @SelectedLogDate DATE =\nDATEADD(DAY,15,EOMONTH(GETDATE(),-2)) --Previous month\n--DATEADD(DAY,15,EOMONTH(GETDATE(),-1)) --Current month\nEXEC ABCWUA_WR_RT.UpdateDataSourceStatus @SelectedLogDate",
                       "type": "Expression"
-                    }
+                    },
+                    "type": "NonQuery"
                   }
                 ],
                 "scriptBlockExecutionTimeout": "02:00:00"
-              }
+              },
+              "connectionSettings": {
+                "name": "ABCWUA_WR_ReportingTool_SQL",
+                "properties": {
+                  "type": "FabricSqlDatabase",
+                  "typeProperties": {
+                    "artifactId": "b6017e39-763a-a0c3-4269-227a1a7bf265",
+                    "workspaceId": "00000000-0000-0000-0000-000000000000"
+                  },
+                  "externalReferences": {
+                    "connection": "90a3f635-8ac2-4d12-a10b-1f5c32ace483"
+                  },
+                  "annotations": []
+                }
+              },
+              "policy": {
+                "timeout": "0.12:00:00",
+                "retry": 0,
+                "retryIntervalInSeconds": 30,
+                "secureInput": false,
+                "secureOutput": false
+              },
+              "name": "Update Settings and Status",
+              "dependsOn": []
             }
-          ]
-        }
+          ],
+          "ifFalseActivities": []
+        },
+        "name": "If Today is a RunDate",
+        "dependsOn": [
+          {
+            "activity": "Query RunDates Table",
+            "dependencyConditions": [
+              "Succeeded"
+            ]
+          }
+        ]
       },
       {
-        "name": "Failure Notification",
         "type": "Office365Email",
+        "typeProperties": {
+          "body": "<p>A Water Resources Reporting Tool scheduled data ingestion pipeline has failed. Please contact the administrator for help.</p>",
+          "to": "swozniak@hazenandsawyer.com",
+          "subject": "Reporting Tool Scheduled Ingestion - Failure"
+        },
+        "externalReferences": {
+          "connection": "be81e3db-320d-42fd-a271-f68f56c187ce"
+        },
+        "policy": {
+          "timeout": "0.12:00:00",
+          "retry": 0,
+          "retryIntervalInSeconds": 30,
+          "secureInput": false,
+          "secureOutput": false
+        },
+        "name": "Failure Notification",
         "dependsOn": [
           {
             "activity": "If Today is a RunDate",
@@ -154,36 +175,12 @@
               "Failed"
             ]
           }
-        ],
-        "policy": {
-          "timeout": "0.12:00:00",
-          "retry": 0,
-          "retryIntervalInSeconds": 30,
-          "secureOutput": false,
-          "secureInput": false
-        },
-        "typeProperties": {
-          "to": "ngiffin@hazenandsawyer.com",
-          "subject": "Reporting Tool Scheduled Ingestion - Failure",
-          "body": "<p>A Water Resources Reporting Tool scheduled data ingestion pipeline has failed. Please contact the administrator for help.</p>"
-        },
-        "externalReferences": {
-          "connection": "32408020-84bc-42a4-a6ab-8d90cf55e648"
-        }
+        ]
       }
     ],
     "variables": {
       "DF_Run_Var": {
         "type": "Boolean"
-      }
-    },
-    "logicAppsConnectionPayload": {
-      "id": "/subscriptions/e77df3a3-a3c5-4cf3-8ce4-4c8d54d7fad3/resourceGroups/connections-bdcf4a59-0a55-4c35-9d8b-95ec36b5b700/providers/Microsoft.Web/connections/1_2fb11114-bdb8-4e40-8476-ca92f7d5ffa1_c4f88eae-07c9-4ed8-aa62-683ef36addaf",
-      "properties": {
-        "api": {
-          "name": "office365",
-          "id": "/subscriptions/e77df3a3-a3c5-4cf3-8ce4-4c8d54d7fad3/providers/Microsoft.Web/locations/westus/managedApis/office365"
-        }
       }
     }
   }

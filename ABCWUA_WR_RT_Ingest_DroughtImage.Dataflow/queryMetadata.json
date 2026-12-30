@@ -1,0 +1,49 @@
+{
+  "formatVersion": "202502",
+  "computeEngineSettings": {
+    "allowModernEvaluationEngine": true
+  },
+  "name": "ABCWUA_WR_RT_Ingest_DroughtImage",
+  "queryGroups": [],
+  "documentLocale": "en-US",
+  "queriesMetadata": {
+    "DroughtMonitorImageQuery": {
+      "queryId": "0124a8c7-aa55-406f-81c5-18a013080721",
+      "queryName": "DroughtMonitorImageQuery",
+      "loadEnabled": false
+    },
+    "DroughtMonitorImageQuery_DataDestination": {
+      "queryId": "9b074649-3164-4515-a581-bd4ee3ddf2bd",
+      "queryName": "DroughtMonitorImageQuery_DataDestination",
+      "isHidden": true,
+      "loadEnabled": false
+    },
+    "GetLatestDroughtImage": {
+      "queryId": "2a9cc925-b82c-4fb2-bbca-fe5f0d4677e9",
+      "queryName": "GetLatestDroughtImage"
+    },
+    "SQLDatabaseID": {
+      "queryId": "03c5a46b-162a-4bb6-a8dc-2bd0a71fb66f",
+      "queryName": "SQLDatabaseID",
+      "loadEnabled": false
+    },
+    "WorkspaceID": {
+      "queryId": "41a01b23-4e39-44af-ae13-ebe6308ce115",
+      "queryName": "WorkspaceID",
+      "loadEnabled": false
+    }
+  },
+  "connections": [
+    {
+      "path": "https://droughtmonitor.unl.edu/data/png/current/current_nm_trd.png",
+      "kind": "Web",
+      "connectionId": "{\"ClusterId\":\"52d8ac0d-de28-4043-98c3-d612739260ae\",\"DatasourceId\":\"916620d2-0c83-4666-8395-277fb40bb30a\"}"
+    },
+    {
+      "path": "FabricSql",
+      "kind": "FabricSql",
+      "connectionId": "{\"ClusterId\":\"52d8ac0d-de28-4043-98c3-d612739260ae\",\"DatasourceId\":\"90a3f635-8ac2-4d12-a10b-1f5c32ace483\"}"
+    }
+  ],
+  "allowNativeQueries": false
+}

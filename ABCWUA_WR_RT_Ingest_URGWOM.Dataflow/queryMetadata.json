@@ -1,0 +1,181 @@
+{
+  "formatVersion": "202502",
+  "computeEngineSettings": {
+    "allowModernEvaluationEngine": true
+  },
+  "name": "ABCWUA_WR_RT_Ingest_URGWOM",
+  "queryGroups": [
+    {
+      "id": "c9b94369-dee6-4b5e-b0b3-ee54014dccb2",
+      "name": "Params",
+      "description": "",
+      "order": 1
+    },
+    {
+      "id": "ad318006-5e73-487b-ac8d-5189c19664e7",
+      "name": "_Functions",
+      "description": "",
+      "order": 1
+    },
+    {
+      "id": "943a543d-52da-4e1a-b0b4-49e829552400",
+      "name": "URGWOM_Queries",
+      "description": "",
+      "order": 1
+    }
+  ],
+  "documentLocale": "en-US",
+  "queriesMetadata": {
+    "DataSourceStatusLog": {
+      "queryId": "65df7265-c3be-4f9f-8aaf-c896cd1564c3",
+      "queryName": "DataSourceStatusLog",
+      "queryGroupId": "943a543d-52da-4e1a-b0b4-49e829552400",
+      "loadEnabled": false
+    },
+    "Day": {
+      "queryId": "df0be593-da48-480d-b4a7-092959dd714f",
+      "queryName": "Day",
+      "queryGroupId": "c9b94369-dee6-4b5e-b0b3-ee54014dccb2",
+      "loadEnabled": false
+    },
+    "FolderPath": {
+      "queryId": "0e3eb943-7feb-4601-ac47-422c7732611b",
+      "queryName": "FolderPath",
+      "queryGroupId": "c9b94369-dee6-4b5e-b0b3-ee54014dccb2",
+      "loadEnabled": false
+    },
+    "LogDate": {
+      "queryId": "78e9ddae-7de4-46d7-9af4-9fe3af1d0599",
+      "queryName": "LogDate",
+      "queryGroupId": "943a543d-52da-4e1a-b0b4-49e829552400",
+      "loadEnabled": false
+    },
+    "Month": {
+      "queryId": "451c2c3b-9e5e-4b82-ba69-afb254060312",
+      "queryName": "Month",
+      "queryGroupId": "c9b94369-dee6-4b5e-b0b3-ee54014dccb2",
+      "loadEnabled": false
+    },
+    "Root": {
+      "queryId": "30845855-6cc7-433d-ba41-3e0f1688ed00",
+      "queryName": "Root",
+      "queryGroupId": "c9b94369-dee6-4b5e-b0b3-ee54014dccb2",
+      "loadEnabled": false
+    },
+    "SQLDatabaseID": {
+      "queryId": "969d5bb7-4c2b-4ca0-aa6f-bf763fd6c2c1",
+      "queryName": "SQLDatabaseID",
+      "queryGroupId": "c9b94369-dee6-4b5e-b0b3-ee54014dccb2",
+      "loadEnabled": false
+    },
+    "Settings": {
+      "queryId": "8788a0e3-9bae-4e21-9ef4-6437b0da3d00",
+      "queryName": "Settings",
+      "queryGroupId": "943a543d-52da-4e1a-b0b4-49e829552400",
+      "loadEnabled": false
+    },
+    "SheetName": {
+      "queryId": "c02a4dd4-d5f2-4fc1-9903-225b27ae4f43",
+      "queryName": "SheetName",
+      "queryGroupId": "c9b94369-dee6-4b5e-b0b3-ee54014dccb2",
+      "loadEnabled": false
+    },
+    "Site": {
+      "queryId": "c4647656-00c7-4cae-bb9b-381a3dc7a9c5",
+      "queryName": "Site",
+      "queryGroupId": "c9b94369-dee6-4b5e-b0b3-ee54014dccb2",
+      "loadEnabled": false
+    },
+    "URGWOM_Dim": {
+      "queryId": "8ec2c57b-50af-4ff9-aac6-32187e8eb51a",
+      "queryName": "URGWOM_Dim",
+      "queryGroupId": "943a543d-52da-4e1a-b0b4-49e829552400",
+      "loadEnabled": false
+    },
+    "URGWOM_Filename": {
+      "queryId": "75665cb8-1882-407e-a131-478606749948",
+      "queryName": "URGWOM_Filename",
+      "queryGroupId": "943a543d-52da-4e1a-b0b4-49e829552400",
+      "loadEnabled": false
+    },
+    "URGWOM_Timeseries": {
+      "queryId": "6eebcf83-263c-49d4-8f7d-4776a3256b1e",
+      "queryName": "URGWOM_Timeseries",
+      "queryGroupId": "943a543d-52da-4e1a-b0b4-49e829552400",
+      "loadEnabled": false
+    },
+    "URGWOM_Timeseries_History": {
+      "queryId": "4e76c6d9-6b60-4cc0-98a9-a9828f465ac4",
+      "queryName": "URGWOM_Timeseries_History",
+      "queryGroupId": "943a543d-52da-4e1a-b0b4-49e829552400",
+      "loadEnabled": false
+    },
+    "URGWOM_Timeseries_Import": {
+      "queryId": "da2300a8-67d2-4b3d-812b-c6fb66b3eeec",
+      "queryName": "URGWOM_Timeseries_Import",
+      "queryGroupId": "943a543d-52da-4e1a-b0b4-49e829552400",
+      "loadEnabled": false
+    },
+    "URGWOM_Timeseries_Merge": {
+      "queryId": "85f3b0a2-11f8-4f39-93e4-3e71cc6225c7",
+      "queryName": "URGWOM_Timeseries_Merge",
+      "queryGroupId": "943a543d-52da-4e1a-b0b4-49e829552400",
+      "loadEnabled": false
+    },
+    "URGWOM_Timeseries_Merge_DataDestination": {
+      "queryId": "0a81059c-aee0-47c5-8dfd-7dad980ae42a",
+      "queryName": "URGWOM_Timeseries_Merge_DataDestination",
+      "isHidden": true,
+      "loadEnabled": false
+    },
+    "UploadedBy": {
+      "queryId": "fc679171-9435-441d-89c3-31ff85861f88",
+      "queryName": "UploadedBy",
+      "queryGroupId": "943a543d-52da-4e1a-b0b4-49e829552400",
+      "loadEnabled": false
+    },
+    "WorkspaceID": {
+      "queryId": "f8ef3b08-2dcc-478d-b1ba-31a04164d097",
+      "queryName": "WorkspaceID",
+      "queryGroupId": "c9b94369-dee6-4b5e-b0b3-ee54014dccb2",
+      "loadEnabled": false
+    },
+    "Year": {
+      "queryId": "0da3c9ab-bc86-43e8-9b88-5905092278fa",
+      "queryName": "Year",
+      "queryGroupId": "c9b94369-dee6-4b5e-b0b3-ee54014dccb2",
+      "loadEnabled": false
+    },
+    "fxRunningTotal": {
+      "queryId": "f6155847-3fcf-4d60-969d-4d0e5ed08b45",
+      "queryName": "fxRunningTotal",
+      "queryGroupId": "ad318006-5e73-487b-ac8d-5189c19664e7",
+      "loadEnabled": false
+    },
+    "fxRunningTotal Documentation": {
+      "queryId": "6ba0fb3c-a1f8-4724-966c-bfb31f140d29",
+      "queryName": "fxRunningTotal Documentation",
+      "queryGroupId": "ad318006-5e73-487b-ac8d-5189c19664e7",
+      "loadEnabled": false
+    },
+    "fxUpsert": {
+      "queryId": "f58b228f-90bb-4ee0-8f80-37aa1295b965",
+      "queryName": "fxUpsert",
+      "queryGroupId": "ad318006-5e73-487b-ac8d-5189c19664e7",
+      "loadEnabled": false
+    }
+  },
+  "connections": [
+    {
+      "path": "FabricSql",
+      "kind": "FabricSql",
+      "connectionId": "{\"ClusterId\":\"52d8ac0d-de28-4043-98c3-d612739260ae\",\"DatasourceId\":\"90a3f635-8ac2-4d12-a10b-1f5c32ace483\"}"
+    },
+    {
+      "path": "https://abcwua.sharepoint.com/",
+      "kind": "SharePoint",
+      "connectionId": "{\"ClusterId\":\"52d8ac0d-de28-4043-98c3-d612739260ae\",\"DatasourceId\":\"a1511b71-2c81-4b23-93cc-957bddca2cca\"}"
+    }
+  ],
+  "allowNativeQueries": false
+}

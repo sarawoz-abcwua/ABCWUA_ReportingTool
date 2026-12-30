@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Dataflow",
+    "displayName": "ABCWUA_WR_RT_Ingest_AOP_Calculate"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "29dc99c1-1012-b5fc-4455-907481093f30"
+  }
+}

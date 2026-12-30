@@ -1,0 +1,35 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/variableLibrary/definition/variables/1.0.0/schema.json",
+  "variables": [
+    {
+      "name": "WorkspaceID",
+      "note": "",
+      "type": "String",
+      "value": "bdcf4a59-0a55-4c35-9d8b-95ec36b5b700"
+    },
+    {
+      "name": "WarehouseID",
+      "note": "",
+      "type": "String",
+      "value": "62a58100-dff5-450e-8570-4a20f2a6af02"
+    },
+    {
+      "name": "Site",
+      "note": "",
+      "type": "String",
+      "value": "https://abcwua.sharepoint.com/sites/Fabric-WaterResources/"
+    },
+    {
+      "name": "Root",
+      "note": "",
+      "type": "String",
+      "value": "Shared Documents/Water Resources/Reporting Tool/Data Sources/"
+    },
+    {
+      "name": "SQLDatabaseID",
+      "note": "",
+      "type": "String",
+      "value": "1a7bf265-227a-4269-a0c3-763ab6017e39"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Dataflow",
+    "displayName": "ABCWUA_WR_RT_Ingest_ASRVDS"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "ede4dcbe-87cc-8735-4f42-45aba0875df4"
+  }
+}

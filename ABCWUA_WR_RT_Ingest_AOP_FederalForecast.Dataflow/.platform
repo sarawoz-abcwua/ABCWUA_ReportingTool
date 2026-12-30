@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Dataflow",
+    "displayName": "ABCWUA_WR_RT_Ingest_AOP_FederalForecast"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "d1096792-3af5-929e-4728-90a0016939e5"
+  }
+}

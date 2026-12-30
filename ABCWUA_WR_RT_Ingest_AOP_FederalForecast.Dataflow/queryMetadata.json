@@ -1,0 +1,131 @@
+{
+  "formatVersion": "202502",
+  "computeEngineSettings": {
+    "allowModernEvaluationEngine": true
+  },
+  "name": "ABCWUA_WR_RT_Ingest_AOP_FederalForecast",
+  "queryGroups": [
+    {
+      "id": "22bc0024-b41b-4c1a-b211-a09c57ddb7e0",
+      "name": "Parameters",
+      "description": "",
+      "order": 1
+    },
+    {
+      "id": "91e63585-04af-4bc7-81a3-8fc8d2f07f1c",
+      "name": "Functions",
+      "description": "",
+      "order": 1
+    }
+  ],
+  "documentLocale": "en-US",
+  "queriesMetadata": {
+    "FederalForecast": {
+      "queryId": "b49c055e-8c56-4ea9-ae4c-82f3ee673f38",
+      "queryName": "FederalForecast",
+      "loadEnabled": false
+    },
+    "FederalForecast_50": {
+      "queryId": "bcbb855b-a4ce-4ead-b478-06516d53949d",
+      "queryName": "FederalForecast_50",
+      "loadEnabled": false
+    },
+    "FederalForecast_File": {
+      "queryId": "cff000a6-1ed0-4093-9ff5-05b61765ad83",
+      "queryName": "FederalForecast_File",
+      "loadEnabled": false
+    },
+    "FederalForecast_Filename": {
+      "queryId": "a065dc99-53b3-466f-bed2-da6f04dbb0b7",
+      "queryName": "FederalForecast_Filename",
+      "loadEnabled": false
+    },
+    "FederalForecast_History": {
+      "queryId": "65b7670b-d2e2-420a-89c1-5c900d127251",
+      "queryName": "FederalForecast_History",
+      "loadEnabled": false
+    },
+    "FederalForecast_Merge": {
+      "queryId": "2b8d58d8-e28a-4cd0-a043-59d16999c727",
+      "queryName": "FederalForecast_Merge",
+      "loadEnabled": false
+    },
+    "FederalForecast_Merge_DataDestination": {
+      "queryId": "41f3c9f5-1585-48dc-8cf5-f9d3904b3157",
+      "queryName": "FederalForecast_Merge_DataDestination",
+      "isHidden": true,
+      "loadEnabled": false
+    },
+    "FolderPath": {
+      "queryId": "f3a369a1-992b-4a98-af31-5ffe5b589af9",
+      "queryName": "FolderPath",
+      "queryGroupId": "22bc0024-b41b-4c1a-b211-a09c57ddb7e0",
+      "loadEnabled": false
+    },
+    "LogDate": {
+      "queryId": "eb022709-f459-43f0-a5bc-7f2d44e1caf4",
+      "queryName": "LogDate",
+      "loadEnabled": false
+    },
+    "Root": {
+      "queryId": "798367e6-a19f-4836-8ad7-87a8ae9158b4",
+      "queryName": "Root",
+      "queryGroupId": "22bc0024-b41b-4c1a-b211-a09c57ddb7e0",
+      "loadEnabled": false
+    },
+    "SQLDatabaseID": {
+      "queryId": "c8267862-8b9d-4b3f-b03b-9d9d6fbd9e5e",
+      "queryName": "SQLDatabaseID",
+      "queryGroupId": "22bc0024-b41b-4c1a-b211-a09c57ddb7e0",
+      "loadEnabled": false
+    },
+    "Settings": {
+      "queryId": "b180c268-05cf-4c2d-8d98-5ce024431951",
+      "queryName": "Settings",
+      "loadEnabled": false
+    },
+    "Site": {
+      "queryId": "5507ab15-620d-442f-972f-414092e4c3fe",
+      "queryName": "Site",
+      "queryGroupId": "22bc0024-b41b-4c1a-b211-a09c57ddb7e0",
+      "loadEnabled": false
+    },
+    "UploadedBy": {
+      "queryId": "e9303a2c-099d-47d7-a394-52b9c580f393",
+      "queryName": "UploadedBy",
+      "loadEnabled": false
+    },
+    "WarehouseID": {
+      "queryId": "e4501c46-f3c3-4b45-8859-c93709ef9e1d",
+      "queryName": "WarehouseID",
+      "queryGroupId": "22bc0024-b41b-4c1a-b211-a09c57ddb7e0",
+      "loadEnabled": false
+    },
+    "WorkspaceID": {
+      "queryId": "328737d4-fa8a-4231-abcc-6a636e43283e",
+      "queryName": "WorkspaceID",
+      "queryGroupId": "22bc0024-b41b-4c1a-b211-a09c57ddb7e0",
+      "loadEnabled": false
+    },
+    "fxUpsert": {
+      "queryId": "5f13a7aa-509f-4e16-a30a-8c6bc4de1f9c",
+      "queryName": "fxUpsert",
+      "queryGroupId": "91e63585-04af-4bc7-81a3-8fc8d2f07f1c",
+      "loadEnabled": false
+    }
+  },
+  "connections": [
+    {
+      "path": "FabricSql",
+      "kind": "FabricSql",
+      "connectionId": "{\"ClusterId\":\"52d8ac0d-de28-4043-98c3-d612739260ae\",\"DatasourceId\":\"90a3f635-8ac2-4d12-a10b-1f5c32ace483\"}"
+    },
+    {
+      "path": "https://abcwua.sharepoint.com/",
+      "kind": "SharePoint",
+      "connectionId": "{\"ClusterId\":\"52d8ac0d-de28-4043-98c3-d612739260ae\",\"DatasourceId\":\"a1511b71-2c81-4b23-93cc-957bddca2cca\"}"
+    }
+  ],
+  "fastCombine": true,
+  "allowNativeQueries": false
+}

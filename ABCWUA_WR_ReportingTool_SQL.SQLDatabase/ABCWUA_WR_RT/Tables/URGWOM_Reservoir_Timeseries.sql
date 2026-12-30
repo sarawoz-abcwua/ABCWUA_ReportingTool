@@ -1,7 +1,7 @@
 CREATE TABLE [ABCWUA_WR_RT].[URGWOM_Reservoir_Timeseries] (
     [ResTransInd]   BIGINT         NULL,
     [Reservoir]     NVARCHAR (MAX) NULL,
-    [LogDate]       DATETIME2 (7)  NULL,
+    [LogDate]       DATE           NULL,
     [Volume]        FLOAT (53)     NULL,
     [VolumeUnit]    NVARCHAR (MAX) NULL,
     [VolumeChange]  NVARCHAR (MAX) NULL,
@@ -11,7 +11,7 @@ CREATE TABLE [ABCWUA_WR_RT].[URGWOM_Reservoir_Timeseries] (
     [Notes]         NVARCHAR (MAX) NULL,
     [OLD_Type]      NVARCHAR (MAX) NULL,
     [Source]        NVARCHAR (MAX) NULL,
-    [ImportDate]    DATETIME2 (7)  NULL
+    [ImportDate]    DATE           NULL
 );
 
 

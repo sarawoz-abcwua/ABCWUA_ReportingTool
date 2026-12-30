@@ -3,7 +3,7 @@ CREATE TABLE [ABCWUA_WR_RT].[MAS_Totalizers] (
     [TotalizerName]               NVARCHAR (100)  NULL,
     [MeterUnit]                   FLOAT (53)      NULL,
     [MeterUnitName]               NVARCHAR (100)  NULL,
-    [MeterInstalled]              DATETIME2 (7)   NULL,
+    [MeterInstalled]              DATE            NULL,
     [ConversionFactor]            FLOAT (53)      NULL,
     [ResponsibleUsername]         NVARCHAR (100)  NULL,
     [TemplateFolderPath]          NVARCHAR (MAX)  NULL,

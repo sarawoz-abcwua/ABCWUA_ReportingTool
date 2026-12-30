@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Dataflow",
+    "displayName": "ABCWUA_WR_RT_Ingest_AOP_FinalAccountingModel"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "b5c8f2aa-9d96-8a4e-483b-ca37f2f9a8e4"
+  }
+}
